@@ -7,8 +7,13 @@ study:
   # Run k uses seed seeds[k] for every model, so speaking orders are matched
   # across model conditions. The seed shuffles turn order within each room.
   # Runs 11-20 (seeds 111-120) are the optional second batch (Tereza, 2026-10-20).
+  # Runs 21-40 (seeds 121-140) are the confirmatory study only (--tier confirm;
+  # analysis/confirmatory_plan.md, approved by Tereza 2026-11-25). src.run refuses
+  # runs 21-40 on any other tier and runs 1-20 on the confirm tier.
   seeds: [101, 102, 103, 104, 105, 106, 107, 108, 109, 110,
-          111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+          111, 112, 113, 114, 115, 116, 117, 118, 119, 120,
+          121, 122, 123, 124, 125, 126, 127, 128, 129, 130,
+          131, 132, 133, 134, 135, 136, 137, 138, 139, 140]
   pilot_seed: 100
   test_year: 2021
 
@@ -108,3 +113,56 @@ models_post_review:
     developer: Alibaba (Qwen), China
     model_id: qwen3.5:122b-a10b-q4_K_M              # 81 GB
     digest: 8b9d11d807c57feb1e2ecb0d6cbf40334c37dcc3523bed5540af4f927f112a37   # pulled on UCloud 2026-11-07
+
+# Confirmatory study (analysis/confirmatory_plan.md; approved by Tereza 2026-11-25).
+# E1: each family at 4-bit, 8-bit and 16-bit; E2: a second 4-bit build of Gemma (QAT).
+# Runs 21-40 (seeds 121-140), full protocol, gpu.num_ctx, same sampling and prompts as the
+# reference. Every Ollama server serves ONE request at a time (OLLAMA_NUM_PARALLEL=1), as in
+# the reference runs; more speed comes from more servers, never from batching.
+# Logs: runs/confirm/full/<model>/runNN. Card replays (E3): runs/confirm/card/.
+# 4-bit and 8-bit digests are the ones already pinned above. New tags (checked on
+# ollama.com 2026-11-25; short digest from the tag page in the comment): digest stays
+# null until the pull on UCloud, and src.run allows only the pilot while it is null.
+# Ollama names the Gemma and Qwen 16-bit tags bf16 (Gemma's "fp16" tag is the same file,
+# BF16), Mistral's fp16; the paper calls all three "16-bit".
+models_confirm:
+  gemma_q4:
+    level: 4-bit
+    model_id: gemma3:27b-it-q4_K_M
+    digest: 6be2e2ba6843b9255820e2de2cbbe75cfdef0294ac7a531572e654d6e0eefe7d
+  gemma_q8:
+    level: 8-bit
+    model_id: gemma3:27b-it-q8_0
+    digest: 62dc427fec6b7cff90352c38e3e8b14b025b39d6833e021056a212ce9d0b98b1
+  gemma_16:
+    level: 16-bit
+    model_id: gemma3:27b-it-fp16                    # 55 GB, BF16 (same digest as the bf16 tag)
+    digest: 1bc907263cde3282f5825da2f88edc77cbccb733b85b61c996e1f938fdba3eca
+  gemma_qat:                                        # E2
+    level: 4-bit (quantisation-aware build)
+    model_id: gemma3:27b-it-qat                     # 18 GB, tag page a53d94b409fe
+    digest: null
+  mistral_q4:
+    level: 4-bit
+    model_id: mistral-small3.2:24b-instruct-2506-q4_K_M
+    digest: 5a408ab55df5c1b5cf46533c368813b30bf9e4d8fc39263bf2a3338cfa3b895b
+  mistral_q8:
+    level: 8-bit
+    model_id: mistral-small3.2:24b-instruct-2506-q8_0
+    digest: 9b58e7bb625cc16ba3ff689a57b01fffa2557854712cc0094750cbcc02cae17a
+  mistral_16:
+    level: 16-bit
+    model_id: mistral-small3.2:24b-instruct-2506-fp16   # 48 GB, tag page f904f36f6f02
+    digest: null
+  qwen_q4:
+    level: 4-bit
+    model_id: qwen3.5:27b-q4_K_M
+    digest: 64ae5b1d651fb2709d5928ccb8dcfb4bb2cc9c2c8001ac34497e36a6cf905b59
+  qwen_q8:
+    level: 8-bit
+    model_id: qwen3.5:27b-q8_0
+    digest: 59b47cf42256fe88439772dd6842fda39d154a8b44426a016daf565e83d052b5
+  qwen_16:
+    level: 16-bit
+    model_id: qwen3.5:27b-bf16                      # 56 GB, tag page c5bbf5f39766
+    digest: null

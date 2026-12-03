@@ -10,8 +10,11 @@ derived from (condition, run seed, agent, attempt) and logged.
 
     python -m src.replay_assessment --family family_1 --runs 1-20          # UCloud
     python -m src.replay_assessment --backend fake --source-root DIR --runs 1-2   # tests
+    python -m src.replay_assessment --tier confirm --family gemma_q8 --runs 21-40 \
+        --conditions baseline_replay,reversed_order,reservations_fourth,shuffled_per_agent   # E3
 
 Output: runs/post_review/card/<condition>/<model>/<run_id>/
+(confirm tier: sources runs/confirm/full/, output runs/confirm/card/, seeds tagged E3)
     calls.jsonl, assessment.json (same format as the original), replay_meta.json
 A condition folder counts as done only when assessment.json exists (written
 atomically, after replay_meta.json) and its replay_meta.json names the same
@@ -45,8 +48,8 @@ from src.workshop import MAX_FOLLOWUPS
 ROOT = Path(__file__).resolve().parents[1]
 
 
-def _seed(cond: str, run_seed: int, agent: str, attempt: int) -> int:
-    h = hashlib.sha256(f"B1|{cond}|{run_seed}|{agent}|{attempt}".encode()).hexdigest()
+def _seed(cond: str, run_seed: int, agent: str, attempt: int, study: str = "B1") -> int:
+    h = hashlib.sha256(f"{study}|{cond}|{run_seed}|{agent}|{attempt}".encode()).hexdigest()
     return int(h[:8], 16)
 
 
@@ -96,7 +99,9 @@ def _done(d: Path, variants_sha: str, digest: str) -> bool:
     return True
 
 
-def replay_run(backend, src_dir: Path, out_root: Path, conds: list[str], doc: dict, log=print) -> None:
+def replay_run(backend, src_dir: Path, out_root: Path, conds: list[str], doc: dict, log=print,
+               study: str = "B1") -> None:
+    """study: 'B1' (post-review) or 'E3' (confirmatory); it tags the seeds and replay_meta.json."""
     meta_src = json.loads((src_dir / "run_meta.json").read_text())
     run_seed, run_id = meta_src["run_seed"], src_dir.name
     if meta_src["protocol"] != "full":
@@ -139,7 +144,7 @@ def replay_run(backend, src_dir: Path, out_root: Path, conds: list[str], doc: di
             for attempt in range(1, MAX_FOLLOWUPS + 2):
                 ask = flds if attempt == 1 else [f for f in flds if f.key in missing]
                 text = logged_chat(backend, logs[cond], messages=msgs, schema=sv.answer_schema(ask),
-                                   seed=_seed(cond, run_seed, agent, attempt),
+                                   seed=_seed(cond, run_seed, agent, attempt, study),
                                    meta={"run_seed": run_seed, "phase": "assessment", "agent": agent,
                                          "attempt": attempt, "condition": cond, "card_order": order,
                                          "source_run": src_rel,
@@ -156,11 +161,12 @@ def replay_run(backend, src_dir: Path, out_root: Path, conds: list[str], doc: di
         log(f"  {run_id} {agent}: " + " ".join(f"{c}={results[c][agent]['choice']}" for c, _ in todo))
 
     for cond, d in todo:
-        meta = {"study": "post_review_B1_card", "condition": cond, "source_run": src_rel,
+        meta = {"study": {"B1": "post_review_B1_card", "E3": "confirm_E3_card"}[study],
+                "condition": cond, "source_run": src_rel,
                 "source_protocol": meta_src["protocol"], "run_seed": run_seed,
                 "model": backend.model, "model_digest": backend.digest,
                 "options": getattr(backend, "options", {}), "card_order": orders[cond],
-                "seed_rule": "int(sha256('B1|cond|run_seed|agent|attempt')[:8], 16)",
+                "seed_rule": f"int(sha256('{study}|cond|run_seed|agent|attempt')[:8], 16)",
                 "variants_sha256": variants_sha, "n_calls": logs[cond].n,
                 "failures": failures[cond], "started": started,
                 "finished": datetime.now(timezone.utc).isoformat(),
@@ -173,7 +179,10 @@ def replay_run(backend, src_dir: Path, out_root: Path, conds: list[str], doc: di
 
 def main() -> None:
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--family", help="key under models_large: in config.yaml (required with ollama)")
+    p.add_argument("--family", help="key under models_large: (or models_confirm: with --tier confirm) "
+                                    "in config.yaml (required with ollama)")
+    p.add_argument("--tier", choices=["large", "confirm"], default="large",
+                   help="large = B1 on the reference runs; confirm = E3 on runs/confirm/full (runs 21-40)")
     p.add_argument("--runs", required=True, help="run numbers, e.g. 1-20")
     p.add_argument("--conditions", default="all", help="comma-separated, or 'all'")
     p.add_argument("--backend", choices=["ollama", "fake"], default="ollama")
@@ -192,7 +201,7 @@ def main() -> None:
     else:
         if not args.family:
             sys.exit("--family is required with the ollama backend")
-        m = cfg["models_large"][args.family]
+        m = cfg["models_large" if args.tier == "large" else "models_confirm"][args.family]
         s, hw = cfg["sampling"], cfg["gpu"]
         backend = OllamaBackend(m["model_id"], num_ctx=hw["num_ctx"], temperature=s["temperature"],
                                 max_tokens=s["max_output_tokens"])
@@ -200,16 +209,23 @@ def main() -> None:
             sys.exit(f"{m['model_id']}: digest {backend.digest} != pinned {m['digest']}")
         model = m["model_id"]
     folder = re.sub(r"[^A-Za-z0-9._/-]", "_", model)
-    src_root = Path(args.source_root) if args.source_root else ROOT / "runs" / "full"
-    out_root = Path(args.out_root) if args.out_root else ROOT / "runs" / "post_review" / "card"
+    confirm = args.tier == "confirm"
+    study = "E3" if confirm else "B1"
+    base = ROOT / "runs" / ("confirm" if confirm else "")
+    src_root = Path(args.source_root) if args.source_root else base / "full"
+    out_root = Path(args.out_root) if args.out_root else (base / "card" if confirm
+                                                          else ROOT / "runs" / "post_review" / "card")
     lo, _, hi = args.runs.partition("-")
+    nums = range(int(lo), int(hi or lo) + 1)
+    if confirm != all(21 <= k <= 40 for k in nums):
+        sys.exit("--tier confirm replays runs 21-40 only, and runs 21-40 only with --tier confirm")
     failed = []
-    for k in range(int(lo), int(hi or lo) + 1):
+    for k in nums:
         src = src_root / folder / f"run{k:02d}"
         print(f"=== {folder} run{k:02d}: {len(conds)} conditions ===", flush=True)
         for attempt in range(1, 4):                    # transient server errors: retry, then move on
             try:
-                replay_run(backend, src, out_root, conds, doc)
+                replay_run(backend, src, out_root, conds, doc, study=study)
                 break
             except (OSError, TimeoutError, ValueError, KeyError) as e:
                 print(f"ERROR {folder} run{k:02d} (attempt {attempt}): {e!r}", flush=True)
