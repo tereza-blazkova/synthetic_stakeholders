@@ -76,7 +76,7 @@ difference is reported as "direction replicated, effect below the minimum".
 
 P5 replicates if, for at least one pair of families, the difference in rules matched (family A
 minus family B, same seeds) has a bootstrap 95% interval that excludes 0 at 4-bit and at 8-bit
-with **opposite signs**, and the difference is at least 0.5 rules at both precisions. (Replaces an
+with **opposite signs**. The 0.5-rule minimum does not apply to P5. (Replaces an
 earlier wording that required non-overlapping intervals of the cell means, which the exploratory
 data themselves would probably not have met; changed 2026-12-03 before any confirmatory call.)
 
@@ -117,3 +117,8 @@ any call.
   servers had 2 parallel slots (`ucloud/run_ucloud.sh main`), not 1. The confirmatory setting
   (1 slot in every cell) is unchanged. `src/run.py` now redoes interrupted confirmatory workshops
   (moved to `_incomplete_*`, never scored) instead of skipping them.
+- 2026-12-03, before any confirmatory call (approved by Tereza): the 0.5-rule minimum no longer applies
+  to P5. Reason: in the exploratory data only Qwen vs Gemma meets the sign change (4-bit +0.55
+  [0.15, 0.95], 8-bit -0.95 [-1.3, -0.6]), so the minimum would make P5 depend on 0.05 rules.
+  Also noted before any call, from the exploratory logs: Mistral at 8-bit matches fewer rules
+  exactly (2.25 vs 3.1) but more within one step (6.0 vs 5.5), so P4 is about exact matches only.
