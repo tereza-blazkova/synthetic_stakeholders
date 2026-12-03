@@ -11,8 +11,8 @@
 #
 # <key> is a key under models_confirm in config.yaml (e.g. gemma_q8). `cell` and `replay`
 # start n Ollama servers on ports port..port+n-1 of one GPU; stream i runs 21+i, 21+i+n, ...
-# Every server holds ONE model and serves ONE request at a time (OLLAMA_NUM_PARALLEL=1), as in
-# the reference runs: the number of servers changes speed only, never batching.
+# Every server holds ONE model and serves ONE request at a time (OLLAMA_NUM_PARALLEL=1; the
+# exploratory reference runs used 2): the number of servers changes speed only, never batching.
 # Several servers share a GPU through CUDA MPS. Every command can be re-run: finished
 # folders are skipped and interrupted workshops are redone. No API keys or personal data.
 set -euo pipefail

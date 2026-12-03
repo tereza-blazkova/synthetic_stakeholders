@@ -23,8 +23,8 @@ predictions written down first.
 All runs: full protocol (`inputs/materials/facilitator_script.yaml`), the original personas,
 Ollama 0.30.11, temperature 1.0, reasoning off, `gpu.num_ctx` 65536, `sampling.max_output_tokens`
 4000, the same prompts, aggregation, rule applier and scoring as the reference setting.
-**Every Ollama server processes one request at a time** (`OLLAMA_NUM_PARALLEL=1`, as in the
-reference runs); several servers may share a GPU (CUDA MPS). Speed settings change only speed.
+**Every Ollama server processes one request at a time** (`OLLAMA_NUM_PARALLEL=1`; the
+exploratory reference runs used 2, the later ones various numbers of slots); several servers may share a GPU (CUDA MPS). Speed settings change only speed.
 Seeds: runs 21–40 = seeds 121–140, the same 20 seeds in every cell (matched speaking orders).
 Models: `config.yaml` → `models_confirm`, digests pinned before the main runs.
 
@@ -113,3 +113,7 @@ any call.
   points) to the replication rule; (2) rewrote the P5 rule as a pairwise sign change (see P5). Reason:
   review of the plan with Tereza; the first P5 wording was unlikely to be met even by the
   exploratory data, and a bare "interval excludes 0" accepts trivial differences.
+- 2026-12-03, before any confirmatory call: corrected the description of the reference runs. Their
+  servers had 2 parallel slots (`ucloud/run_ucloud.sh main`), not 1. The confirmatory setting
+  (1 slot in every cell) is unchanged. `src/run.py` now redoes interrupted confirmatory workshops
+  (moved to `_incomplete_*`, never scored) instead of skipping them.

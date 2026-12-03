@@ -116,8 +116,8 @@ def main() -> None:
     for run_id, seed in parse_runs(args.run, cfg):
         run_dir = ROOT / "runs" / folder / run_id
         if (run_dir / "calls.jsonl").exists():
-            if args.condition and not (run_dir / "run_meta.json").exists():
-                # post-review only: an interrupted run is moved aside (kept, never scored) and redone
+            if (args.condition or args.tier == "confirm") and not (run_dir / "run_meta.json").exists():
+                # post-review and confirm: an interrupted run is moved aside (kept, never scored) and redone
                 aside = run_dir.with_name(f"_incomplete_{run_id}_{int(time.time())}")
                 run_dir.rename(aside)
                 print(f"moved incomplete {run_dir.relative_to(ROOT)} -> {aside.name}; redoing")

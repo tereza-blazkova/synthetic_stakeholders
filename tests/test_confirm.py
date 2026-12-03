@@ -74,3 +74,18 @@ def test_e3_replay_uses_its_own_seeds(source, tmp_path):
         seeds = lambda root: [json.loads(l)["request"]["seed"]          # fake backend: top-level seed
                               for l in (tmp_path / root / cond / "fake" / "run21" / "calls.jsonl").open()]
         assert set(seeds("e3")).isdisjoint(seeds("b1"))
+
+
+def test_interrupted_confirm_run_is_redone_not_skipped(tmp_path, monkeypatch):
+    from src import run as R
+    for f in ("config.yaml",):
+        (tmp_path / f).write_text((ROOT / f).read_text())
+    d = tmp_path / "runs/confirm/full/_fake/run21"
+    d.mkdir(parents=True)
+    (d / "calls.jsonl").write_text("{}\n")                 # interrupted: no run_meta.json
+    monkeypatch.setattr(R, "ROOT", tmp_path)
+    monkeypatch.setattr(sys, "argv", ["run", "--backend", "fake", "--tier", "confirm",
+                                      "--protocol", "full", "--run", "21"])
+    R.main()
+    assert (d / "run_meta.json").exists()
+    assert len(list(d.parent.glob("_incomplete_run21_*"))) == 1
