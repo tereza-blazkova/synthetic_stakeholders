@@ -6,7 +6,8 @@
 #   bash ucloud/run_confirm.sh pull <key> ...                  # pull models_confirm models, print digests
 #   bash ucloud/run_confirm.sh pilot <gpu> <port> <key>        # one pilot workshop (seed 100), not scored
 #   bash ucloud/run_confirm.sh cell <gpu> <port> <key> <n>     # E1/E2: runs 21-40 over n servers
-#   bash ucloud/run_confirm.sh replay <gpu> <port> <key> <n>   # E3: card replays of that cell's runs 21-40
+#   bash ucloud/run_confirm.sh replay <gpu> <port> <key> <n> [conds]   # E3: card replays of that cell's runs 21-40
+#                                                       (conds: comma-separated, default all four)
 #   bash ucloud/run_confirm.sh status | stop
 #
 # <key> is a key under models_confirm in config.yaml (e.g. gemma_q8). `cell` and `replay`
@@ -87,12 +88,13 @@ cell)
   done
   ;;
 replay)
-  gpu=${2:?gpu}; port=${3:?port}; key=${4:?key}; n=${5:?n}; mps
+  gpu=${2:?gpu}; port=${3:?port}; key=${4:?key}; n=${5:?n}; conds=${6:-$E3_CONDITIONS}; mps
+  tag=$(echo "$conds" | tr ',' '\n' | cut -c1-3 | paste -sd- -)
   for ((i = 0; i < n; i++)); do
     p=$((port + i)); serve "$gpu" "$p"
     bg bash -c "$(declare -f retry progress); LOGS='$LOGS'; for k in $(streams "$n" "$i" | tr '\n' ' '); do
-      retry 'replay_${key}_s$i' env OLLAMA_URL=http://localhost:$p '$PY' -u -m src.replay_assessment \
-        --tier confirm --family '$key' --runs \$k --conditions '$E3_CONDITIONS'; done"
+      retry 'replay_${key}_${tag}_s$i' env OLLAMA_URL=http://localhost:$p '$PY' -u -m src.replay_assessment \
+        --tier confirm --family '$key' --runs \$k --conditions '$conds'; done"
   done
   ;;
 stop)
