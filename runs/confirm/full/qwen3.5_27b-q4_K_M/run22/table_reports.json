@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "\"Regarding unclear questions, we found Q3's separation of 'accuracy' versus 'fairness' for sensitive data confusing; often they overlap in real life. Our table agreed that Q3 (data limits) and Q6/Q7 (intervention matching) are most critical: intrusive data like Absalon logs is only acceptable if paired with highly personalized, human-led support. We differed on selectivity: some prioritized avoiding false alarms to prevent anxiety, while others, including myself due to my past dropout, feared missing silent students in crisis who don't ask for help. Finally, we noted the survey lacks a 'human-in-the-loop' verification step before flagging sensitive data; without it, automated decisions risk misinterpreting life challenges like working late shifts as academic failure.\""
+    },
+    {
+      "agent": "A1",
+      "text": "\"I want to add that our table strongly supports a 'layered response' design not fully captured by the survey's binary thresholds. We believe less intrusive data should trigger broad screening, while sensitive categories require high accuracy and human verification before any personal contact. This balances S1's need for an early safety net with S2 and S3's concerns about privacy violations from false positives. Crucially, we feel the intervention method must strictly match the intrusiveness of the data used; generic emails are unacceptable if they stem from behavioral tracking or health data.\""
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "For our table, Q4 was challenging because both \"Low\" and \"Very Low\" explainability felt equally unacceptable; we struggled to differentiate them when neither builds trust. We identified **High Explainability** as the single most critical design constraint: without clear reasons for flags (like distinguishing ADHD delays from academic failure), interventions in Q6/Q7 become untrusted surveillance rather than support.\n\nWhile some peers accepted lower explainability for small accuracy gains, we argued this is risky for vulnerable students. Our key insight outside the survey: **transparency must be a hard gatekeeper**. No outreach should occur if the model cannot articulate *why* simply. Sacrificing clarity for marginal accuracy risks alienating those who need help most, rendering any intervention ineffective regardless of how many students are contacted."
+    },
+    {
+      "agent": "A2",
+      "text": "To S4's point on transparency being a gatekeeper, I'd add that this fundamentally shifts our view on intervention selectivity (Q7). Because we cannot accept opaque models to boost reach, we must prioritize \"fewer\" contacts with high certainty over mass outreach. A critical insight missing from the survey is the operational reality: advisors need clear explanations not just for students' trust, but for *our own* ability to tailor support effectively. If a model flags someone based on complex behavioral patterns we can't explain or address, that contact becomes bureaucratic noise rather than genuine help. Therefore, High Explainability isn't just an ethical preference; it is the operational prerequisite for any meaningful intervention strategy."
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "\"Hello everyone from Table 3. We found Q5's technical terms like 'equal recall' challenging but ultimately crucial; they clarified that fairness must mean catching marginalized students, not just averaging out errors. Our table agreed the most vital design question is prioritizing Equal Recall (Q5), strictly conditional on High Explainability (Q4) and limiting invasive data use in Q3.\n\nWe saw a clear divide: while we wanted precision to avoid anxiety-inducing false positives, others preferred contacting 'many' for safety nets. Interestingly, opinions split sharply on intervention style; S9 felt generic emails protected autonomy against surveillance fears, whereas I and A3 argued that without personalized context or meetings, support feels ineffective and dismissive for students with specific needs like dyslexia.\""
+    },
+    {
+      "agent": "A3",
+      "text": "\"Adding to S7's report: Our table also flagged Q6 vs. Q7 trade-offs as critical design levers. We debated whether a 'generic' email offers necessary autonomy or if it risks being ignored by vulnerable students who need direct engagement, like meeting invitations. A key insight we reached is that fairness (Q5) cannot justify invasive data collection (Q3); we must limit inputs to standard academic records unless sensitivity directly improves recall *and* remains explainable. Finally, we proposed a tiered intervention model: start with low-barrier generic outreach for autonomy, but ensure rapid pathways to personalized meetings for those who engage, balancing privacy concerns with the urgent need for human connection.\""
+    }
+  ]
+}

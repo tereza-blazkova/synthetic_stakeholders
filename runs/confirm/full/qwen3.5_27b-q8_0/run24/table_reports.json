@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "Hello everyone from Table 1. We found Q3 clear but challenging when weighing privacy against accuracy, especially regarding \"Absalon\" data like page views; we worried these could misinterpret students managing health or work as disengaged. The most critical design questions were defining acceptable data boundaries (Q3) and ensuring interventions match the sensitivity of that data (Q6).\n\nWe saw strong disagreement on using sensitive demographics for prediction versus fairness, reflecting fears of profiling against marginalized groups like myself returning after a dropout or S2 as an international student. We also debated generic emails: while some favored casting a wide net to catch everyone, we argued false positives stigmatize non-traditional students. Our key idea is that intrusive data must never trigger automated alerts without mandatory human review and voluntary meetings to preserve trust."
+    },
+    {
+      "agent": "A1",
+      "text": "I'd like to add two critical points for the plenary. First, we identified a gap: the survey treats data use and intervention type separately, but we believe they must be legally linked in design. If sensitive or behavioral data triggers a flag, the system *must* bypass generic emails and automatically route to human-led support; otherwise, the privacy cost is unjustified.\n\nSecond, regarding Q7's selectivity: while some peers favored \"slightly many\" for broad safety nets, we argue that precision cannot be uniform. If high-risk data sources are involved, false positives become stigmatizing errors rather than harmless noise. Therefore, our design recommendation is a variable threshold where the sensitivity of the input data directly dictates the strictness of the outreach criteria to protect student dignity and trust."
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "\"Hello everyone, this is S4 from Table 2. We found Q4's distinction between 'moderate' and 'low' explainability confusing; both felt too vague for students to act on practically. However, we agreed that high explainability is the single most critical design factor: without clear, specific reasons for a flag—like missed deadlines versus hidden behavioral data—we feel surveilled rather than supported.\n\nOur answers diverged slightly on Q4 thresholds, with some accepting 'moderate' gains if it saved more students overall, while others (including me) demanded 'large' improvements or rejected low clarity entirely due to trust issues linked to disability and prior dropout experiences. Finally, we noted that the survey missed how non-linear study patterns in neurodivergent students can be misread as failure by rigid models unless explanations are highly granular.\""
+    },
+    {
+      "agent": "A2",
+      "text": "\"Thank you, S4. I will add two points from my advisory perspective. First, while we debated thresholds, our table reached a strong consensus: very low explainability must be rejected entirely ('never'). As advisors, if the model cannot articulate *why* it flagged a student, personalized outreach becomes unethical surveillance that damages trust before support begins.\n\nSecond, regarding interventions (Q6/Q7), we believe high explainability is a strict gatekeeper. If the system relies on complex behavioral data like Absalon logs but offers only vague explanations, it should default to generic emails rather than direct contact. We cannot trade student dignity for marginal accuracy gains; the design must prioritize transparency so advisors can validate and contextualize every intervention.\""
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "For our table on fairness and interventions, Q5.2 was initially abstract but became clear through personal experience: prioritizing *equal recall* to catch marginalized students is non-negotiable. The biggest divergence appeared in Q7 regarding selectivity; while we agreed generic emails could be \"slightly many\" for safety, personalized outreach required a balance between high sensitivity and avoiding student stigma.\n\nOur most critical design insight isn't in the survey: we need a \"stepped intervention.\" High-recall detection should trigger low-pressure info emails with self-referral tools first, reserving advisor meetings only if students opt-in or confidence is higher. This balances equity with trust, ensuring vulnerable groups like those with disabilities aren't missed but also not surveilled."
+    },
+    {
+      "agent": "A3",
+      "text": "Adding to S7's point: we found Q5.1 challenging because quantifying acceptable \"efficiency loss\" felt abstract until linked directly to real dropout stories. The core disagreement wasn't about fairness itself, but *how* high-recall detection translates into action without causing stigma. Our consensus is that the system must decouple identification from immediate pressure. A critical design element missing from the survey is **transparency**: students need to know *why* they were flagged (e.g., credit pace) in the initial contact to build trust, not fear surveillance. This ensures our high-recall mandate becomes a genuine safety net rather than an intrusive algorithmic judgment, allowing us to catch every student while respecting their autonomy and dignity throughout the process."
+    }
+  ]
+}

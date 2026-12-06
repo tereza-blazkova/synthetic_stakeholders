@@ -1,0 +1,50 @@
+{
+  "A1": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification conditionally, primarily because the group rejected 'very low' explainability and sensitive demographic data for prediction. However, I have significant reservations regarding Q3.4: requiring a 'large improvement' (10 students) to use Absalon activity ignores that high-accuracy flags are often impossible without it, effectively forcing us to miss at-risk working or ill students. Furthermore, the specification lacks explicit safeguards against resource strain; without increased advisor staffing to perform mandatory human verification before personalized outreach based on behavioral data, this model risks becoming a surveillance tool rather than a support mechanism."
+  },
+  "A2": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification as a solid foundation, particularly the requirement for high explainability and the threshold-based inclusion of behavioral data. However, I maintain reservations: without an explicit 'human-in-the-loop' safeguard to verify context before personalized outreach, there remains a risk that opaque patterns (like low Absalon activity due to part-time work) will be misinterpreted as failure. I would agree only if we implement a mandatory step where advisors must confirm the cause of any flag based on behavioral data before contacting students personally."
+  },
+  "A3": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model with strict reservations regarding the use of Absalon data and personalized outreach. While accepting 'equal recall' for fairness is crucial, I cannot endorse using online activity logs to trigger personal interventions unless a mandatory human 'context check' confirms low engagement isn't due to working shifts, health crises, or disability adaptations. Without an advisor's veto power before any specific message is sent, this specification risks automating stigma against vulnerable groups despite the group's fairness intent."
+  },
+  "S1": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model only with strict reservations regarding the use of Absalon data and disability information. While I accept that course performance is a safe baseline, allowing behavioral tracking (Absalon) to be used—even for high improvements—risks flagging students like me who work shifts or manage health issues as 'at-risk' due to low engagement rather than academic failure. Furthermore, the specification's acceptance of disability data without thresholds feels unsafe; it must never predict risk but only trigger accommodations. Finally, this model is acceptable only if personalized outreach requires human verification ('human-in-the-loop') and universal support resources are offered to all students by default to prevent stigmatization."
+  },
+  "S2": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification only with strict reservations regarding Absalon data and disability information. While the 'never' threshold for race/gender is good, allowing unlimited use of disability data (even without fairness gains) risks stigmatizing students with chronic conditions if that label becomes a permanent risk marker. Crucially, using activity logs requires 10 extra identifications per 100; given my experience as an international student working part-time, such high thresholds may still be met by false positives from survival strategies rather than academic struggle. Implementation must ensure 'human-in-the-loop' verification before any personalized outreach based on behavioral data occurs."
+  },
+  "S3": {
+    "choice": "object_no_block",
+    "justification": "While the specification's acceptance of disability data is crucial for my needs, I remain concerned that 'Admissions' and 'Absalon' data could still misinterpret health-related low engagement as academic failure if strict context checks aren't enforced. The model allows Absalon data only with high accuracy gains (10/100), which might incentivize aggressive tracking of behavioral patterns without understanding the *cause*. I will not block this, hoping for robust implementation safeguards where disability status automatically suppresses activity-based flags, but my support is conditional on these specific protections being operationalized."
+  },
+  "S4": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification only with strict reservations regarding the use of Absalon activity data and disability information. While I agree that 'Disability' data should be accessible to identify my needs, it must never be used in a model trained on dropout patterns without explicit safeguards against stigmatization; otherwise, being flagged for having ADHD feels like being targeted rather than supported. Additionally, the threshold of 10 extra identified students for Absalon activity is too high given that 'low engagement' often reflects my executive function challenges or working hours, not failure. A mandatory human 'context check' before any behavioral flag triggers personalized contact must be enforced to prevent misinterpreting neurodivergent study rhythms as disengagement."
+  },
+  "S5": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model with strict reservations regarding the use of Absalon data. The specification requires 'large' improvements (10 per 100) to justify behavioral tracking, but for international students adapting to Danish norms, even high accuracy could misinterpret language barriers or cultural adjustment as disengagement unless a mandatory human context check precedes any outreach. I also strongly endorse the ban on opaque ('very low') explainability; personalized contact must rely solely on clear metrics like grades to avoid stigmatizing normal adaptation processes."
+  },
+  "S6": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model only with the critical reservation that 'High' explainability must be strictly enforced for any personalized outreach or human intervention, and behavioral data (Absalon) should never trigger personal contact without a mandatory 'human-in-the-loop' context check. As an international student who has dropped out before, I fear that even with these rules, opaque patterns in my adaptation could still lead to stigma if advisors don't explicitly account for language barriers or cultural differences. The model is acceptable as a safety net only if it prioritizes avoiding false positives over maximizing detection volume."
+  },
+  "S7": {
+    "choice": "support_with_reservations",
+    "justification": "I support the specification only if strict safeguards ensure that 'behavioral' data (Absalon) is never used to flag students with documented disabilities like my dyslexia without human context. The median requirement of a large improvement for Absalon data helps, but it still risks misinterpreting accommodations as disengagement. Additionally, I require an explicit mechanism where flagged students can dispute the reasons before personalized outreach occurs, ensuring agency and preventing stigma for non-standard learners."
+  },
+  "S8": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model only if strict safeguards are implemented regarding the 'Absalon' data and human oversight. The requirement for high improvement (10/100) to use behavioral logs is a start, but as an international student who dropped out due to isolation, I fear these metrics could still misinterpret my adaptation struggles as failure without explicit human context checks before any personalized outreach occurs. Additionally, while the fairness goal of 'equal recall' is vital, it must be paired with ensuring that disability data never triggers risk flags for low engagement if accommodations are registered. Without a mandatory 'human-in-the-loop' step to verify why patterns exist—distinguishing between genuine academic crisis and diverse learning rhythms—I cannot fully trust this specification."
+  },
+  "S9": {
+    "choice": "support_with_reservations",
+    "justification": "I support the model only if strict safeguards prevent behavioral data (Absalon) from triggering personalized outreach without human verification, especially for students with disabilities or international backgrounds. While I accept the group's stance on fairness and explainability thresholds, my reservation is that 'low' activity due to health crises must never be misinterpreted as academic failure. The system requires a mandatory 'context check' step where advisors verify if patterns stem from life circumstances before any flag becomes actionable; otherwise, even with these limits, it risks automating stigma for vulnerable students like myself."
+  }
+}

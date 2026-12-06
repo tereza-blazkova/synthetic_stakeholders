@@ -1,0 +1,50 @@
+{
+  "A1": {
+    "choice": "object_no_block",
+    "justification": "While I appreciate the group's decision to exclude Absalon data and prioritize fairness, this specification remains flawed because it relies on identifying individuals as 'at-risk' based on predictive patterns. This approach inherently risks stigmatizing students whose data reflects valid life circumstances (e.g., part-time work or health management) rather than academic failure. I would not block implementation given the safeguards included, but my strong objection is that this model treats symptoms rather than causes; resources should be prioritized for structural changes to remove barriers, making individual surveillance obsolete."
+  },
+  "A2": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification primarily because the group wisely banned Absalon data and 'Low' explainability, preventing surveillance without context. However, I have strong reservations: using disability data only if it improves identification misses its critical role in *preventing* harm through fairness adjustments; it should be acceptable regardless of accuracy gains to ensure inclusive design. Furthermore, while reducing reach by 10% for equity is significant, the model must include a mandatory 'Student Context Narrative' and human review before any personalized outreach, as these safeguards were essential workshop takeaways not yet codified in this technical spec."
+  },
+  "A3": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification with reservations regarding the exclusion of Absalon data and the strict 'equal recall' fairness goal. While excluding behavioral logs prevents surveillance, it risks missing early warning signs for international or working students whose struggles manifest before grades drop. The condition that Absalon is 'never acceptable' ignores our plenary consensus on contextualized use (e.g., combined with student narratives). Additionally, accepting a 10-student loss for fairness raises resource concerns; if we miss too many total students to ensure equity, the system's overall utility diminishes. I would only support implementation if Absalon data can be used under strict 'human-in-the-loop' verification and if resource planning accounts for the reduced reach."
+  },
+  "S1": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification only with the critical reservation that 'Absalon' data must never be used to trigger individual flags, as agreed in our group discussion, regardless of accuracy gains. The model's reliance on behavioral tracking feels like surveillance for students like me who work part-time or manage health conditions. My acceptance is conditional on a strict human-in-the-loop workflow where any potential flag based on sensitive data (like disability) requires explicit student context and narrative verification before contact. Without this safeguard to prevent pathologizing survival strategies, the system risks causing more harm than good."
+  },
+  "S2": {
+    "choice": "object_no_block",
+    "justification": "I have significant objections because the specification still relies on admissions and enrolment data (like nationality) if it offers even moderate identification gains, despite our consensus that this risks pathologizing international students' adaptation. Furthermore, while rejecting Absalon data is a major win, accepting disability/first-gen data for mere efficiency rather than strictly fairness contradicts our group's emphasis on dignity over surveillance. However, I will not block implementation because the strict ban on behavioral tracking and low-explainability models sets necessary boundaries that prevent the most harmful scenarios."
+  },
+  "S3": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model with strong reservations regarding the use of disability-related information. While I accept its inclusion for identification if it improves accuracy by ~5%, my primary condition is that such data must NEVER trigger automated personalized outreach without explicit human review and contextualization (e.g., confirming medical leave). If the 'Disability' flag leads to a generic or personalized email based solely on behavioral anomalies, it risks stigmatizing health management as academic failure. The model can only proceed if there is a mandatory safeguard ensuring that any student flagged via disability data receives support framed around accommodations and well-being, not remediation."
+  },
+  "S4": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model with strong reservations regarding the prohibition of Absalon data and the specific conditions for disability information. While banning behavioral tracking is crucial to prevent surveillance, completely excluding it means we miss early warning signs for neurodivergent students like me who struggle before grades drop. Furthermore, requiring a 'moderate' (5 student) improvement to use disability data risks ignoring its necessity for contextualizing false positives in real-time. I can only support this if the model includes a mandatory 'Student Context Narrative' feature allowing proactive explanation of my study patterns, ensuring that when intervention occurs, it is based on collaboration rather than suspicion."
+  },
+  "S5": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model only with the critical reservation that 'never acceptable' for Absalon data and nationality must be strictly enforced, especially during a student's first year of adaptation. As an international Master's student, being flagged based on login patterns or cultural adjustment would feel like surveillance rather than help. The specification correctly prioritizes fairness (equal recall) over total efficiency, which is vital to prevent bias against non-EU students. However, implementation must include the 'Student Context Narrative' discussed in our workshop, allowing me to explain my study rhythms before any automated flag triggers intervention."
+  },
+  "S6": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model only with strict reservations regarding the 'Never acceptable' ruling on Absalon data and Low explainability for interventions. While I agree that using login patterns without context is dangerous, completely banning it prevents early detection of international students like me who may struggle with adaptation before grades drop. My key reservation is a mandatory condition: any flag triggering human contact must be accompanied by the 'Student Context Narrative' discussed in our workshop, allowing advisors to interpret data through my specific history (e.g., prior dropout, re-entry) before reaching out. Without this safeguard, even moderate explainability risks stigmatizing diverse study rhythms."
+  },
+  "S7": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification only if the exclusion of Absalon data is paired with a commitment to use aggregate data for diagnosing systemic course failures, as discussed in plenary. Without fixing root causes like inaccessible materials for neurodivergent students, even a 'fair' individual model feels reactive rather than supportive. Additionally, while I accept disability data usage conditions here, I require that any flagged student receives an immediate opportunity to provide context (the 'Student Context Narrative') before personalized outreach occurs, ensuring my accommodations are not misinterpreted as failure."
+  },
+  "S8": {
+    "choice": "block",
+    "justification": "I cannot support this specification because the condition for using Disability data is set to 'only if it identifies at least about 5 more students.' For marginalized groups like me, being missed by a model that doesn't explicitly account for our specific barriers (like disability accommodations) is catastrophic. If fairness requires sacrificing efficiency but we are still required to prove an accuracy gain of 5/100 to use this data, vulnerable students will systematically be excluded again. The current rule prioritizes statistical metrics over the ethical imperative to see and support disabled international students immediately."
+  },
+  "S9": {
+    "choice": "support_with_reservations",
+    "justification": "I support the model only if strict safeguards address two critical gaps: First, while 'Absalon data' is blocked in this spec, I require explicit assurance that *no* real-time behavioral tracking occurs without student opt-in and contextual explanation. Second, regarding disability data (accepted regardless of fairness gain), it must be used solely to tailor accommodations, never as a risk flag for dropout prediction which could stigmatize my health management. Finally, personalized outreach ('meeting_invitation') must always involve human review of the 'Student Context Narrative' before contact; without this layer, even high explainability risks feeling like surveillance."
+  }
+}

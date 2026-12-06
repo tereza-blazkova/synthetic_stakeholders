@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "\"Table 1 found Q3.4 on Absalon activity and the fairness trade-offs in Q5 hardest to answer due to abstract accuracy metrics versus real privacy risks. We identified these two areas plus intervention design (Q6/Q7) as most critical for system success. Answers split sharply on using behavioral data: some prioritized 'never' accepting surveillance, while others accepted it with moderate gains to save every student. This reflects a tension between urgency and trust. Regarding interventions, many preferred meetings over emails, but we noted a strong need for agency—allowing students time to process via email before mandatory human contact. Finally, the survey missed addressing stigma: how flagged students fear judgment from peers or professors if data isn't perfectly confidential.\""
+    },
+    {
+      "agent": "A1",
+      "text": "To add to S1's excellent summary, I want to emphasize that for us advisors, **explainability** and intervention are inseparable from data choices. We found Q3.4 critical because without clear explanations of *why* a student is flagged (Q4), behavioral data feels like surveillance rather than care. The sharp split on Absalon usage reflects this: those voting \"never\" prioritize trust over marginal accuracy gains, fearing opaque data damages the advisor-student relationship irreparably.\n\nAdditionally, we believe Q6 needs nuance beyond just \"email vs. meeting.\" A mandatory human check-in based solely on click-data can feel coercive to vulnerable students (S2/S3). Our key recommendation is a **hybrid approach**: low-stakes information first, with voluntary meetings offered only when the data signal is strong and explainable. The survey also missed asking about *student consent* in using such sensitive behavioral logs for support purposes."
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "For Table 2, Q4's distinction between \"Moderate\" and \"Low\" explainability was unclear without concrete examples of what those explanations actually look like to a student. We found the link between intervention type (Q6) and required transparency most critical: personalized outreach demands high clarity to build trust, especially for neurodivergent students who fear being misunderstood by opaque data.\n\nAnswers differed on how much accuracy we'd sacrifice for this clarity in generic emails; some prioritized maximum reach (\"small\" threshold), while others like me insisted on a \"moderate\" gain before lowering standards, fearing vague messages trigger shame rather than support. One idea missing is the need to explicitly flag neurodivergent patterns so students don't feel judged by standard metrics."
+    },
+    {
+      "agent": "A2",
+      "text": "I would like to add that Q6.1's distinction between \"personalized email\" and \"meeting invitation\" revealed a critical nuance: text-based personalization often feels punitive without human context, whereas meetings allow for necessary dialogue. Our table agrees on a core design principle: we must implement a strict tiered system where generic emails can tolerate moderate explainability to maximize reach, but *any* model triggering direct advisor contact (calls or meetings) absolutely requires \"High\" explainability based on clear, stable factors.\n\nWithout this hard rule, the risk of alienating vulnerable students outweighs the benefit of slightly higher accuracy. We cannot let a black box drive our human conversations; clarity must be non-negotiable once we move from information to intervention."
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "Our table found Q5's trade-off between total accuracy and group fairness conceptually heavy but ethically vital; we cannot optimize efficiency if it means missing students with disabilities or international backgrounds. The most critical design questions are prioritizing *equal recall* across groups (Q5) and ensuring interventions match the level of contact (Q6/Q7).\n\nWe noticed a split between wanting \"continuous\" monitoring to catch fast-escalating crises in sciences versus preferring fewer personalized contacts to avoid stigma. We resolved this by distinguishing continuous *identification* from precise, voluntary *intervention*. Finally, we suggest that for students with disabilities like dyslexia, data on extra time or accommodations must be explicitly protected so it aids support rather than triggering false flags based on slower reading speeds."
+    },
+    {
+      "agent": "A3",
+      "text": "I add that while Q5's fairness trade-offs were clear, translating \"equal recall\" into concrete thresholds for our diverse Humanities cohorts remains challenging without granular data on how different groups struggle. We unanimously agree that the model must never prioritize overall efficiency over catching marginalized students; equal recall is non-negotiable. Furthermore, beyond the survey options, we believe a crucial design feature missing is an explicit \"human-in-the-loop\" safeguard: automated flags should trigger advisor review *before* any direct contact to ensure context and nuance are respected. Finally, for sensitive data like disabilities or financial aid, their use must be strictly limited to improving fairness mechanisms rather than general prediction accuracy, ensuring the model actively reduces inequality instead of reinforcing it."
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "A1": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model only with strict reservations regarding its implementation context. While the exclusion of Absalon data and high explainability standards address critical privacy concerns, I am concerned that 'fairness-only' use of disability/first-gen status (with no accuracy threshold) risks stigmatizing these groups if not managed transparently by advisors. Furthermore, this specification must be paired with a mandatory human-in-the-loop verification step before any personalized outreach occurs, ensuring data serves as context rather than an automated trigger for contact."
+  },
+  "A2": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification only if strict safeguards are added: first, 'Admissions and enrolment data' must never be used as a primary risk predictor to avoid anchoring bias against international or non-traditional students; it should serve solely as context for tailoring advice after human validation. Second, the intervention protocol must automatically downscale from personalized contact to generic information if explainability drops below 'High'. Finally, we need proactive student tagging mechanisms to normalize data before scoring, ensuring resilience strategies aren't misread as failure."
+  },
+  "A3": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model with strict reservations regarding the exclusion of Absalon data and the 'never acceptable' stance on low explainability for specific contexts. While rejecting opaque models protects trust, banning dynamic behavioral data entirely prevents us from detecting non-traditional struggles (e.g., sudden disengagement) before grades fail. My reservation is that without a 'human-in-the-loop' verification step explicitly mandated in this spec to validate flags against student context tags before intervention, even fairer static-data models risk misinterpreting resilience as failure. Additionally, using disability data only for identification accuracy misses its potential role in proactive, equitable support design."
+  },
+  "S1": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification with strong reservations regarding the exclusion of Absalon data and the strict thresholds for sensitive history. While I agree that 'never' is necessary for raw behavioral logs to protect working students, completely blocking them prevents early detection if normalized properly. The requirement for a moderate improvement (5/100) before using admissions data feels too high given our consensus on systemic bias; we need safeguards like human verification and student-provided context tags to ensure this model doesn't stigmatize past dropouts or health conditions as failure, even with these constraints."
+  },
+  "S2": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model conditionally, primarily because the decision to exclude Absalon data and nationality aligns with my concern about pathologizing resilience for international working students. However, I have strong reservations regarding Admissions Data (requiring only a moderate accuracy gain) and Disability/First-gen status being used without strict human-in-the-loop verification before intervention. For this implementation to be acceptable, the 'acceptable even if it does not improve identification' clause for disability data must be interpreted as using it strictly as a safeguard against false positives, never to increase risk scores. Additionally, personalized outreach based on high-explainability factors still requires mandatory advisor review to ensure context (like work shifts) isn't missed."
+  },
+  "S3": {
+    "choice": "block",
+    "justification": "I must block implementation because the specification allows disability data only if it improves identification, failing to mandate its use as a safeguard against false positives for students with chronic conditions like mine. Additionally, while 'Absalon' activity is excluded (which I support), the reliance on admissions data creates an anchoring bias risk. Most critically, the model lacks mechanisms for 'data oblivion'; without guaranteeing that support interactions are erased after resolution, this system risks permanently stigmatizing students as 'at-risk,' deepening isolation rather than offering genuine help."
+  },
+  "S4": {
+    "choice": "object_no_block",
+    "justification": "I object strongly to the inclusion of admissions data (Q3.3) requiring only a moderate improvement, as historical factors like high-school GPA risk anchoring bias against students who have outgrown past struggles or face systemic barriers. This could label me 'at-risk' based on my previous dropout rather than current performance. However, I will not block the implementation because the specification correctly rejects opaque behavioral data (Absalon) and low explainability, which are critical for protecting neurodivergent students from surveillance anxiety. If a strict human-in-the-loop verification is added to contextualize historical flags before any contact, this model could proceed safely."
+  },
+  "S5": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification because banning Absalon data and requiring high explainability protects international students like me from cultural profiling and 'anchoring bias' based on static history. However, I have a strong reservation: the inclusion of admissions data (high-school GPA) as a conditional trigger still risks stigmatizing non-EU students regardless of current performance. My support is contingent on ensuring that historical data serves strictly as context for human advisors after dynamic struggles are confirmed via grades alone, never acting as an independent predictor or triggering outreach without direct evidence of current academic difficulty."
+  },
+  "S6": {
+    "choice": "support_with_reservations",
+    "justification": "I support this model only if the strict condition that 'Absalon activity is never acceptable' and 'Nationality data is rejected' translates into a guaranteed human-in-the-loop verification step for all interventions. As an international student with prior dropout history, I fear that without explicit safeguards against 'anchoring bias,' even high-explainability models using admissions data could stigmatize my background as a predictor of failure rather than offering context-aware support. The model must be framed as identifying systemic friction points to fix the environment, not just labeling individuals."
+  },
+  "S7": {
+    "choice": "support_with_reservations",
+    "justification": "I support the specification's rejection of Absalon data and its prioritization of equal recall, which protects students with disabilities like me from being mislabeled based on non-standard study patterns. However, I have significant reservations regarding the acceptance of 'High' explainability without a guaranteed improvement in identification. For dyslexic students, even complex but clear explanations can still stigmatize if they focus on 'deficits' rather than contextual barriers (e.g., needing extra time). Therefore, implementation requires an additional safeguard: all personalized outreach must be preceded by human verification that explicitly accounts for registered accommodations to ensure the explanation provided is truly supportive and not just technically accurate."
+  },
+  "S8": {
+    "choice": "support_with_reservations",
+    "justification": "I support this specification only if strict 'human-in-the-loop' verification is mandated before any personalized contact, ensuring historical data like my past dropout never triggers outreach alone. I also require a guarantee of 'data oblivion': once support resolves or an intervention fails, the risk flags must be permanently erased to prevent permanent labeling. Without these safeguards against pathologizing resilience and cementing bias for students from smaller nations like mine, even this middle-ground model risks doing more harm than good."
+  },
+  "S9": {
+    "choice": "support_with_reservations",
+    "justification": "I support the core constraints on data and explainability, but I cannot accept this model without strict conditions. Specifically: (1) 'Disability' and 'First-gen' status must never be used to *trigger* contact; they can only inform advisor context after a human verifies current struggle via dynamic metrics. (2) The system must prioritize identifying systemic curriculum friction points over individual flags, as agreed in plenary. (3) A mandatory 'human-in-the-loop' step is required before any personalized outreach occurs to prevent misinterpreting resilience strategies (like rest for mental health or cultural adaptation) as failure without this specification."
+  }
+}

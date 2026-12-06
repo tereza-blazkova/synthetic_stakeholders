@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "\"For our table on data and privacy, we found Q3.4 hardest to answer because 'Absalon activity' lacks context; low clicks could mean working shifts or health issues, not failure. We identified this as the critical design question: behavioral tracking must include an explicit filter for employment hours and disability accommodations before flagging anyone.\n\nAnswers differed on how much accuracy gain justifies using Absalon data ('moderate' vs. 'never'). Those voting 'never' likely fear that without perfect context, surveillance harms vulnerable students more than it helps. We also noted the survey missed a crucial condition: any model must account for *why* a student dropped out previously to avoid re-flagging returners like me as high-risk immediately upon enrollment.\""
+    },
+    {
+      "agent": "A1",
+      "text": "Building on S1's points, I'd add that Q3.5 was challenging regarding *how* sensitive data like disability status improves accuracy versus fairness; it wasn't clear if this meant retraining the model or just adjusting thresholds for individual students. For design, our table prioritizes a \"human-in-the-loop\" mandate: Absalon data should only generate internal alerts for advisors to investigate contextually before any student contact occurs. The divergence on Q3.4 highlights that while some value raw detection rates, others rightly fear false positives driven by life circumstances outweigh those gains. Finally, the survey missed asking about opt-out mechanisms; students need control over whether their behavioral data is used at all, which is essential for maintaining trust in our advisory relationship."
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "For our table on explainability and intervention: Q4's distinction between \"moderate\" and \"low\" was hard to visualize without concrete examples of student-facing explanations. We identified **Q4 (Explainability)** as the absolute critical design constraint; without high transparency, trust collapses, especially for disabled students who need specific reasons behind flags.\n\nAnswers diverged on Q7.1 regarding generic email selectivity: some prioritized a wide safety net (\"slightly_many\") to prevent silent crises, while others feared notification fatigue eroding future engagement. Our key idea outside the survey is that **explanation clarity must dictate intervention intensity**. If an alert lacks \"High\" explainability or contextual accuracy (e.g., understanding ADHD vs. laziness), we should strictly default to low-stakes resources rather than personalized contact."
+    },
+    {
+      "agent": "A2",
+      "text": "I would add that our table found Q4's \"moderate\" explainability vague; we need clearer examples of what a student actually *sees* to distinguish it from \"low.\" Beyond S4's crucial point on explanation dictating intensity, I emphasize the resource constraint in **Q7**. As an advisor, I argue that personalized interventions (meetings) must be strictly prohibited unless explanations are highly transparent; otherwise, we waste limited time and risk stigmatizing students.\n\nFinally, a missing design element is **contextual accuracy**: it’s not enough to explain *what* data triggered the flag, but *why* in a way that respects disability or cultural contexts. If the model misinterprets executive dysfunction as laziness, even high explainability can cause harm. We need a mechanism ensuring explanations are clinically and culturally sound before any human contact occurs."
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "Our table found Q5 clear but emotionally heavy; deciding how many students to \"lose\" for fairness was hard. Most critical are Q5.2 and the intersection of explainability (Q4) with intervention framing: we agreed equal recall is non-negotiable, especially for disabled or marginalized groups like myself. However, we diverged sharply on personalized outreach in Q6/Q7. While most preferred safe, generic options to avoid stigma, I argued that without *specific* personalization regarding my dyslexia, support remains useless. The key tension: students need accurate data usage (high selectivity) to trust personalized contact, yet fear that same specificity feels like surveillance if not explained with deep human context."
+    },
+    {
+      "agent": "A3",
+      "text": "I add that Q5's trade-offs were conceptually clear but operationally difficult; quantifying \"acceptable loss\" felt like gambling with real lives without pilot data. Our table agreed that **contextual explainability** is the missing design pillar: fairness metrics fail if interventions feel stigmatizing. We diverged on personalization because students need specific support yet fear surveillance. The solution isn't just higher accuracy thresholds, but designing outreach scripts that validate diverse contexts—like cultural adjustment or disabilities—as reasons for flags, not judgments of failure. Ultimately, trust depends less on algorithmic precision and more on whether the human response restores agency rather than anxiety."
+    }
+  ]
+}

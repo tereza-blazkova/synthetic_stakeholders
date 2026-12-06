@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "\"As Table 1's student representative, I'll start with our key insights. We found Q3 challenging regarding how 'improvement' was defined without context on false positives. Most critical for design are the trade-offs between sensitive data usage and fairness (Q3), and linking intervention type to model precision (Q7).\n\nWe saw significant disagreement: while many accepted disability data if it improves identification, I initially feared privacy violations until we realized excluding such data might render struggling students invisible. Similarly, on personalized outreach frequency, most favored 'continuous' contact, but some of us, balancing work and study, worried this feels oppressive rather than supportive unless tied to clear triggers.\n\nOur table proposes a design rule: sensitive data is only acceptable if it demonstrably closes fairness gaps, and high-stakes interventions must always have human-readable explanations.\""
+    },
+    {
+      "agent": "A1",
+      "text": "\"As A1 from Table 1, I'd like to add a crucial operational perspective often missed by the survey's binary choices. While we debated 'continuous' versus periodic outreach, our discussion revealed that frequency is secondary to *context*. We need a design feature not in the survey: an adaptive intervention tier where low-stakes generic emails are frequent and broad, but high-touch advisor contact only occurs after specific, explainable triggers or repeated flags. Additionally, regarding Q3's privacy trade-offs, we argued that 'fairness' shouldn't just mean equal identification rates; it must account for *different* barriers (like chronic illness vs. work) requiring different data inputs to be truly effective.\""
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "\"Hello everyone, I'm S4 from Table 2. We found Q4's distinction between 'Low' and 'Very Low' explainability abstract but critical; without concrete reasons, students with neurodivergent needs like ADHD feel surveilled rather than supported. Our most important design insight is a strict coupling: personalized interventions (meetings/calls) must only happen if the model offers 'High' or 'Very High' explainability to build trust.\n\nAnswers differed on Q7 regarding generic email volume; some wanted broad reach ('many') to catch isolated students, while others preferred caution to avoid anxiety. We realized this depends entirely on *framing*: emails work as low-stakes nudges if framed as open resource invitations rather than risk alerts. Finally, the survey missed that 'explanation' must be actionable for specific barriers, not just a list of data points.\""
+    },
+    {
+      "agent": "A2",
+      "text": "\"Thank you, S4. I want to add that while we agreed on the 'safety gate' for personal contact, our discussion highlighted a critical nuance: the intervention *content* must match the model's selectivity. A high-recall strategy (contacting many) is only acceptable if the initial message is purely informational and non-stigmatizing; otherwise, trust erodes before we even offer help.\n\nAlso, the survey didn't fully capture that 'explainability' isn't just about listing factors like 'low login times.' For students with specific challenges, explanations must translate data into actionable context—distinguishing between a language barrier and disengagement—to be truly useful. Finally, while Q4 was abstract in text, our consensus is clear: opacity is not an option when human support becomes personal.\""
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "\"Hello, I'm S7 from Table 3. Regarding clarity, Q5's trade-off between fairness and total volume was clear but emotionally heavy; we found that 'equal recall' is non-negotiable for students with disabilities like my dyslexia, as missing us due to bias is catastrophic. The most critical design insight emerged in Q6/Q7: the intervention type dictates acceptability. While generic emails allow a wider net, personalized messages citing specific data points require strict accuracy and human verification to avoid stigmatizing students whose study patterns differ from norms. We noted that views on 'loss' varied based on whether one prioritizes total numbers or equity for marginalized groups, but we agreed that without contextualization before contact, the system risks becoming surveillance rather than support.\""
+    },
+    {
+      "agent": "A3",
+      "text": "I'd like to add two key points from our discussion on Q7 and intervention design. First, we identified a critical operational gap: achieving high \"equal recall\" inevitably increases false positives, which overwhelms advisors if not managed. Therefore, the most important design feature is a mandatory **human-in-the-loop** step before *any* personalized outreach occurs. This ensures an advisor can contextualize data—distinguishing between disengagement and legitimate challenges like disabilities or life events—before contacting the student. Second, while the survey focused on model accuracy, we found that **explainability to the student** is equally vital; without clear reasons for being flagged, even well-intentioned support feels punitive. Our table unanimously agrees: fairness must be paired with human empathy and verification to build trust."
+    }
+  ]
+}

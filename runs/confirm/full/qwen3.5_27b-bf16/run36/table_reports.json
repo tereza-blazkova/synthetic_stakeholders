@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "Our table found Q3's distinction between \"accuracy\" and \"fairness\" uses of sensitive data challenging; specifically, how to weight privacy against context without creating false positives. We identified **Q3** (data integration) as the single most critical design element: sensitive data like disability status must act as a *filter* to adjust baselines for accommodations, not just a risk predictor. Without this, models misinterpret life management as failure.\n\nWhile many in the room rejected using health data (\"never\"), we argued exclusion causes greater harm by missing student context. For Q3.4 (Absalon), those demanding \"large\" accuracy likely fear surveillance without understanding work-life realities. A key idea not captured is that **explainability must explicitly state** when a student was *not* flagged due to accommodations, ensuring trust in the system's fairness logic."
+    },
+    {
+      "agent": "A1",
+      "text": "Adding to S1's report: We also struggled with Q3.4 because \"Absalon activity\" felt abstract without concrete examples of how work shifts or study habits might skew data. Our table agrees that **Q6 (intervention type)** is equally critical; high accuracy means nothing if the outreach feels like surveillance rather than support.\n\nWe found a significant divergence on using disability data: while many chose \"never,\" we argue it must be used *exclusively* to filter out false positives from accommodations, not as a risk factor itself. Finally, an idea missing from the survey is **advisor capacity**: even with perfect filters, if advisors lack time for follow-up calls (Q6), proactive data just adds administrative burden without solving student struggles. The system must be designed around human resources, not just algorithms."
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "\"For our table, Q7 on intervention selectivity was hardest because balancing inclusivity with avoiding stigma felt like a zero-sum game for many of us. However, we all agreed that Q4 (explainability) is the single most critical design factor: 'High' explainability must be a non-negotiable gatekeeper before any personalized contact occurs. \n\nAnswers differed on whether to reach fewer or more students with messages; some prioritized not missing diverse struggle patterns like ADHD or cultural adaptation, while others feared false alarms eroding trust. We resolved this by agreeing that if explanations are clear and specific, we can safely prioritize reaching *more* students without causing anxiety. The model must never use opaque data for human contact.\""
+    },
+    {
+      "agent": "A2",
+      "text": "I'd like to add that while we focused on Q4 and Q7, a critical design gap emerged regarding *data provenance*. We found it hard to answer how \"course performance\" or \"Absalon data\" interacts with student context without explicit safeguards against misinterpreting non-standard study habits as failure. \n\nOur table insists the system must not just explain *what* triggered an alert (e.g., low page views), but explicitly exclude or flag data points known to correlate with disabilities, cultural backgrounds, or first-generation status unless they are directly linked to academic metrics like grades. The most important design principle is that \"High Explainability\" isn't just about listing factors; it's about ensuring those factors don't inadvertently punish students for being different from the majority norm."
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "Our table found Q5's trade-off between accuracy and fairness conceptually clear but practically abstract without specific examples of missed groups. The most critical design element we identified is that \"equal recall\" must explicitly adjust baselines for students with disabilities, so accommodations aren't misread as risk factors.\n\nRegarding interventions, while everyone agreed on \"continuous\" monitoring, opinions split sharply on selectivity: generic emails can be broad (\"many\"), but personalized contact requires precision to avoid stigmatizing non-typical study rhythms. A key idea missing from the survey is a mandatory \"human-in-the-loop\" verification step before any high-stakes intervention, ensuring context like disability status filters out false positives and preserves student dignity while maintaining safety."
+    },
+    {
+      "agent": "A3",
+      "text": "I will add that our table found Q7’s distinction between intervention types particularly revealing: we agree on continuous detection but diverge sharply on selectivity based on human capacity and trust. While \"many\" prioritizes safety nets for invisible struggles, we argue that high-volume personalized outreach risks advisor burnout and student alienation if false positives aren't filtered first.\n\nCrucially missing from the survey is a design requirement for **tiered escalation**: low-friction automated checks followed by human verification before any personalized contact. Without this workflow, even well-intentioned fairness goals fail because we lack the resources to deliver meaningful support at scale. We need a system that protects student dignity through precision in human interaction while maintaining broad safety nets via generic channels."
+    }
+  ]
+}

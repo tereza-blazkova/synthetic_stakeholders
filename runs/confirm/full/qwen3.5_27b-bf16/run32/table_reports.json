@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "For Table 1, Q3.4 on Absalon data was hard to answer because \"activity\" feels vague without context; does it mean logins or actual learning? We found this question and the use of sensitive disability/financial status in Q3 most critical for design: raw behavioral logs risk mislabeling working students like me as disengaged due to shifts, not lack of effort.\n\nAnswers differed significantly on how invasive Absalon data could be; some felt \"never\" was right because normalization is impossible, while others saw value if accuracy gains were massive. We also emphasized that Q7's intervention selectivity must match data transparency: opaque behavioral flags should rarely trigger personalized contact to avoid stigmatization. A key idea not in the survey is mandating human verification before any personal outreach based on sensitive activity logs to preserve student dignity and trust."
+    },
+    {
+      "agent": "A1",
+      "text": "I add that Q3's definition of \"improvement\" was abstract; separating accuracy gains from privacy costs without real data distributions made setting thresholds difficult. We also found the distinction between using disability data to *predict* risk versus as a *safeguard* crucial but under-explored in the survey.\n\nOur table agrees: the most critical design constraint is normalizing Absalon activity against external factors like work or health before modeling. Without this, we risk systematic bias. Furthermore, interventions must be tiered by data transparency; opaque behavioral flags should never trigger personalized outreach without human verification to prevent stigmatization and preserve the trust essential for our advisory role."
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "For our table on Explainability and Intervention, Q4 was hardest to answer when distinguishing \"Low\" from \"Very Low,\" though we agreed both are unacceptable for personalized outreach. Our core finding is that explainability must dictate intervention intensity: a \"hard rule\" should restrict opaque models (Low/Very Low) to generic emails only.\n\nWe saw divergence on selectivity; while some prioritized casting a wide net (\"many\") as a safety net, we argued that false positives alienate neurodivergent and international students by feeling like surveillance rather than care. We believe missing a few cases is better than eroding trust through unexplained contact. Finally, the survey didn't capture how \"noise\" from excessive alerts can trigger avoidance behaviors in students with ADHD; our design must account for cognitive load, not just accuracy metrics."
+    },
+    {
+      "agent": "A2",
+      "text": "Building on S4's points, I'd emphasize that Q7 was particularly challenging because it treats generic and personalized outreach differently without explicitly linking them to explainability levels. Our table identified a critical design gap: the system needs an automated \"circuit breaker\" where low-explainability flags *automatically* downgrade intervention intensity from calls to emails.\n\nWe also noted that current privacy concerns often ignore cognitive load; for neurodivergent students, even generic alerts can be overwhelming if too frequent. Finally, our role as advisors requires training on how to translate algorithmic risks into empathetic conversations—a human factor the survey didn't address but is essential for implementation success."
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "I'll start our table's report on Q5 and Q6/Q7. Some found defining \"groups\" for fairness challenging; how do we ensure students with disabilities or diverse cultural backgrounds are included without reinforcing stereotypes? For us, **Q5.2 (equal recall)** is the single most critical design constraint: if the model misses marginalized groups like those with dyslexia to boost overall accuracy, it fails its ethical purpose entirely.\n\nAnswers differed on how much total reach we should sacrifice for fairness (Q5.1) and how strictly to filter personalized outreach (Q7.2). While some trusted advisors to handle errors gracefully, many of us felt that without perfect fairness in identification first, any specific intervention risks stigmatizing non-standard study patterns as failure rather than offering support. We believe fairness must be a prerequisite before optimizing for volume or choosing contact methods."
+    },
+    {
+      "agent": "A3",
+      "text": "I'd like to add two points. First, on clarity: while Q5's charts were useful, we need concrete examples of *which* specific groups are being protected to avoid vague assurances; without knowing how \"groups\" are defined, trust is hard to build. Second, our table emphasized that **Q7.2 (personalized outreach selectivity)** cannot be decoupled from fairness in Q5. We argue that personalized contact should only happen if the model has been rigorously validated for equal recall across all demographics.\n\nAdditionally, a concern not fully captured: the \"human element\" is missing. Algorithms might flag patterns, but advisors need context to interpret *why* a student is struggling before contacting them personally. Without this human-in-the-loop validation step between identification and intervention, even fair models risk causing unintended distress through misinterpretation of data like Absalon usage or late submissions."
+    }
+  ]
+}

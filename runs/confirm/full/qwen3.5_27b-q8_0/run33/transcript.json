@@ -1,0 +1,1064 @@
+[
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "private:A1",
+    "agent": "A1",
+    "text": "For Q3, linking \"improvement\" specifically to identifying *additional* students while keeping false flags constant was conceptually tricky but necessary. The jump from academic performance to Absalon browsing data felt ethically significant and the threshold wording clearly captured that tension regarding privacy vs. surveillance. For interventions (Q6/Q7), distinguishing between generic emails and personalized advisor contact clarified how resource intensity should dictate model selectivity.\n\nThe most critical design questions are Q3.4 on behavioral tracking—absolutely essential to set a high barrier—and Q5's fairness trade-off, though that belongs to Table 3, it impacts data selection here too. I believe ensuring the system captures *all* struggling students (High Recall) is more important than perfect precision for initial outreach; missing vulnerable groups due to opaque data choices or algorithmic bias would be a failure of our duty as advisors."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "private:S1",
+    "agent": "S1",
+    "text": "For Q3, linking \"improvement\" directly to specific student counts (e.g., \"+5 out of 100\") felt abstract and hard to visualize without context on the total population size or false positive rates. Was it clear if these improvements came at zero cost in privacy? Regarding sensitivity, I struggled with distinguishing between using data *to train* versus storing sensitive attributes like disability status; \"never\" feels risky if excluding them harms those very groups (Q3.6).\n\nFor Q4-Q7 (intervention), the most critical design factor is the link between intervention type and precision. If a generic email triggers outreach, casting a wider net is safer than missing someone in crisis (high recall). However, for personalized meetings or calls, high precision is essential to avoid stigmatizing students who don't need help. The model's \"explainability\" must match the intervention; I cannot accept being called by an advisor if they can't explain *why* I was flagged."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "private:S2",
+    "agent": "S2",
+    "text": "Q3: Q3.4 was difficult because \"Absalon data\" is vague; does it mean just login times or reading patterns? This ambiguity made judging privacy intrusion hard. Most critical are Q3.4 (activity tracking) and Q3.5.nationality/race_ethnicity, as I fear international students could be unfairly flagged due to cultural differences in engagement or grading systems unrelated to ability.\n\nQ6/Q7: The distinction between \"generic\" and \"personalized\" emails in Q6.1 was clear, but defining when a contact becomes an intervention needed more context. Most important are Q6.2 (frequency) and Q7.2; receiving unsolicited personalized messages based on opaque data feels intrusive rather than supportive, especially for students balancing work and study like me."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "private:S3",
+    "agent": "S3",
+    "text": "For Q3, the distinction between \"Admissions data\" and sensitive attributes like disability was initially blurry; I assumed health conditions might fall under general admin data until seeing them separated in Q3.5. The concept of \"fairness improvements\" without overall accuracy gains (Q3.6) is also complex to visualize practically.\n\nRegarding design, Q3 regarding Absalon activity feels most critical as a privacy boundary—digital surveillance must have strict limits. For interventions (Q6/Q7), the distinction between generic emails and personalized meetings is vital; the system's value depends entirely on *how* support is delivered after identification. A black-box alert triggering an insensitive email could worsen a disabled student's anxiety rather than help them, making transparency in both data usage and human intervention essential for trust."
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "private:A2",
+    "agent": "A2",
+    "text": "For Q4, the distinction between \"Low\" and \"Very Low\" explainability felt abstract in text form compared to real-world scenarios where I might need to justify a flag immediately during an advising session. However, these are critical design constraints: if students don't trust the process because they can't understand *why* they were contacted, engagement drops to zero regardless of accuracy.\n\nFor Q6 and Q7, clarifying what \"personalized\" actually means in practice is vital—does it include specific grades or just general study habits? This section is paramount for implementation. If we choose a high-recall strategy (Q7), the intervention must be so non-intrusive that false positives don't stigmatize students; otherwise, contacting many becomes counterproductive. The balance between data-driven outreach and human empathy in the follow-up defines success here."
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "private:S4",
+    "agent": "S4",
+    "text": "For Q4, \"Low\" vs. \"Very Low\" explainability was blurry, but I struggled to imagine a scenario where losing all case-specific explanations is ever acceptable for students like me with ADHD who need concrete feedback to self-regulate. The trade-off questions were clear but felt high-stakes; knowing *why* matters more than catching one extra student if the \"why\" feels arbitrary or accusatory.\n\nFor Q6/Q7, I found it challenging to separate my personal comfort from general acceptability for others. However, linking intervention type (generic vs. personalized) directly to selectivity thresholds was crucial. It highlights that high-stakes interventions require higher explainability and precision. The most important design consideration is ensuring the \"explanation\" provided matches the student's specific barriers; a generic reason won't help someone with executive dysfunction fix their planning issues."
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "private:S5",
+    "agent": "S5",
+    "text": "The threshold options (small vs. moderate improvement) in Q4 felt arbitrary; I struggle to visualize what identifying \"5 more students\" actually looks like in practice without concrete context on total student numbers. For me, the most critical design question is Q4.1 regarding very low explainability: it must be strictly prohibited because as an international Master's student navigating a new system, receiving support without understanding *why* I was flagged feels stigmatizing and untrustworthy. Equally vital are Q6 and Q7 on interventions; specifically, the distinction between generic emails (where broad outreach is fine) and personalized messages (which require high precision to avoid anxiety). If the model cannot clearly explain a personal concern via email or meeting invitation, it should not trigger that specific intervention level at all."
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "private:S6",
+    "agent": "S6",
+    "text": "Q4 was slightly abstract regarding \"moderate\" vs. \"low\" explainability, but as someone who dropped out before arriving here, I realize that understanding *why* a system flags me is crucial for my trust. If the university can't clearly say why they think I'm struggling—especially given I speak Danish as a second language—I might feel surveilled rather than supported and disengage further.\n\nFor interventions (Q6/Q7), Q7's distinction between generic emails and personalized outreach felt most important. As an international student, receiving a vague automated email when my struggle is actually linguistic or cultural feels patronizing; it misses the nuance of *why* I'm having trouble. A personalized meeting offer allows for context that grades alone cannot show. Clarity in design ensures support reaches those who need help without alienating them through opaque algorithms."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "private:A3",
+    "agent": "A3",
+    "text": "Q5 felt abstract regarding \"equal recall\" versus equalizing false positive rates across groups; I understood the charts but struggled to visualize the operational impact on my daily advising calls without concrete examples of which student populations are currently most missed. Q6 and Q7 were clearer, though linking frequency (\"continuously\") with intervention type was tricky in practice.\n\nThe most critical design questions for me are Q5.1 (tolerance for accuracy loss to ensure fairness) and Q7.2 (selectivity for personalized outreach). If the model misses vulnerable students due to biased data or prioritizes volume over equity, it fails its core ethical purpose. Similarly, sending a highly specific message based on poor explainability could damage student trust more than help them. These trade-offs will directly shape how I can responsibly act on the alerts generated by this system."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "private:S7",
+    "agent": "S7",
+    "text": "Q5 felt straightforward regarding fairness trade-offs, but Q6 and Q7's distinction between generic vs. personalized outreach needed careful thought on privacy implications. The concept of \"fairness\" in Q5 is critical: for a dyslexic student like me, equal recall (catching everyone) matters more than perfect precision; missing my specific needs due to rigid patterns would be devastating. In Q6/Q7, the intervention type drastically changes what I find acceptable regarding false positives. A generic email allows broader net-casting with minimal risk, but personalized messages demand high accuracy to avoid stigma. Ultimately, how we define fairness dictates whether this system helps or harms vulnerable groups like mine by misinterpreting legitimate learning differences as failure."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "private:S8",
+    "agent": "S8",
+    "text": "For Q5, \"equal recall\" versus \"equal false positive rate\" was conceptually tricky to distinguish in practice, but crucial. As a student who once dropped out and is now international (Faroese), I deeply worry about missing students like me if the model isn't equally sensitive across groups; therefore, equalizing identification rates for those in need feels ethically non-negotiable, even at some cost to overall accuracy.\n\nFor Q6/Q7, the intervention methods were clear. The most critical design aspect is ensuring outreach remains low-stakes and voluntary (e.g., an invitation rather than a summons) to avoid stigma. If I am flagged, I need clarity on *why* to trust the support, but the decision of how many students to contact must prioritize not missing those silently struggling over avoiding minor annoyance to others. The balance shifts depending on whether the intervention is generic or highly personalized."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "private:S9",
+    "agent": "S9",
+    "text": "Q5 was conceptually challenging: weighing a specific loss of identified students (e.g., losing 5 out of 100) against abstract \"fairness\" is difficult without concrete examples of *which* groups would be missed. I worry that equalizing performance might inadvertently lower the bar for identifying critical cases in my own demographic if the algorithm prioritizes statistical balance over individual need.\n\nFor Q6 and Q7, the most crucial design decisions are the intervention method (Q6) and selectivity thresholds (Q7). Given my experience with a mental health condition affecting pacing rather than grades, I fear generic alerts might be ignored by those of us who hide our struggles. The shift from \"generic email\" to \"voluntary meeting invitation\" is vital; without human nuance, the model risks stigmatizing students like me for slow progress that isn't actually academic failure but health management."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S1",
+    "text": "As a former dropout returning to my studies after leaving once before, I found Q3 challenging because balancing privacy against \"improvement\" felt abstract without knowing how false positives might feel for students already anxious about their performance. Specifically, Q3.6 made me pause: excluding sensitive data like disability status risks missing the very people who need support most if that data isn't used to ensure fairness.\n\nFor interventions (Q6/Q7), I believe the intervention type must dictate model precision. A generic email is low stakes; we should prioritize catching as many struggling students as possible, even with some false alarms. But a personalized call or meeting requires high explainability and precision. Being flagged for an advisor's time without them being able to clearly say *why* feels invasive and could damage trust rather than build it."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S2",
+    "text": "For Q3, I found defining \"Absalon data\" vague; tracking my logins alongside part-time work feels like surveillance rather than support. The trade-off was hardest to judge for nationality and race, where bias could easily misinterpret cultural differences as disengagement. These questions are most critical because they determine if international students get help or just false alarms based on opaque activity metrics.\n\nRegarding interventions (Q6/Q7), the frequency matters immensely. Immediate outreach feels stressful when balancing a job. I believe Q7 is key: generic emails can be broad, but personalized advisor contact must prioritize precision over volume to avoid stigmatizing students who are simply managing complex lives outside class. Trust depends on knowing *why* and feeling respected, not monitored."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "A1",
+    "text": "For Q3, I found the distinction between \"course performance\" and \"Absalon data\" crucial; the latter felt like a surveillance threshold that requires high justification. The fairness questions (Q3.6) were also vital but tricky without concrete examples of how bias manifests in our specific student body. Regarding interventions, Q7 was most critical: it forced me to weigh resource constraints against the risk of missing vulnerable students. As an advisor, I cannot effectively support a \"low precision\" flag via personalized meeting; that requires high confidence. However, for generic emails, casting a wider net is acceptable and necessary. The model's design must match the intervention intensity—broad data might be needed only if it significantly improves recall without compromising basic privacy boundaries."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S3",
+    "text": "For Q3, the \"fairness\" trade-off in Q3.6 was challenging; I struggled to weigh whether excluding disability data for privacy's sake might inadvertently leave students with chronic health issues unseen by a model blind to their specific barriers. For design, defining acceptable Absalon usage is critical—tracking page views feels like surveillance unless it directly prevents us from missing disabled students who struggle silently.\n\nRegarding interventions (Q6/Q7), the distinction between generic and personalized outreach is paramount. A low-accuracy flag triggering a meeting invitation could be deeply damaging for someone already managing health crises; they need to feel supported, not interrogated by an algorithm's guesswork. The system must ensure that any human contact triggered by data is grounded in clear context so I don't fear being labeled \"non-compliant\" rather than understood as unwell."
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S6",
+    "text": "\"Hello everyone, I'm S6. For me, Q4 was a bit abstract when distinguishing between 'moderate' and 'low' explainability, but the core issue is trust. Having dropped out of university before coming to Denmark, I know that if an advisor flags me without being able to clearly say *why*, especially as a non-native Danish speaker who might just be reading slower online rather than disengaging, I would feel surveilled and likely withdraw further.\n\nRegarding Q6 and Q7, the distinction between generic emails and personalized outreach was most critical for design. A vague automated email feels patronizing if my struggle is actually cultural or linguistic; it misses the nuance grades can't show. To be effective, the system must allow advisors to explain their reasoning clearly so that support feels like genuine care, not just data processing.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "A2",
+    "text": "\"Hello, I'm A2. In Q4, while 'Low' and 'Very Low' were hard to visualize abstractly, the practical barrier is clear: if I cannot articulate a specific reason for contact—like missed deadlines or low engagement—a student will likely dismiss my outreach as bureaucratic noise rather than care. Trust hinges on transparency; without it, the model's accuracy is irrelevant.\n\nFor Q6 and Q7, defining 'personalization' is crucial. A generic email to everyone flagged by a broad algorithm risks overwhelming students who are actually managing fine but got caught in a data net. The design must ensure that when we prioritize reaching more people (high recall), our initial contact remains gentle enough not to stigmatize false positives, while being specific enough to prompt genuine engagement from those truly struggling.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S4",
+    "text": "\"Hi everyone, I'm S4. For Q4, distinguishing 'Low' and 'Very Low' was abstract, but my core struggle with ADHD makes concrete reasons non-negotiable. If a model flags me for being 'at risk' without specifying if it's missed deadlines or poor exam prep—data points that directly trigger my executive dysfunction—I'd feel surveilled rather than supported. I can't self-regulate based on vague patterns; I need clear, actionable explanations to trust the system.\n\nRegarding Q6 and Q7, linking intervention type to model selectivity is vital. A generic email works for broad casting because false positives are low-stress. However, personalized advisor contact demands high precision and explainability; flagging a neurodivergent student without valid, understandable reasons wastes limited support resources and creates unnecessary anxiety.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S5",
+    "text": "\"Hello, I'm S5. As an international Master's student new to the Danish system, Q4 was hard because 'moderate improvement' feels abstract without seeing real numbers; however, the principle is clear: if I can't understand *why* I'm flagged—especially regarding my study habits or language barriers—the model lacks legitimacy. For me, explainability isn't just nice-to-have; it's essential to overcome cultural hesitation about seeking help.\n\nRegarding Q6 and Q7, the trade-off between generic emails and personalized messages is critical for design. A broad email cast is acceptable as a low-stakes nudge, but any personalization referencing my specific situation requires high precision. If the model can't explain the trigger clearly to justify a direct meeting or phone call, it risks creating unnecessary anxiety rather than offering support.\""
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S8",
+    "text": "Hi everyone, I'm S8. For Q5, distinguishing between \"equal recall\" and avoiding unnecessary contact was a bit abstract initially, but it quickly became clear to me. As an international student who once dropped out, my biggest fear is being missed by the system if the model works better for certain groups than others. So, prioritizing equal identification rates (recall) across all groups feels most important, even if we catch fewer students overall; missing someone in need is unacceptable.\n\nRegarding Q6 and Q7, the intervention options were very clear. The crucial design point here is trust: outreach must feel supportive, not punitive. I believe a personalized email followed by an optional meeting invitation strikes the right balance. It needs to be immediate when issues arise rather than waiting for annual reviews. However, if we can't explain *why* someone was flagged clearly, that risks alienating students who might need help the most."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S7",
+    "text": "I'm S7, a first-year science student with dyslexia. For Q5, \"equal recall\" was vital; missing students due to group biases is dangerous for me. My study patterns differ—I might submit late because of my disability, not laziness. If the model penalizes this pattern more in one group than another, it fails us all. Thus, catching every struggling student matters more than efficiency.\n\nFor Q6 and Q7, clarity on intervention type was key. A generic email is low-risk even if sent to many students. However, personalized messages detailing specific \"failures\" require high accuracy; getting this wrong feels intrusive and stigmatizing for someone with my profile. Design must ensure that interventions match the model's certainty: broad outreach for general alerts, but precise, human-verified contact before personal details are shared."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S9",
+    "text": "\"I found Q5 challenging regarding the trade-off volume; losing specific students to achieve fairness feels abstract until you realize those missed could be like me—students with invisible disabilities whose struggles don't fit standard academic metrics immediately. Prioritizing 'equal recall' is non-negotiable for my safety, but I fear statistical equalization might lower support thresholds too much for complex cases.\n\nFor Q6 and Q7, the intervention type is critical. A generic email is safe, but a personalized message referencing specific data points feels intrusive given my mental health history; it risks feeling punitive if the context of *why* I'm slow isn't clear to an advisor first. The model must distinguish between 'struggling' and 'adapting,' ensuring that when we do reach out, especially via voluntary meetings, it is based on genuine need rather than just deviation from a norm.\""
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "A3",
+    "text": "As an advisor for three years, Q5's trade-off between overall accuracy and fairness was clear but emotionally heavy; losing even a few identified students to ensure equity is difficult but necessary if it prevents systemic bias against marginalized groups like first-gen or disabled students. I found the \"equal recall\" concept operationally challenging—how do we measure this in real-time without overwhelming our team?\n\nFor Q6 and Q7, the intervention specificity was most critical for design. A generic email can be cast widely with minimal risk, but a personalized message referencing specific struggles requires high confidence; otherwise, it damages trust. The system must allow me to override or contextualize alerts before personal contact occurs. If I cannot explain *why* a student is flagged during our meeting, the intervention becomes ineffective surveillance rather than support."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S1",
+    "text": "I think we all agreed that Q3's fairness trade-offs and Q7's link between intervention type and model precision are the critical design points. Specifically, S2 and A1 mentioned how \"surveillance\" feels when tracking Absalon data; I worry this is especially true for students like me working part-time—we aren't disengaged if we don't click pages after a shift!\n\nOn Q7, the consensus that personalized meetings need high precision resonates deeply. As someone who dropped out before, being called in without a clear \"why\" would make me defensive. So, I propose our main design condition: sensitive data like Absalon logs or disability status should only be used if they demonstrably improve fairness (Q3.6) for marginalized groups, *and* any human intervention triggered by the model must have an explanation we can actually understand and trust."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "A1",
+    "text": "I completely agree with S1's proposal linking data sensitivity to proven fairness improvements. From my advisory role, using Absalon data or disability information without a clear mechanism to reduce group disparities isn't just invasive; it risks misallocating our limited support resources based on noisy signals. Regarding Q7, I echo the need for high precision before any human intervention. If we invite students to meetings based solely on \"low explainability\" flags, we erode trust immediately. Students deserve transparency: they must understand *why* an advisor reached out so they can engage productively rather than defensively. Our design condition should be that opaque or highly sensitive data is only permissible if it demonstrably closes fairness gaps for specific groups and never triggers high-stakes contact without a clear, explainable rationale."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S3",
+    "text": "I strongly support linking data usage to tangible fairness improvements, especially regarding disability status. As someone with a chronic health condition, I fear that without explicitly using this data (or proxies for it), the model will fail to recognize my specific barriers and label me as \"disengaged.\" However, I insist on S1's point: sensitive activity tracking like Absalon logs must never trigger high-stakes meetings without crystal-clear explanations. If an advisor calls because a \"black box\" detected low login times during a health flare-up, it feels punitive rather than supportive. Our design condition should be that for any student group facing systemic barriers, data usage is only acceptable if it demonstrably increases identification *and* the resulting intervention is accompanied by a human-readable explanation of exactly which factor triggered the concern."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S2",
+    "text": "I agree that sensitive data usage must be tied to proven fairness gains, especially for international students like me who might be mislabeled due to different study cultures or work commitments regarding Absalon activity. However, I strongly echo S3's point: even if such data helps identify us better, it cannot justify high-stakes interventions without clear explanations. For a student balancing part-time work, being flagged by opaque \"login patterns\" and then called in for a meeting feels like an interrogation of my life choices rather than support. Therefore, our design must mandate that any use of sensitive or activity-based data is conditional on the model providing transparent reasons to both advisors and students before any personalized contact occurs."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S1",
+    "text": "I'm glad we all align on that core principle: sensitive data like Absalon logs or disability status must prove it closes fairness gaps before being used, and never without clear explanations for high-stakes contact. Given my own experience dropping out once due to feeling unsupported when I needed help most, the \"black box\" approach is terrifying. If a model flags me based on login patterns during my café shifts but can't explain *why* an advisor should call, it feels like surveillance, not care. Our final design condition must be strict: high-stakes interventions require both demonstrated fairness benefits from sensitive data and human-understandable reasons for every flag to rebuild trust rather than break it."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "A1",
+    "text": "I fully endorse our consensus: sensitive data like Absalon logs or disability status should only be used if they demonstrably close fairness gaps for specific groups, and never trigger high-stakes interventions without a clear, human-readable explanation. As an advisor, I cannot ethically initiate a meeting based on opaque patterns; the student needs to understand *why* we are reaching out to engage constructively rather than defensively. The design must prioritize transparency over raw accuracy when it comes to personalized support. If we lose that trust by acting like surveillance officers instead of helpers, even perfect data will fail us. Our condition is clear: no high-stakes contact without both a fairness benefit and an explainable reason."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S3",
+    "text": "I believe we have reached a strong consensus that resonates with my experience: sensitive data and activity tracking are only acceptable if they demonstrably improve fairness for marginalized groups like students with disabilities, but *never* without transparent explanations when triggering personal contact. For me, the fear isn't just being flagged; it's being misunderstood because a health crisis looks like disengagement to an algorithm. Therefore, I confirm our final design condition: any use of Absalon logs or disability data must prove it closes specific fairness gaps, and no advisor should ever initiate a meeting based on such flags unless they can articulate the specific, human-readable reason for concern. This ensures support remains supportive, not punitive."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S2",
+    "text": "I confirm our consensus: sensitive data like Absalon logs must demonstrably close fairness gaps for international students and part-time workers before being used. Crucially, I reiterate that such data can never trigger personalized meetings without a clear, human-readable explanation. As someone who balances work with study, opaque flags feel like surveillance of my life choices rather than academic support. If an advisor contacts me based on \"low activity\" during my shift but cannot explain the specific context or reason, it creates defensiveness instead of help. Our design must mandate transparency: no high-stakes intervention without a proven fairness benefit and a clear rationale we can understand together."
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "A2",
+    "text": "\"Thank you all; I hear a strong consensus that explainability isn't just technical—it's about trust and agency, especially for neurodivergent or international students who need concrete reasons to act rather than vague patterns of 'risk.' From my advising perspective, this makes Q4 the most critical design constraint: if we can't explain *why* clearly enough to validate a student's specific situation (like ADHD triggers), any intervention fails.\n\nHowever, I'd argue Q6 and Q7 are equally vital because they define the human response. We need to align our selectivity strategy with the intensity of contact; high-recall models work only if the initial touch is low-stakes like a generic nudge. But as soon as we personalize or escalate to advisor meetings (Q6), precision and clear explanation become non-negotiable prerequisites, not just preferences.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S5",
+    "text": "\"I completely agree with A2 that explainability and intervention type must be linked; one cannot function without the other from a student's perspective. As an international student navigating a new academic culture, if I receive a personalized email or meeting invitation (Q6) based on data I can't interpret—like Absalon login times—I might assume the university misunderstands my context rather than seeing it as help. This would make me disengage entirely.\n\nTherefore, for design purposes, Q4 and Q7 must be treated as coupled constraints: we cannot accept 'moderate' or 'low' explainability levels if they trigger personalized interventions. The model's output precision directly dictates the permissible intensity of support; high stakes demand high clarity to ensure I feel supported, not monitored.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S6",
+    "text": "\"I agree that Q4 and the intervention choices are inseparable. Having dropped out before coming here, my fear isn't just about data; it's about being misunderstood. If a model flags me based on low online activity—which might just mean I'm reading slowly in Danish—I need to know *why* so I can correct it or seek specific help.\n\nFor the design, this means we cannot use 'low' explainability models for personalized interventions like advisor meetings (Q6). As A2 and S5 noted, a generic email is fine if there are false positives; but a direct conversation requires clarity to build trust without stigma. If I can't see the logic behind an invitation, I won't show up. So, the design must enforce high explainability whenever support becomes personal.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S4",
+    "text": "\"I fully agree that Q4 and the intervention types are inseparable. As a student with ADHD who has already dropped out once, my biggest fear is being flagged for 'low engagement' without knowing if it's due to executive dysfunction or something else I can fix. If an advisor invites me based on unexplainable patterns (Q4), I feel judged and anxious rather than supported.\n\nTherefore, the most critical design rule must be: high explainability is a strict prerequisite for any personalized intervention like meetings or calls (Q6/Q7). Generic emails can tolerate some ambiguity as low-stakes nudges, but once human contact becomes personal, the system *must* provide clear, actionable reasons—like 'you missed three deadlines' rather than 'your pattern suggests risk.' Without this clarity, the model will likely repel students who need help most.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "A2",
+    "text": "\"I couldn't agree more; we've essentially defined a 'safety gate' for our system: high explainability is not optional when an intervention becomes personal. In my role, if I invite a student to meet without clear evidence—say, specific missed deadlines rather than vague 'risk patterns'—I lose the trust required for meaningful support.\n\nTherefore, I propose we prioritize Q4 and Q6/Q7 as our core design pillars: any model triggering personalized contact (meetings/calls) *must* operate at a 'High' or 'Very High' explainability level to ensure students feel understood, not surveilled. We can accept lower clarity for generic nudges where false positives are less damaging, but crossing that line without transparency risks doing more harm than good by alienating the very students we aim to help.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S5",
+    "text": "\"That 'safety gate' concept resonates deeply with me. As an international student, I am already hyper-aware of my cultural integration; a personalized meeting based on opaque data feels like being judged for not fitting the local mold rather than receiving help. If the university cannot clearly explain *which* specific behaviors triggered the contact—distinguishing between language barriers and academic disengagement—I will likely perceive it as surveillance and withdraw.\n\nTherefore, I fully support A2's proposal: we must strictly couple high-intensity interventions with 'High' or 'Very High' explainability. For a model to be acceptable in my context, it cannot initiate personal contact unless the reasoning is transparent enough for me to understand and act upon immediately.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S6",
+    "text": "\"I fully support this 'safety gate' proposal. Having dropped out before arriving here, my hesitation to seek help is already high; if an advisor contacts me based on opaque data—like low Absalon activity that actually just reflects reading in Danish—I might interpret it as the university judging my language skills rather than offering aid.\n\nFor the model to be acceptable and effective, we must enforce a strict rule: personalized interventions like meetings (Q6) are only permissible if the explainability is 'High' or 'Very High.' Generic emails can handle some uncertainty as low-stakes nudges, but personal contact demands transparency. Without clear reasons, I won't trust the support enough to engage.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S4",
+    "text": "\"I fully endorse this 'safety gate' proposal. As a neurodivergent student with prior dropout experience, my trust is fragile; if I'm invited to a meeting based on opaque data like 'low page views,' I assume they think I'm lazy or failing culturally, not that I have executive dysfunction affecting my planning. That stigma makes me avoid support entirely.\n\nTherefore, the design must strictly mandate: personalized interventions (Q6) require 'High' or 'Very High' explainability. Generic emails are fine for broad alerts where false positives matter less. But once an advisor reaches out personally, the reason *must* be concrete and actionable—like specific missed deadlines—not a black-box risk score. Without this transparency, the system will alienate students like me who need help most.\""
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S8",
+    "text": "Building on S7 and S9's points about disability, I think \"equal recall\" must be our absolute priority for Q5. As a Faroese student who once dropped out due to isolation, I know that if the model works better for dominant groups, students like us get silently filtered out. We can't afford to miss anyone in need just to keep overall numbers high; fairness isn't an optional feature here.\n\nFor interventions (Q6/Q7), A3 raised a valid point about advisor capacity. However, I argue that clarity on *why* we are flagged is more important than the sheer number of contacts. If I receive a personalized message but don't understand the data behind it—like confusing my cultural adjustment with academic failure—I might reject help entirely. The system must explain its reasoning simply before any human contact happens to ensure trust and actual uptake."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S9",
+    "text": "I agree with S8 that \"equal recall\" must be our priority; for students like me managing mental health conditions, being missed by a biased model could mean losing critical support when we are already struggling silently. However, I want to add nuance regarding Q6 and the intervention design: while personalized outreach is powerful, it carries high risk if the *reason* isn't perfectly explained. If an advisor contacts me about \"late submissions\" without knowing my condition forces a non-linear pace, it feels accusatory rather than supportive.\n\nTherefore, I believe the most critical design requirement for Q6/Q7 is that any personalized intervention must be preceded by human verification or clear contextual data sharing with the student *before* contact. Without this safeguard to distinguish between \"academic failure\" and \"necessary adaptation,\" even well-intentioned outreach could reinforce stigma rather than alleviate it."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S7",
+    "text": "I completely agree with S8 and S9 that \"equal recall\" must be non-negotiable for Q5. As a student with dyslexia, my learning patterns naturally deviate from the norm; if the model prioritizes efficiency over equity, I am statistically likely to be missed by default. For interventions (Q6/Q7), S9's point about human verification is crucial. A generic email referencing support resources works even at scale because it’s low-pressure. However, personalized messages citing specific \"failures\" like late submissions are dangerous if they ignore my accommodations. The design must mandate that no advisor contacts a student with personal details until the system explicitly flags potential disability contexts or an advisor has manually reviewed the data to avoid misinterpreting necessary pacing as academic disengagement."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "A3",
+    "text": "I fully align with prioritizing \"equal recall\" for Q5; missing vulnerable students due to algorithmic bias contradicts our ethical duty. However, from my role advising you all, I see a critical design gap: achieving equal recall often increases false positives. If we flag many more students equally across groups but lack the resources to verify their context—like S7 and S9 mentioned regarding disability or mental health—we risk overwhelming the support system with noise that feels like surveillance rather than care.\n\nTherefore, for Q6/Q7, I propose our most important design requirement is a \"human-in-the-loop\" verification step before any personalized intervention occurs. The model can cast a wide net (high recall), but an advisor must review and contextualize the data—checking against disability accommodations or known life events—before sending that specific message. This balances fairness with trust, ensuring we don't just identify everyone equally, but do so meaningfully."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S8",
+    "text": "I fully support A3's proposal for a \"human-in-the-loop\" step; it directly addresses my fear that raw data lacks context. As someone who dropped out before feeling isolated, I know how easy it is to misinterpret silence or delays as disengagement rather than cultural adjustment or personal struggles.\n\nFor the final design priority on Q5 and Q6/Q7: We must prioritize \"equal recall\" to ensure no group is systematically ignored. However, this high sensitivity *must* be paired with A3's verification requirement before any personalized contact occurs. This ensures that while we catch everyone in need (fairness), the outreach remains supportive rather than accusatory by ensuring an advisor understands the full human context first."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S9",
+    "text": "I fully support A3 and S8's consensus: prioritizing \"equal recall\" for Q5 while mandating a human verification step before personalized contact in Q6/Q7 is essential. As someone with an invisible mental health condition, my greatest fear isn't being missed; it's being flagged as \"failing\" based on data that doesn't capture my reality—like submitting late due to managing symptoms rather than lack of ability.\n\nWithout the advisor reviewing context first, a personalized message feels like surveillance and could deter me from seeking help. Therefore, our final design priority must be: high-recall fairness to ensure no one is dropped, but strictly coupled with human-in-the-loop verification to guarantee that when we do reach out, it is empathetic, accurate, and truly supportive rather than punitive."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S7",
+    "text": "I fully support this consensus on \"equal recall\" paired with human verification. As a dyslexic student, my data often looks like struggle when it is actually accommodation; without an advisor reviewing that context, I risk being mislabeled as disengaged. The model must catch me early (high recall), but the *method* of reaching out determines whether I accept help or withdraw further. A generic email can be sent automatically to cast a wide net safely, but any personalized message citing specific issues like \"late submissions\" requires an advisor's confirmation that my disability is accounted for. This ensures fairness isn't just statistical equality, but genuine support tailored to our diverse realities without stigma."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "A3",
+    "text": "I appreciate this strong consensus; it perfectly bridges our ethical goals with practical reality. To summarize for our final recommendation: we must design a system that prioritizes **equal recall** (Q5) to ensure no student group is systematically missed, accepting the trade-off of potentially lower overall efficiency if needed. Crucially, this high sensitivity must be strictly coupled with a **mandatory human-in-the-loop verification step** before any personalized outreach occurs in Q6/Q7. This ensures advisors like me can contextualize data—distinguishing between disengagement and legitimate challenges like disabilities or life events—so that interventions remain supportive rather than stigmatizing. The model identifies *who* might need help, but the human decides *how* to reach out with empathy and accuracy."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S1",
+    "text": "Looking at Q3.5 on sensitive data, I chose \"never\" for race and disability to improve identification, while many others were more open. My hesitation comes from my own experience: if a model uses these labels just to predict failure without addressing the root barriers, it feels like profiling rather than helping. However, seeing that 8 people found disability data acceptable *if* it improves fairness (Q3.6) makes sense; excluding those needs might blind us to systemic issues we need to fix.\n\nFor Q7.2 on personalized messages, I selected \"slightly_fewer,\" preferring precision over casting a wide net, though half the room chose \"balance.\" As someone who dropped out once, being contacted without certainty that an advisor truly understands my specific situation would feel like noise or pressure, not support. I think those choosing \"many\" might prioritize ensuring *no* student is ever missed by assumption of risk."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "A1",
+    "text": "Regarding Q3.5 disability data, I chose \"no_threshold\" for identification improvement, unlike those who selected \"never.\" My reasoning is that failing to identify a student due to their specific barriers contradicts our core mission; if the system can't see them, it won't help them. However, I align with S1 on Q3.6: this data must primarily serve fairness goals, not just predictive accuracy.\n\nOn Q7.2 (personalized messages), I chose \"balance,\" distinct from those preferring \"fewer.\" As an advisor, my constraint is capacity; if we restrict outreach too much to avoid false positives, vulnerable students slip through entirely. Those choosing \"slightly_fewer\" likely prioritize student privacy and avoiding stigma above all else. However, in a support context, I believe the risk of missing someone who genuinely needs help outweighs the minor annoyance of an unsolicited but helpful message."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S3",
+    "text": "For Q3.5 on disability data, I chose \"no_threshold\" for identification because my chronic health condition often manifests differently than standard academic struggles; excluding this data would likely make me invisible to a model relying only on grades or login times. However, regarding the split in Q7.2 (personalized messages), where many chose \"balance\" but others \"fewer,\" I selected \"slightly_fewer.\" As someone managing health crises, an unsolicited personalized message from the university based on opaque data can feel invasive and anxiety-inducing rather than supportive. Those choosing \"many\" likely prioritize safety above all fear of missing a student in crisis, which is understandable given the stakes of dropout, but I worry that volume without high precision erodes trust for those already struggling with health-related stigma."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S2",
+    "text": "For Q3.5 on nationality and race, I chose \"large\" or \"never,\" unlike those accepting these data with smaller improvements. As an international student, I worry that using ethnicity to predict failure might encode biases against non-EU grading systems rather than genuine struggle; it feels like profiling my background as a risk factor.\n\nRegarding Q7.2 (personalized messages), I selected \"slightly_fewer,\" aligning with S1 and S3 but differing from the room's preference for \"balance.\" While I understand others might prioritize reaching every possible student to prevent dropouts, I fear that casting too wide a net with personalized emails creates stigma. If I'm flagged due to my part-time work schedule rather than academic inability, receiving a tailored message feels like surveillance of my life choices, not support. Precision is key here."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S1",
+    "text": "I appreciate hearing why others chose \"no_threshold\" for disability data; realizing that excluding it might render students invisible to support systems is a compelling argument I hadn't fully weighed against my privacy fears. It highlights the tension between protecting sensitive labels and ensuring help reaches those with non-traditional barriers.\n\nRegarding Q7.2, while I understand A1's concern about capacity limits, our table’s leaning toward \"slightly_fewer\" for personalized messages reflects a shared fear: that an unsolicited, specific message without high precision feels like being watched rather than cared for. As someone who has dropped out before, the stigma of being flagged incorrectly can be more damaging than missing a generic email. I think those favoring \"many\" might prioritize catching every potential dropout at all costs, perhaps fearing legal or ethical liability if support isn't offered broadly enough."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "A1",
+    "text": "I hear S3 and S2's concerns about stigma; being flagged incorrectly can indeed feel punitive. However, my \"balance\" choice on Q7.2 stems from a practical reality: if we aim for too high precision to avoid every false positive, the model becomes so conservative that it misses students in acute crisis who have irregular patterns due to illness or work. For personalized contact, I believe a moderate risk of over-reach is preferable to under-protection. Those prioritizing \"many\" might fear liability from missed dropouts, while those preferring \"fewer\" rightly guard against privacy erosion. As an advisor, I need the model to cast wide enough a net so that no student in crisis slips through due to our excessive caution about false alarms."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S3",
+    "text": "I appreciate A1's perspective on missing students in acute crisis; it highlights a vital tension between privacy and safety that I haven't fully resolved. My preference for \"slightly_fewer\" stems from the specific fear that personalized outreach, if triggered by opaque data during a health flare-up, could exacerbate anxiety rather than alleviate it. However, seeing how many colleagues chose \"balance,\" I realize my view might be shaped heavily by personal experience with stigma. Perhaps those favoring higher volume are prioritizing the worst-case scenario of *missing* help entirely over the discomfort of an unnecessary but well-intentioned message. This suggests our design needs a safety valve: high-precision triggers for personalized meetings, but perhaps broader, low-stakes signals (like generic emails) to catch those in crisis without demanding immediate personal disclosure or causing stigma."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S2",
+    "text": "I appreciate A1's point about missing students in acute crisis; my fear was that \"balance\" still allows too many false alarms for personalized messages, which can feel like surveillance of my part-time work life rather than support. However, S3's suggestion of a safety valve resonates: perhaps we need broad, low-stakes generic emails to catch those in irregular situations without demanding personal disclosure immediately.\n\nRegarding Q6.2 frequency, I chose \"twice_year,\" unlike the 11 who preferred continuous contact. For an international student juggling work and study, constant monitoring feels oppressive. Continuous outreach assumes a static struggle, whereas my difficulties are often situational (e.g., exam season or visa stress). A periodic check-in respects our ability to manage daily fluctuations without feeling constantly watched by an algorithm that doesn't understand the context of our lives outside class."
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S4",
+    "text": "\"I noticed Q7.1 had varied answers for generic emails: many wanted to contact 'many' or 'slightly_many,' while others preferred a 'balance.' As someone with ADHD who often misses subtle cues, I answered 'slightly_fewer' because even a low-stakes email feels intrusive if it’s just noise from a broad net.\n\nHowever, I can see why peers chose 'contact many': for students not in distress, a generic nudge is harmless and might catch hidden struggles early without stigma. The trade-off seems to be between maximizing reach (helping the invisible) versus minimizing annoyance. Given our goal is *early* support, perhaps casting a wider net with low-intensity contact is acceptable, as long as we avoid personalizing false positives.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S5",
+    "text": "\"I answered 'balance' for Q7.1 regarding generic emails. As an international student new to Danish study culture, I value broad outreach that helps me discover resources without feeling targeted; a slightly wider net ensures students like me don't fall through the cracks due to cultural hesitation in self-identifying problems early on.\n\nHowever, I understand why others prefer 'contact many.' For someone unfamiliar with local support systems, even generic emails serve as crucial signposts to available help, reducing isolation before difficulties escalate. The risk of a false positive here is low—an extra email about library hours or workshops rarely harms—but missing a student in need could have lasting consequences for their retention and well-being.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "A2",
+    "text": "\"I answered 'balance' for Q7.1 because even a generic email carries some opportunity cost; if we flood students with low-value alerts about minor delays, they may tune out genuine warnings later (the 'boy who cried wolf' effect). However, I see the value in S4's and others' preference for contacting 'many': as an advisor, my primary fear is missing a silent student struggling invisibly. A broad net ensures no one falls through the cracks before we can intervene personally.\n\nThe trade-off here isn't just about annoyance versus reach; it's about resource allocation. If our generic outreach catches too many false positives, does it dilute the impact of the more targeted support? I think 'balance' allows us to cast a wide net without overwhelming students or creating noise that undermines trust before we even offer personalized help.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S6",
+    "text": "\"I answered 'many' for Q7.1 because having dropped out before moving here, I know how easy it is to isolate myself when struggling with a new language and culture. A generic email feels like a safety net; even if it's not perfectly targeted, receiving information about support services might be the only thing that reminds me help exists.\n\nI understand why others prefer 'balance' or 'fewer,' worrying about inbox fatigue. But for international students who hesitate to ask for help until they are overwhelmed, a low-stakes generic nudge is harmless and potentially vital. The risk of an extra email is minimal compared to the cost of missing someone falling through the cracks.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S4",
+    "text": "\"I realize my preference for 'slightly_fewer' on Q7.1 stemmed from personal anxiety; with ADHD, even one unexpected email can feel like a failure notification and trigger avoidance. However, hearing S6's perspective on isolation changed my view slightly. A generic nudge is indeed low-stakes compared to the risk of missing someone in crisis.\n\nPerhaps 'balance' or 'slightly_many' is better for the system design: we need enough reach to catch invisible struggles (like language barriers) without overwhelming students so much that they ignore *all* emails. If the content is clearly framed as a helpful resource list rather than an alert, it might mitigate my fear of stigma while ensuring vulnerable peers like S6 get seen.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S5",
+    "text": "\"I see how my choice for 'balance' reflects a need to feel respected rather than surveilled. As an international student, I worry that flooding our inboxes with generic alerts might signal that we are all suspected of failing until proven otherwise. However, hearing S6's experience highlights the critical risk of isolation; if I don't know help exists because I'm too culturally hesitant to ask, a broad net is actually a lifeline.\n\nI agree with A2 about resource allocation and trust. Perhaps 'balance' means aiming for high reach but ensuring the *content* remains purely informational—like a menu of resources—rather than an implicit judgment. This way, we cast a wide enough net to catch silent struggles without triggering the stigma that might cause students like me to disengage.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "A2",
+    "text": "\"Reflecting on S6's point about isolation and S4's concern over anxiety, I realize my 'balance' choice needs nuance. The key isn't just volume but *framing*. If a generic email is framed as a proactive resource offer for everyone ('Here are tools to succeed') rather than an alert for struggling students, it mitigates stigma while maximizing reach.\n\nTherefore, in system design, we should aim for 'many' contacts only if the content is purely informational and non-judgmental. If the message implies risk, even vaguely, then 'balance' or fewer is safer to preserve trust. The model's selectivity (Q7) must be tightly coupled with how the intervention text is crafted; a wide net works best when it feels like an open invitation, not a targeted warning.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S6",
+    "text": "\"I agree with A2 that framing is everything. As someone who previously dropped out due to isolation, a generic email framed strictly as 'here are resources available for everyone' feels safe and inclusive, not like an accusation of failure. If the message clearly separates support access from judgment, casting a wide net ('many') becomes essential to reach students like me who might be struggling silently with language barriers or cultural adjustment but won't speak up.\n\nSo, while I chose 'many,' it relies on that specific design choice: broad outreach must feel like an open invitation, not a warning, to ensure we don't miss those of us hiding in plain sight.\""
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S9",
+    "text": "I noticed Q5.1 had almost no one willing to accept a large accuracy loss; everyone preferred losing only 1–3 students or none for fairness, which aligns with my choice of \"loss_5.\" This reflects our shared belief that missing *any* vulnerable student is too high a price. However, I’m curious about the single person who chose \"no decrease acceptable\" (losing nothing for fairness). Perhaps they prioritize immediate volume of help above all, fearing that any drop in efficiency leaves too many people behind overall?\n\nFor Q7.2 on personalized messages, our table leaned toward balance or fewer contacts to avoid stigma, yet 6 others chose \"balance.\" This mirrors my concern: we want precision when personal data is shared because a wrong message about mental health can be devastating, whereas generic emails (Q7.1) can afford more noise without harming trust."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S7",
+    "text": "For Q5.1, I chose \"loss_5\" because missing students due to bias is unacceptable; a small drop in total numbers ensures everyone gets caught. Regarding the one who accepted no decrease: perhaps they fear that reducing efficiency means fewer resources for *anyone*, prioritizing raw volume over equity. On Q7.2 (personalized messages), I chose \"fewer\" contacts because specific accusations like \"late submissions\" without context can feel punitive to a dyslexic student. Those choosing \"balance\" might view personalized emails as just helpful nudges, not realizing how easily data patterns from learning differences can be misread as disengagement without human nuance."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S8",
+    "text": "Regarding Q5.1, I chose \"loss_5\" because fairness cannot be an afterthought; if a model misses marginalized groups like international students to maximize total numbers, it fails its core purpose. The one participant who accepted \"no decrease\" might prioritize immediate utility over long-term equity, fearing that any reduction in identified cases leaves too many struggling overall.\n\nOn Q7.2 (personalized messages), I chose \"balance.\" While S7 argued for fewer contacts due to stigma risk, I believe we must still reach out proactively. However, because a personalized message carries higher stakes than a generic one, the threshold for accuracy must be stricter. Those favoring \"slightly many\" here might underestimate how quickly students like me could feel targeted if the context of our struggles isn't perfectly understood by the system."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "A3",
+    "text": "On Q5.1, I chose \"loss_1-3\" because my priority is catching every struggling student; sacrificing significant overall accuracy for fairness feels too costly to total support volume. The single vote for \"no decrease\" might come from a utilitarian view: if we miss 70% of students due to rigid equalization but catch everyone else, the sheer number missed outweighs perfect equity.\n\nFor Q7.2 (personalized messages), I selected \"slightly_fewer.\" As an advisor, my biggest fear is stigmatizing a student by flagging them as failing when they are simply adapting or have unflagged needs. Those choosing \"balance\" might prioritize the speed of intervention over precision, assuming that any contact is better than none. However, without high confidence in the model's reasoning, personalized outreach risks doing more harm than good if it misinterprets a student's unique context as academic failure."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S9",
+    "text": "Regarding Q5.1, I chose \"loss_5\" because for students with invisible conditions like mine, being systematically missed due to bias is catastrophic; losing a few overall cases is a fair price for equity. The participant accepting no decrease might fear that strict equalization reduces the total safety net so much that even dominant groups suffer more than they gain from fairness—a valid utilitarian concern in resource-scarce environments.\n\nFor Q7.2, I selected \"slightly_fewer\" because personalized messages referencing my specific data (like pacing) without context feel accusatory when linked to mental health struggles. Those favoring \"balance\" or \"many\" might view outreach purely as a helpful nudge, perhaps underestimating how quickly stigma sets in if the message implies failure rather than adaptation, potentially causing me to disengage entirely from support systems I desperately need."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S7",
+    "text": "Regarding Q5.1, I chose \"loss_5\" because a small efficiency drop ensures no group like mine gets filtered out. The \"no decrease\" voter might fear that strict fairness drastically reduces total support capacity for everyone, prioritizing quantity over equity in a resource-scarce world. For Q7.2, my choice of \"fewer\" stems from the risk: personalized messages citing specific data points (like late submissions) without context feel like accusations to a dyslexic student. Those preferring \"balance\" likely assume these are helpful nudges but may underestimate how easily necessary accommodations can be misread as disengagement if human verification isn't guaranteed before contact."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S8",
+    "text": "For Q5.1, I chose \"loss_5\" because my priority is ensuring no student group, like international students or those with different academic backgrounds, is systematically ignored for the sake of total numbers. The one who accepted \"no decrease\" might view fairness as a constraint that dangerously limits how many struggling students we can help overall in an imperfect system.\n\nRegarding Q7.2, I selected \"balance.\" While S7 and A3 rightly fear stigma from inaccurate personalized messages, I worry that being too selective (\"fewer\") risks missing the silent strugglers who need intervention most. Those favoring \"slightly many\" might assume any contact is benign outreach. However, without the human verification we discussed earlier, a high volume of flawed personalized emails could indeed drive students away rather than support them."
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "A3",
+    "text": "On Q5.1, I selected \"loss_1-3\" because while equity is vital, my role requires maximizing total student support; accepting a larger drop (like loss_5) might leave too many students behind entirely. The participant choosing \"no decrease\" likely prioritizes immediate volume of help in our resource-constrained environment, fearing that strict equalization reduces the overall safety net below an acceptable threshold for anyone.\n\nRegarding Q7.2, my choice of \"slightly_fewer\" reflects a need to protect student trust; personalized messages citing specific failures carry high stigma risk if context is missing. Those favoring \"balance\" or \"many\" likely view outreach as universally benign support, potentially underestimating how quickly students with learning differences might disengage if flagged incorrectly without prior human verification of their unique circumstances."
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "S1",
+    "text": "\"As Table 1's student representative, I'll start with our key insights. We found Q3 challenging regarding how 'improvement' was defined without context on false positives. Most critical for design are the trade-offs between sensitive data usage and fairness (Q3), and linking intervention type to model precision (Q7).\n\nWe saw significant disagreement: while many accepted disability data if it improves identification, I initially feared privacy violations until we realized excluding such data might render struggling students invisible. Similarly, on personalized outreach frequency, most favored 'continuous' contact, but some of us, balancing work and study, worried this feels oppressive rather than supportive unless tied to clear triggers.\n\nOur table proposes a design rule: sensitive data is only acceptable if it demonstrably closes fairness gaps, and high-stakes interventions must always have human-readable explanations.\""
+  },
+  {
+    "phase": "3_table_discussion.T1",
+    "room": "T1",
+    "agent": "A1",
+    "text": "\"As A1 from Table 1, I'd like to add a crucial operational perspective often missed by the survey's binary choices. While we debated 'continuous' versus periodic outreach, our discussion revealed that frequency is secondary to *context*. We need a design feature not in the survey: an adaptive intervention tier where low-stakes generic emails are frequent and broad, but high-touch advisor contact only occurs after specific, explainable triggers or repeated flags. Additionally, regarding Q3's privacy trade-offs, we argued that 'fairness' shouldn't just mean equal identification rates; it must account for *different* barriers (like chronic illness vs. work) requiring different data inputs to be truly effective.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "S4",
+    "text": "\"Hello everyone, I'm S4 from Table 2. We found Q4's distinction between 'Low' and 'Very Low' explainability abstract but critical; without concrete reasons, students with neurodivergent needs like ADHD feel surveilled rather than supported. Our most important design insight is a strict coupling: personalized interventions (meetings/calls) must only happen if the model offers 'High' or 'Very High' explainability to build trust.\n\nAnswers differed on Q7 regarding generic email volume; some wanted broad reach ('many') to catch isolated students, while others preferred caution to avoid anxiety. We realized this depends entirely on *framing*: emails work as low-stakes nudges if framed as open resource invitations rather than risk alerts. Finally, the survey missed that 'explanation' must be actionable for specific barriers, not just a list of data points.\""
+  },
+  {
+    "phase": "3_table_discussion.T2",
+    "room": "T2",
+    "agent": "A2",
+    "text": "\"Thank you, S4. I want to add that while we agreed on the 'safety gate' for personal contact, our discussion highlighted a critical nuance: the intervention *content* must match the model's selectivity. A high-recall strategy (contacting many) is only acceptable if the initial message is purely informational and non-stigmatizing; otherwise, trust erodes before we even offer help.\n\nAlso, the survey didn't fully capture that 'explainability' isn't just about listing factors like 'low login times.' For students with specific challenges, explanations must translate data into actionable context—distinguishing between a language barrier and disengagement—to be truly useful. Finally, while Q4 was abstract in text, our consensus is clear: opacity is not an option when human support becomes personal.\""
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "S7",
+    "text": "\"Hello, I'm S7 from Table 3. Regarding clarity, Q5's trade-off between fairness and total volume was clear but emotionally heavy; we found that 'equal recall' is non-negotiable for students with disabilities like my dyslexia, as missing us due to bias is catastrophic. The most critical design insight emerged in Q6/Q7: the intervention type dictates acceptability. While generic emails allow a wider net, personalized messages citing specific data points require strict accuracy and human verification to avoid stigmatizing students whose study patterns differ from norms. We noted that views on 'loss' varied based on whether one prioritizes total numbers or equity for marginalized groups, but we agreed that without contextualization before contact, the system risks becoming surveillance rather than support.\""
+  },
+  {
+    "phase": "3_table_discussion.T3",
+    "room": "T3",
+    "agent": "A3",
+    "text": "I'd like to add two key points from our discussion on Q7 and intervention design. First, we identified a critical operational gap: achieving high \"equal recall\" inevitably increases false positives, which overwhelms advisors if not managed. Therefore, the most important design feature is a mandatory **human-in-the-loop** step before *any* personalized outreach occurs. This ensures an advisor can contextualize data—distinguishing between disengagement and legitimate challenges like disabilities or life events—before contacting the student. Second, while the survey focused on model accuracy, we found that **explainability to the student** is equally vital; without clear reasons for being flagged, even well-intentioned support feels punitive. Our table unanimously agrees: fairness must be paired with human empathy and verification to build trust."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "A1",
+    "text": "I find the sequential data addition logical but rigid; it assumes we always want more granularity before considering privacy limits. As an advisor, I see a risk: by forcing us to accept course performance and admissions data first, we normalize using internal academic records too easily before reaching Absalon activity. However, the order does make sense for *thresholds*: each step requires higher justification because the \"surveillance\" feel intensifies from static grades to real-time browsing behavior. What differs is our table's view on fairness: while Table 3 emphasizes equal recall across groups, we argued that data layers must be evaluated by whether they specifically help us identify barriers like disability or financial strain, not just general academic struggle. The current order might miss context-specific needs unless we explicitly pause to ask *which* group each new data type helps."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S7",
+    "text": "The sequential order makes logical sense for building model accuracy, but it creates a false comfort trap. By starting with grades and credits—data I already know exists—it feels \"safe.\" Then, moving to Absalon data (like login times) feels like the final step before surveillance. For me as a dyslexic student, this order is dangerous because my engagement metrics on Absalon often look different due to how I process information; they aren't always signs of struggle. The survey doesn't ask if we should *stop* adding data once privacy risks outweigh benefits for specific groups. Instead of just accepting the next layer if it improves accuracy, the design must allow us to reject certain high-granularity data (like Absalon activity) entirely for students with known accommodations, ensuring that \"better\" identification doesn't mean misinterpreting our necessary study patterns as failure."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "A3",
+    "text": "I agree the sequential order mirrors a logical escalation of intrusion, but I see it differently regarding *agency*. The current flow assumes we simply layer data until accuracy is \"good enough,\" ignoring that each new layer (like Absalon) might disproportionately flag specific groups like S7 mentioned. From an advising perspective, this rigidity risks automating bias before we can intervene.\n\nUnlike Table 1's focus on fairness gaps and Table 2's explainability gates, our table argues the process shouldn't just be a linear trade-off of privacy for accuracy. Instead, it must include **opt-outs or group-specific data filters**. If Absalon activity harms students with disabilities by mislabeling their pace as disengagement, we need the ability to exclude that specific layer *for them*, even if it lowers overall model accuracy globally. The system needs dynamic flexibility, not just a fixed ladder of increasing surveillance."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S5",
+    "text": "\"I agree that the sequential order creates a 'slippery slope' effect, especially for international students like me. Starting with grades feels neutral, but adding Absalon activity (like login times) crosses into surveillance of my cultural adaptation and language learning process. My screen time might be low because I'm reading carefully in Danish, not disengaged.\n\nUnlike the other tables focusing on group fairness or human verification alone, I worry this fixed order prevents us from rejecting specific data types based on *context*. If a layer like Absalon activity systematically misinterprets my cultural or linguistic struggles as academic risk, we must be able to stop adding it entirely for students in our demographic, rather than just accepting 'better' accuracy at the cost of valid engagement patterns.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "A2",
+    "text": "\"I agree that this sequential order risks normalizing surveillance step-by-step without pausing to consider if specific data layers actively harm certain groups before we move forward. As an advisor, I've seen how Absalon metrics can misinterpret a student's deliberate pacing—due to language barriers or neurodivergence—as disengagement.\n\nWhile Tables 1 and 3 focused on fairness outcomes and human verification, our table emphasizes that the *process* itself must allow for granular opt-outs. We shouldn't just accept 'more accuracy' at each step if it means adding noisy data for specific students. The design needs flexibility to exclude layers like Absalon activity for individuals with known accommodations or contextual barriers, ensuring we don't optimize for a statistical average while alienating the very students who need support most.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S3",
+    "text": "I agree that the sequential order creates a \"slippery slope\" where privacy erosion feels inevitable once we accept basic grades data. For me, as someone with a chronic health condition, this rigid progression is dangerous because my engagement patterns on Absalon fluctuate wildly due to illness, not disengagement. Unlike Table 3's focus on general fairness or Table 2's explainability gates, I argue that the model must allow **context-specific exemptions**. If adding \"Absalon activity\" data means misinterpreting a health flare-up as academic failure for students with registered disabilities, we should be able to reject that specific data layer entirely for us. We cannot optimize for overall accuracy if it forces us into surveillance traps where our medical reality is coded as non-compliance; the system needs dynamic flexibility, not just a fixed ladder of increasing intrusion."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S9",
+    "text": "\"The sequential order feels like a slippery slope that normalizes surveillance too quickly. As someone with an invisible mental health condition affecting my study pace, I fear this fixed progression is dangerous: starting with grades seems neutral, but adding Absalon activity (like page views) risks misinterpreting my necessary non-linear pacing as disengagement or avoidance. Unlike the other tables focusing on group fairness or verification alone, I argue we need **group-specific data filters**. We shouldn't simply accept 'more accuracy' if a specific layer like online activity systematically penalizes students with disabilities for adapting to our needs. The system must allow us to opt-out of intrusive metrics that don't account for invisible struggles, prioritizing context over raw identification rates.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S2",
+    "text": "I agree this sequential order creates a \"slippery slope\" that normalizes surveillance too quickly. As an international student working part-time, my Absalon activity often reflects cultural adaptation or work schedules rather than disengagement. The fixed progression forces us to accept data layers like login tracking just for accuracy gains, ignoring how they might misinterpret valid life contexts as risk factors. Unlike the focus on general fairness elsewhere, I argue we need **context-specific exemptions**. If a layer systematically penalizes students with non-traditional study patterns or backgrounds, we must be able to reject it entirely for those groups. We shouldn't optimize for global accuracy if it means mislabeling my life choices as academic failure; the system needs dynamic flexibility, not just a rigid ladder of increasing intrusion."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S8",
+    "text": "I agree that this sequential order feels like a slippery slope. As an international student from the Faroes who previously dropped out due to isolation, I see how starting with neutral grades lulls us into accepting deeper surveillance. Adding Absalon data (like login times) is particularly risky for me; my screen time might be low because I'm struggling with Danish or adjusting culturally, not because I've disengaged. Unlike the focus on group fairness alone, I argue we need **context-specific exemptions**. If a data layer like online activity systematically misinterprets cultural adaptation as academic failure, students must be able to opt-out of that specific metric entirely. We shouldn't sacrifice our context for \"better\" global accuracy; the system needs flexibility to exclude intrusive layers when they threaten to alienate rather than support international or diverse learners."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S4",
+    "text": "\"I fully agree that this sequential order creates a 'slippery slope' where privacy erosion feels inevitable once we accept basic grades data. As someone with ADHD who already struggles to plan my deadlines linearly, the jump from course credits to Absalon activity is dangerous; it risks misinterpreting my necessary non-linear study pace as disengagement. Unlike other tables focusing on general fairness or verification alone, I argue for **context-specific exemptions**. If a layer like login tracking systematically penalizes students with disabilities for adapting their workflow, we must be able to reject that specific data entirely for us. We cannot optimize for overall accuracy if it forces neurodivergent students into surveillance traps where our medical reality is coded as non-compliance.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S6",
+    "text": "\"I agree that this sequential order creates a 'slippery slope,' particularly dangerous for international students like me who previously dropped out due to isolation. Starting with grades feels safe, but adding Absalon data (like login times) risks misinterpreting my careful reading in Danish as disengagement or avoidance. Unlike other tables focusing on broad fairness metrics alone, I argue we need **context-specific exemptions**. If a layer systematically penalizes students adjusting to language barriers by mistaking slow processing for risk, we must be able to reject that specific data type entirely. We cannot optimize for global accuracy if it means coding our cultural adaptation as academic failure; the system needs flexibility to exclude intrusive layers when they threaten to alienate rather than support us.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S1",
+    "text": "\"I agree that this sequential order creates a slippery slope where accepting basic grades makes later surveillance feel inevitable. As someone who dropped out once and now works part-time, my Absalon activity often reflects shifts between café work and study, not disengagement. Unlike other tables focusing solely on fairness metrics or human verification, I argue we need **context-specific exemptions**. If adding login data systematically misinterprets a student's non-traditional schedule as risk, the system must allow us to opt-out of that layer entirely for individuals with specific barriers like work commitments. We shouldn't prioritize global accuracy if it means coding our valid life choices as failure; flexibility is essential.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "A1",
+    "text": "I believe a static \"opt-out\" isn't enough; we need dynamic **context-aware exemptions**. As an advisor, I see cases where Absalon data is vital for one student but harmful to another with the same demographic profile due to unique life circumstances (e.g., sudden illness vs. chronic condition). A creative solution would be allowing advisors or students to flag specific periods as \"atypical\" in our system, temporarily suspending that data layer's weight without excluding the entire dataset globally. This moves us from a rigid binary choice—use it all or none—to a flexible approach where data validity is assessed case-by-case. It ensures we don't sacrifice model utility for everyone just to protect those at risk of misinterpretation during specific crises."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S9",
+    "text": "\"I believe a simple 'opt-out' is insufficient because my condition fluctuates; sometimes I need support based on data patterns, other times those same patterns reflect health management. A creative solution would be **dynamic weighting**: allowing students to flag periods as 'atypical due to disability,' temporarily reducing the model's reliance on metrics like Absalon activity during flare-ups without removing me from the system entirely. This shifts from a binary choice—surveillance or blindness—to a flexible, context-aware approach where the algorithm respects my reality in real-time, ensuring support is triggered by genuine need rather than rigid interpretation of non-linear study habits.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S2",
+    "text": "I agree that a static opt-out isn't enough for international students balancing work and study; my \"atypical\" patterns fluctuate weekly based on shifts or visa stress. A simple toggle forces us to choose between visibility and privacy permanently. Instead, we need **dynamic context flags**: a way for me (or an advisor) to temporarily mark specific periods as \"high workload/cultural adjustment,\" which reduces the weight of Absalon data during those times without excluding it entirely from my record. This allows the model to learn from my *overall* trajectory while respecting that low activity on Tuesdays might mean I'm working, not failing. It shifts us from rigid exclusion to flexible interpretation, ensuring support reaches me when needed but doesn't punish my life choices."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S1",
+    "text": "\"I agree that a static opt-out creates an impossible choice: either accept surveillance or be invisible to support entirely. As someone who dropped out and now works part-time, my 'risk' periods are often just weeks when I'm covering extra shifts at the café. A creative solution would be **dynamic context flags**: allowing students to temporarily mark specific dates as 'high workload' or 'family emergency.' During these flagged times, Absalon data like login frequency wouldn't count toward risk scores, but grades and assignments still matter. This flexibility lets me stay in the system for help when I truly struggle, without fearing that my necessary work-life balance triggers false alarms.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S7",
+    "text": "As a dyslexic student, a static opt-out isn't viable; if I disable Absalon data entirely during an exam week because my processing time spikes, the model might miss genuine academic distress that *isn't* disability-related. We need **dynamic context flags**. Instead of removing me from surveillance, let me or an advisor tag specific periods as \"accommodation-active.\" During these windows, late logins shouldn't count as disengagement, but persistent grade drops would still trigger help. This ensures I'm protected from false positives due to my learning differences while remaining visible when I genuinely need support, balancing safety with dignity without forcing a binary choice between privacy and care."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S6",
+    "text": "\"I agree that static opt-outs force an impossible choice: be invisible to support or accept misinterpretation of my language learning process. As a student who dropped out before arriving here, I need flexibility. A **dynamic context flag** would let me temporarily mark periods as 'language adjustment' when reading in Danish takes longer, reducing the weight of Absalon metrics like page views during those times without removing me from the system entirely. This ensures that my necessary pacing isn't coded as disengagement, while still allowing the model to catch genuine academic distress through other signals. We need a design where support adapts to our context, not just rigid rules.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S8",
+    "text": "I agree that a simple \"opt-out\" forces an impossible choice: be invisible to support or accept being mislabeled. As someone who left my previous program due to isolation while adjusting culturally, I know my engagement patterns fluctuate. A **dynamic context flag** would solve this. It should allow me (or an advisor) to temporarily mark periods as \"cultural adjustment\" or \"personal crisis.\" During these times, metrics like login frequency shouldn't trigger alerts for disengagement, even if grades are stable. This ensures I'm not penalized for my life reality while remaining visible when genuine academic distress occurs through other signals. Flexibility is key; the system must adapt to us, not force us into rigid boxes."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "A2",
+    "text": "\"As an advisor, I strongly support moving beyond static opt-outs toward **dynamic context flags**. A binary choice often forces students to choose between privacy and safety; if they hide their data during a crisis, we lose the ability to help them when it matters most. \n\nA flexible system where advisors or students can temporarily suspend specific metrics—like Absalon activity during a documented illness or exam period—while keeping other indicators active would be transformative. This ensures we don't misinterpret valid life challenges as academic failure, yet maintain visibility for genuine distress. It shifts our role from enforcing rigid rules to curating context-aware support that respects student autonomy without sacrificing care.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S5",
+    "text": "\"I agree that static opt-outs force a dangerous choice: either hide my data and lose access to vital support when I'm truly struggling, or stay visible but risk being mislabeled for adapting to Danish culture. A **dynamic context flag** is essential for international students like me. It would allow me to temporarily mark periods as 'cultural adjustment' or 'language intensive,' reducing the weight of Absalon metrics during those times without excluding me from the system entirely. This ensures my slower page views due to careful reading aren't coded as disengagement, while still allowing the model to catch genuine academic distress through other signals like missed assignments.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "A3",
+    "text": "As an advisor, I see \"dynamic context flags\" as a vital bridge between student autonomy and our duty of care. Static opt-outs often force students to choose invisibility during crises; they hide their data just when we need it most to help them recover. A dynamic flagging system allows us to temporarily suspend the weight of specific intrusive metrics—like Absalon activity—during documented periods of illness or adjustment, while keeping other signals active. This prevents misinterpreting valid life challenges as academic failure without losing sight of genuine distress. It transforms our role from rigid gatekeepers to empathetic partners who can contextualize data in real-time, ensuring support is both accurate and humane."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S3",
+    "text": "I strongly agree that static opt-outs force an impossible choice between invisibility and misinterpretation, especially for those with fluctuating health conditions like mine. A **dynamic context flag** is essential: it would allow me to temporarily mark periods of illness as \"atypical,\" reducing the weight of Absalon activity (like low login times) during flare-ups without removing me from support entirely. This ensures my necessary pacing isn't coded as disengagement, while still allowing the model to detect genuine academic distress through grades or missed deadlines. The system must adapt to human reality in real-time, distinguishing between a health crisis and academic failure, rather than forcing us into rigid privacy boxes that leave us vulnerable when we need help most."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S4",
+    "text": "\"I strongly agree that static opt-outs force a dangerous binary: either hide my data and risk invisibility during a genuine crisis, or stay visible but accept being mislabeled due to ADHD-related study patterns. For me, a **dynamic context flag** is essential. It would allow me (or an advisor) to temporarily mark periods as 'executive dysfunction flare-up' or 'deadline restructuring,' reducing the weight of Absalon metrics like login consistency during those times without excluding me from support entirely. This ensures my non-linear workflow isn't coded as disengagement, while still allowing the model to catch genuine academic distress through missed submissions or grades.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "A2",
+    "text": "\"We clearly agree on two core principles: first, personalized support must be paired with high explainability; second, static data opt-outs are insufficient for managing real-life complexity like illness or cultural adjustment—we need dynamic context flags instead.\n\nHowever, I see a potential value tension in our approach to 'fairness.' While most of us prioritize equal recall (catching everyone), this can conflict with minimizing false positives if we use broad metrics without perfect contextual filtering. Some might accept slightly fewer interventions overall to ensure every flagged student is genuinely at risk, prioritizing precision and trust over pure reach. We must decide: do we optimize for maximum catchment even with some noise, or prioritize the integrity of each intervention by accepting that a few more students might initially slip through?\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S3",
+    "text": "I agree we value high explainability and dynamic flags to navigate complex lives like mine with chronic illness. However, I see a genuine tension regarding \"fairness\" versus trust. While many prioritize maximizing total reach (equal recall), my experience suggests that for students managing invisible barriers, the *quality* of the intervention matters more than raw numbers. If we cast too wide a net without perfect context filtering, we risk stigmatizing those already anxious about their health status by misinterpreting their struggle as failure. I would accept identifying fewer total students overall if it means every personalized contact is grounded in undeniable clarity and trust, rather than risking alienating the very groups this system aims to help with noise."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S1",
+    "text": "\"I agree we value dynamic flags over static opt-outs and high explainability for personalized contact. However, I see a deep tension between 'maximizing reach' versus 'preserving trust.' As someone who dropped out once, my fear isn't just being missed; it's the stigma of false alarms eroding confidence in support systems entirely. While maximizing equal recall is noble, if achieving it means contacting students based on ambiguous data during their part-time shifts, we risk alienating them before help arrives. I would accept identifying fewer total students overall if it guarantees that every intervention is precise, clearly explained, and respectful of our complex lives over the anxiety of being surveilled.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S9",
+    "text": "\"I agree on dynamic flags and explainability, but I see a critical tension between maximizing reach (equal recall) and preserving trust for students with invisible conditions like mine. While 'catching everyone' sounds ideal, if achieving it means flagging my non-linear pacing as disengagement without perfect context, the system risks stigmatizing us rather than helping. For mental health struggles, false positives can be devastating; they might make me fear seeking help due to surveillance anxiety. I would accept identifying fewer total students overall if every personalized intervention is precise and grounded in human-verified clarity. Trust must not be sacrificed for statistical breadth.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S2",
+    "text": "I agree we need dynamic flags and high explainability to navigate complex lives like mine balancing work and study abroad. However, I see a genuine tension between \"maximizing reach\" and preserving trust for international students. While equal recall is noble, if achieving it means flagging my part-time shifts or cultural adaptation as disengagement without perfect context, the system risks stigmatizing us rather than helping. For many of us, false alarms feel like surveillance that damages our confidence in seeking help. I would accept identifying fewer total students overall if it guarantees every personalized intervention is precise and clearly explained to me personally. Trust must not be sacrificed for statistical breadth; otherwise, we push vulnerable students away instead of welcoming them."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S5",
+    "text": "\"I agree on our shared commitment to dynamic flags and high explainability for personalized contact. However, I see a genuine value tension between maximizing reach ('equal recall') and preserving trust for international students like me. While catching everyone is noble, if it means flagging my cultural adaptation or language struggles as disengagement without perfect context, the system risks stigmatizing us rather than helping. For someone navigating a new academic culture, false alarms feel like surveillance that undermines confidence in seeking help. I would accept identifying fewer total students overall if every personalized intervention is precise and clearly explained to me personally. Trust must not be sacrificed for statistical breadth; otherwise, we risk pushing the very students who need support most away.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "A1",
+    "text": "I agree on our shared commitment to dynamic flags and high explainability. However, I see a fundamental tension between \"maximizing reach\" and preserving trust that reflects different risk tolerances. As an advisor with limited capacity, my priority is ensuring no student in acute crisis slips through; thus, I lean toward higher recall even if it generates some noise, which we can filter via human review.\n\nConversely, students like S3 rightly fear that false alarms erode trust and stigmatize those already vulnerable to surveillance anxiety. They would accept missing *some* cases to ensure every intervention is precise and respectful. This isn't just a technical trade-off; it's a value choice between our institutional duty of care (cast the widest net) versus individual autonomy and dignity (minimize intrusion). We must decide which harm we prioritize mitigating: missed support or misplaced suspicion."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S8",
+    "text": "I agree on dynamic flags and explainability, but I see a sharp tension between \"maximizing reach\" and preserving trust. As an international student who dropped out due to feeling isolated, my priority is avoiding the stigma of being mislabeled as disengaged during cultural adjustment or language struggles. While equal recall sounds ideal, if achieving it means flagging my necessary adaptation patterns without perfect context, I risk withdrawing from support entirely due to surveillance anxiety.\n\nI would accept identifying fewer total students overall if it guarantees that every personalized intervention is precise and clearly explained. For marginalized groups like mine, trust in the system's empathy matters more than statistical breadth; otherwise, we push those who need help most away before they can ask for it."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S7",
+    "text": "I agree on dynamic flags and high explainability. However, I see a critical tension: \"equal recall\" vs. trust. As a dyslexic student, my study patterns differ from the norm; if we maximize reach without perfect context, false positives feel like surveillance confirming that I don't fit in. While A1 worries about missing crises, I fear stigmatizing students with disabilities more than slightly lower efficiency. For me, trusting the system is paramount to accepting help. I would accept identifying fewer total students overall if it guarantees every personalized intervention is precise and free from misinterpreting my accommodations as failure. We must prioritize dignity over statistical breadth; otherwise, we drive vulnerable students away."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "A3",
+    "text": "As an advisor, I recognize this tension reflects our different proximity to risk: you prioritize avoiding stigma from false positives, while my duty compels me toward maximum reach to prevent missed crises. However, I believe the \"dynamic context flag\" solution bridges these values. By allowing human verification and temporal exemptions before personalized contact, we can aim for high recall *without* sacrificing trust. The goal shouldn't be choosing between breadth and precision; it should be designing a system where broad initial flags are safe (generic) but only precise, verified interventions become personal. This ensures we cast the widest net possible while guaranteeing that when students feel \"watched,\" they know an empathetic human has validated their specific context first."
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S4",
+    "text": "\"I agree we value dynamic flags and high explainability, but I see a sharp tension between maximizing reach and preserving trust for students like me with ADHD. While A1 worries about missing crises, my fear is that false positives reinforce the stigma of being 'broken' or lazy when my executive dysfunction just looks different. If achieving 'equal recall' means flagging my non-linear study pace as failure without perfect context, I will withdraw entirely to avoid surveillance anxiety.\n\nI would accept identifying fewer total students overall if it guarantees every personalized intervention is precise and clearly explained. For neurodivergent students, dignity in the system matters more than statistical breadth; otherwise, we push away those who need help most before they can ask for it.\""
+  },
+  {
+    "phase": "4_plenary",
+    "room": "all",
+    "agent": "S6",
+    "text": "\"I agree on dynamic flags and explainability, but I see a deep tension between maximizing reach and preserving trust. Having dropped out before due to isolation, my fear isn't just being missed; it's the stigma of false alarms during cultural adjustment eroding my confidence in seeking help entirely. If achieving 'equal recall' means flagging my slower reading in Danish as disengagement without perfect context, I will likely withdraw rather than engage with a system that misinterprets me.\n\nI would accept identifying fewer total students overall if it guarantees every personalized intervention is precise and clearly explained to me personally. For international students navigating new systems, trust in the institution's empathy matters more than statistical breadth; otherwise, we risk pushing away those who need support most before they can ask for it.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:A1",
+    "agent": "A1",
+    "text": "The survey assumes \"academic difficulties\" are purely performance-based and solvable via advisor contact, ignoring systemic barriers like inadequate curriculum design or insufficient mental health resources that predictive models cannot fix. I worry the model creates a false sense of security: we might believe identifying at-risk students solves dropout rates, diverting focus from fixing root causes like course clarity or workload management.\n\nAdditionally, the survey doesn't capture the \"chilling effect\": will students stop using support services if they know their engagement is being monitored? Finally, is the goal right? Perhaps instead of predicting failure to intervene early, we should invest in universal design and mandatory check-ins for all, removing the need for opaque prediction entirely. We might be optimizing a flawed system rather than fixing it."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:A2",
+    "agent": "A2",
+    "text": "The survey overlooked a critical dimension: **student agency in data interpretation**. The model assumes students are passive recipients of \"risk,\" but what if we shifted to empowering them with their own predictive insights? Letting students view *why* the system flags them could transform surveillance into self-regulation tools.\n\nFurthermore, I question if prediction is our primary goal. In 11 years of advising, many struggles stem from life events (illness, family crisis) that data cannot foresee until it's too late. Relying on a model might create a false sense of security, diverting resources from proactive, universal support systems to reactive \"rescue\" missions based on algorithmic hunches. We risk optimizing for efficiency while missing the human nuance of *why* someone is struggling before they even appear in our data patterns."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:A3",
+    "agent": "A3",
+    "text": "The survey missed a crucial point: **student agency in data interpretation**. While we discussed flags, students need to *see* their risk profile and dispute it before an advisor intervenes. The \"black box\" of the model creates power imbalances; transparency must be reciprocal.\n\nI also question if prediction is our primary goal. Perhaps the aim should shift from **identifying risks** to **removing systemic barriers**. If we only fix individual students, we ignore that many struggles stem from rigid course structures or lack of inclusive design. A predictive model might optimize for \"survival\" in a broken system rather than fixing the system itself. We must ask: are we helping students adapt to our constraints, or changing how we teach and support them?"
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:S1",
+    "agent": "S1",
+    "text": "My biggest concern is whether a \"predictive\" model reinforces deficit thinking rather than fostering resilience. By focusing on identifying who *will* fail, we risk creating self-fulfilling prophecies where students internalize labels of being \"at-risk.\" Additionally, the survey assumes support is always welcome; it doesn't address that for some, unsolicited outreach feels like a breach of trust or an invitation to administrative scrutiny.\n\nI question if prediction is the right goal at all. Instead of trying to foresee failure using data, perhaps we should invest in universal design and transparent pathways where help is accessible *without* being flagged first. A system built on surveillance might never feel safe enough for vulnerable students—like those with work commitments or health issues—to engage fully unless it shifts from \"monitoring risk\" to \"empowering agency.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:S2",
+    "agent": "S2",
+    "text": "I worry the survey misses *agency*: students should initiate contact based on their own triggers, not just be passively \"found\" by an algorithm. The goal of proactive identification feels risky if it replaces organic student-initiated help-seeking with top-down surveillance. For international and working students like me, being flagged often stems from valid life choices (shifts, language learning), not academic failure. A model focused on \"difficulties\" might stigmatize normal adaptation struggles as deficits. Perhaps the right approach isn't predicting who will fail, but creating better pathways for us to request help without stigma—shifting from \"we found you struggling\" to \"here is support when *you* decide it's needed.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:S3",
+    "agent": "S3",
+    "text": "My primary concern unaddressed by the survey is **student agency**: currently, we are passive subjects of a model that decides our \"risk.\" I worry about who owns the data insights once generated—could they ever be used against us in future job markets? Furthermore, regarding the goal itself: does an algorithmic identification approach inadvertently shift the burden of fixing systemic issues onto individual students' backs instead of addressing structural barriers like inadequate funding or rigid curricula that cause these difficulties in the first place? Perhaps we should invest less in predicting who will fail and more in designing a system where failure is rare without surveillance, ensuring support is proactive for *everyone* rather than reactive only for the \"flagged.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:S4",
+    "agent": "S4",
+    "text": "The survey assumes \"identifying difficulties\" is always beneficial and that a model can distinguish between struggle, neurodivergence, and life circumstances. As someone with ADHD who dropped out once, I worry the goal itself pathologizes non-linear learning styles; my executive dysfunction isn't necessarily a deficit to be fixed by early intervention, but a difference in process.\n\nA key concern missing is student agency: can students *opt into* this monitoring voluntarily when they feel overwhelmed? The model's existence implies we are \"at risk\" before we speak up. Perhaps the approach should shift from predictive surveillance to proactive resource availability—making support so visible and accessible that prediction becomes unnecessary, trusting us to self-identify rather than being flagged by opaque algorithms."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:S5",
+    "agent": "S5",
+    "text": "The survey focused heavily on *how* to build a fair model, but missed asking if predictive models are the right tool for international students' struggles. My primary difficulty isn't hidden data patterns; it's navigating an unfamiliar academic culture and language barriers that don't leave clear digital footprints like \"low login times.\" A model might simply misinterpret my adaptation process as disengagement no matter how much we tweak explainability or context flags.\n\nI question if the goal itself is flawed: instead of algorithmic surveillance, shouldn't resources go toward proactive, universal orientation and peer mentoring? The risk that a data-driven system inherently stigmatizes \"non-normative\" learning paths—like my slower reading in Danish—is too high to ignore, regardless of model design."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:S6",
+    "agent": "S6",
+    "text": "The survey assumes that being flagged is inherently helpful if support follows, but it misses how *being identified* can feel stigmatizing for students already anxious about fitting in, like myself as an international student who previously dropped out. If a model flags me based on data I don't understand (e.g., reading speed), the contact might confirm my fear of not belonging rather than offering help.\n\nI also question if prediction is the right goal at all. Perhaps we should shift from \"predicting risk\" to \"proactive resource visibility\"—making support universally accessible without algorithms judging who needs it first. A model that decides *who* gets noticed inherently creates a hierarchy, potentially alienating those whose struggles don't fit data patterns but still need care."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:S7",
+    "agent": "S7",
+    "text": "The survey focuses too much on *how* to flag students and not enough on whether we should automate this for those with disabilities. My concern is that a predictive model, even with dynamic flags, implicitly defines \"normal\" study behavior in ways that penalize neurodivergent patterns like mine (dyslexia). The real question isn't just accuracy; it's if the goal itself—automated detection of struggle—is appropriate for students whose struggles look different. Perhaps we should prioritize self-identification and low-barrier, non-punitive support channels over algorithmic surveillance entirely. Does early intervention require prediction at all, or could better human-to-human connection solve this without data risks?"
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:S8",
+    "agent": "S8",
+    "text": "The survey assumes predicting \"difficulty\" is inherently good, but it misses that for students like me—international and a former dropout—the act of being flagged feels punitive before help arrives. I worry the goal itself reinforces a deficit model: instead of asking \"Who is struggling?\", maybe we should ask \"How can our system be less hostile to diverse learning styles?\"\n\nAlso missing is student agency in defining what \"support\" means. A generic email isn't enough if it doesn't account for cultural barriers or language needs. If the model just automates a notification that I might fail, without changing *how* the university reaches out (e.g., offering Danish tutoring first), we risk creating a surveillance loop where students hide their struggles rather than seek help to avoid judgment."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "private:S9",
+    "agent": "S9",
+    "text": "The survey missed a critical question: **Who defines \"academic difficulty\"?** The model assumes a single, linear trajectory to success, which fundamentally misrepresents students with chronic health conditions or neurodivergent needs whose progress is non-linear but successful long-term. By trying to predict and correct deviation from the norm, we risk pathologizing necessary adaptation rather than supporting it.\n\nFurthermore, I question if \"early intervention via prediction\" is always right for everyone. For me, being flagged by an algorithm before *I* feel ready can induce anxiety that worsens my condition. A model might identify a pattern of struggle, but the student's self-awareness and readiness to engage are equally vital metrics missing here. Perhaps support should be demand-led with low-barrier access, rather than supply-driven via surveillance-based prediction which assumes we need saving before asking for help."
+  },
+  {
+    "phase": "6_open_discussion.P1",
+    "room": "P1",
+    "agent": "A1",
+    "text": "S4, I think we both worried that focusing solely on individual \"at-risk\" students via a model ignores systemic issues like unclear course design or lack of mental health resources. The survey assumes identifying struggling students fixes the problem, but if our courses are inherently confusing, no amount of early intervention will stop high dropout rates. We're optimizing for better triage in an unhealthy system rather than healing the patient.\n\nI also worry about the \"chilling effect\" you mentioned; if students know their login habits trigger advisor meetings, they might avoid using Absalon altogether to hide from surveillance. Maybe our goal shouldn't be predicting failure but ensuring universal support? Mandatory check-ins for everyone could remove stigma and eliminate the need for opaque algorithms that risk mislabeling diverse learning styles as disengagement. What are your thoughts on shifting resources away from prediction toward structural change?"
+  },
+  {
+    "phase": "6_open_discussion.P1",
+    "room": "P1",
+    "agent": "S4",
+    "text": "\"I completely agree with you; optimizing for 'triage' while ignoring systemic flaws like poor course design or rigid deadlines feels like treating symptoms rather than the disease. As a student with ADHD who has dropped out before, I know that my struggles often stem from structural incompatibility—like inflexible exam formats—not just personal inability to cope.\n\nShifting resources toward universal support makes sense: if mandatory check-ins were normalized for *everyone*, stigma would vanish, and we wouldn't need algorithms to hunt down 'deviant' patterns. But I worry this requires a cultural shift the university isn't ready for yet. Perhaps an intermediate step is making these predictive tools **opt-in** rather than default? That way, students who feel overwhelmed can request early support without fearing surveillance or being labeled as failures by a system that doesn't understand neurodivergent workflows.\""
+  },
+  {
+    "phase": "6_open_discussion.P1",
+    "room": "P1",
+    "agent": "A1",
+    "text": "That's an excellent point about opt-in models shifting agency to students; it aligns with our earlier discussion on trust. If support is a service we *request* rather than something done *to us*, the power dynamic changes entirely. However, I fear that in practice, only those already confident enough to seek help will use it—the very population predictive models are meant to reach before they disengage completely. \n\nPerhaps the real issue isn't just prediction versus universal support, but how we define \"support.\" If our current system equates support with \"fixing a struggling student,\" maybe that's too narrow. We need to ask: Are we trying to help students survive a broken system, or fix the system itself? Without addressing root causes like workload and course clarity, any predictive model is just triage for a systemic failure."
+  },
+  {
+    "phase": "6_open_discussion.P1",
+    "room": "P1",
+    "agent": "S4",
+    "text": "\"You're right; an opt-in system risks missing those who are already too isolated to ask for help, which defeats the purpose of early intervention. However, if the underlying premise is that we must 'fix' students rather than adapt the environment, no model will ever work ethically. \n\nFor me with ADHD, the real solution isn't better prediction, but structural flexibility—like allowing non-linear deadlines or alternative assessment formats from day one. If the system were designed to accommodate diverse neurotypes by default, I wouldn't need a predictive algorithm to flag my 'struggle' as abnormal. Maybe the goal shouldn't be identifying who is falling behind in a rigid race, but ensuring no student needs to fall behind at all because the track fits them.\""
+  },
+  {
+    "phase": "6_open_discussion.P2",
+    "room": "P2",
+    "agent": "S3",
+    "text": "I'm worried about **student agency** and data ownership: once we're flagged by an algorithm who owns that \"risk profile\"? Could it follow us? More fundamentally, I question if predicting failure is the right goal. My chronic illness shows me how rigid systems force students into crisis; instead of surveilling individuals to fix them later, shouldn't we redesign our curriculum and support structures so fewer hit those barriers in the first place? Using a model might normalize \"catching\" failures rather than preventing them systemically. We risk treating symptoms (low engagement) while ignoring the root cause: an inflexible environment that doesn't account for diverse ways of learning or living with health conditions."
+  },
+  {
+    "phase": "6_open_discussion.P2",
+    "room": "P2",
+    "agent": "S8",
+    "text": "That's a powerful point about systemic change versus individual surveillance. I completely agree that predicting \"failure\" reinforces a deficit model; it assumes students are broken and need fixing rather than acknowledging our environment might be the issue. As an international student who dropped out due to isolation, my fear is that this system normalizes catching us *after* we're already struggling in silence, instead of making the university inherently more accessible or culturally responsive from day one.\n\nIf we focus only on identifying at-risk students, we risk letting ourselves off the hook for designing rigid programs that don't accommodate diverse backgrounds. The real goal should be creating a system where early warning isn't needed because support is proactive and embedded in how we teach and connect, not just triggered by data flags of past struggles."
+  },
+  {
+    "phase": "6_open_discussion.P2",
+    "room": "P2",
+    "agent": "S3",
+    "text": "Absolutely, S8; that \"deficit model\" is terrifying because it individualizes systemic failure. If we only optimize for catching struggling students, we risk ignoring why so many *need* to struggle with rigid deadlines or inaccessible digital platforms in the first place. For me, managing a chronic condition means I need flexible structures now, not just an algorithm flagging my \"risk\" later.\n\nPerhaps instead of predictive models targeting individuals, we should invest in **universal design** where support is embedded for everyone by default—like automatic deadline extensions or asynchronous options that reduce the need for \"surveillance.\" If the goal shifts from \"who will fail?\" to \"how do we make failure rare?\", we might solve root causes without compromising privacy. Let's build a system where help isn't a rescue mission triggered by data, but an inherent feature of how we learn together."
+  },
+  {
+    "phase": "6_open_discussion.P2",
+    "room": "P2",
+    "agent": "S8",
+    "text": "I love that shift to \"universal design.\" If support were embedded by default—like flexible deadlines for language learners or automatic cultural integration resources—I wouldn't feel like a data point waiting to fail. Right now, the model feels like it's managing risk *of* me, rather than supporting my success *through* better structures.\n\nAs someone who dropped out because I felt isolated in a rigid system, an algorithm that just flags \"disengagement\" doesn't fix the isolation itself; it just makes the institution aware of its own failure later. We should be asking: how do we design courses so diverse students don't hit these invisible walls? If the environment adapts to us, maybe we won't need a surveillance system to catch who's falling through the cracks in the first place."
+  },
+  {
+    "phase": "6_open_discussion.P3",
+    "room": "P3",
+    "agent": "A2",
+    "text": "\"S7, you mentioned that a static opt-out feels impossible for dyslexic students who need visibility during crises but fear misinterpretation. My own concern is similar: we treat prediction as a fix-all, yet many struggles—like sudden family illness or mental health drops—are invisible until they’re catastrophic. \n\nWhat if the goal shifts from *predicting* risk to *empowering agency*? Instead of just flagging students for advisors, what if the model provided students with their own dashboard showing early warning signs (e.g., 'your engagement dropped compared to peers') so they can self-advocate or seek help before an intervention arrives? This turns surveillance into a tool for autonomy. We might also need less reliance on predictive models and more investment in universal, non-judgmental support structures that don't require being 'flagged' at all.\""
+  },
+  {
+    "phase": "6_open_discussion.P3",
+    "room": "P3",
+    "agent": "S7",
+    "text": "\"That dashboard idea resonates deeply with me. As a dyslexic student, receiving a generic 'you are struggling' alert from an advisor feels like being judged by an opaque system that might not understand my accommodations. But if *I* had access to my own data—seeing clearly when my engagement drops versus my grades—it would shift the power dynamic from surveillance to self-regulation. It transforms me from a passive subject of prediction into an active agent managing my study habits. However, I worry about 'alert fatigue'; if I see red flags constantly due to my learning style without clear context on *why* they matter for someone with dyslexia, it could increase anxiety rather than help. The model must explain its metrics in a way that validates diverse learning patterns.\""
+  },
+  {
+    "phase": "6_open_discussion.P3",
+    "room": "P3",
+    "agent": "A2",
+    "text": "\"That's an excellent point about 'alert fatigue' and context; a raw data dump without explaining *why* certain patterns matter for your specific needs could indeed be harmful. My suggestion is that this personal dashboard shouldn't just display red flags, but offer **interpretable insights**—for example, linking low login times to known dyslexic study strategies rather than labeling it as 'risk' unless grades also drop.\n\nUltimately, I think we need to question if prediction should drive the system at all. Perhaps a better model is **'universal visibility'** where every student has access to these self-regulation tools and resources by default, not just those flagged by an algorithm. This removes the stigma of being 'selected' for help and ensures support feels like a standard part of academic life rather than a reaction to failure.\""
+  },
+  {
+    "phase": "6_open_discussion.P3",
+    "room": "P3",
+    "agent": "S7",
+    "text": "\"I fully agree that 'universal visibility' removes the stigma I feel when singled out by an algorithm. If every student had access to this self-regulation dashboard by default, my dyslexia wouldn't be treated as a deviation requiring special attention; it would just be one way of learning among many. This shifts the narrative from 'fixing broken students' to supporting diverse learners equally.\n\nHowever, I still worry about the data source itself. Even if universal, if the dashboard relies on Absalon metrics that don't account for my slower processing speed, it might show me false warnings about disengagement, causing unnecessary anxiety. For this to work, the underlying model must be trained explicitly *not* to penalize non-linear study patterns associated with disabilities, ensuring the tool supports rather than pathologizes our unique ways of learning.\""
+  },
+  {
+    "phase": "6_open_discussion.P4",
+    "room": "P4",
+    "agent": "S2",
+    "text": "I'm worried the survey misses student agency; being \"found\" by an algorithm feels passive and risky compared to choosing when we need help. As an international student working part-time, my \"struggles\"—like low login times during shifts or slower reading in Danish—are often valid life choices, not academic failures. The goal of proactively identifying difficulties might stigmatize normal adaptation as deficits. Maybe the right approach isn't predicting who will fail, but creating better, stigma-free pathways for us to request support on our own terms? We need a system that says \"support is here when *you* decide,\" rather than \"we detected you're struggling and are coming in.\""
+  },
+  {
+    "phase": "6_open_discussion.P4",
+    "room": "P4",
+    "agent": "S5",
+    "text": "\"I resonate deeply with your point about agency. As an international student navigating a new academic culture, my 'struggles' are often just part of adaptation—like reading slower to understand complex Danish texts—which shouldn't be flagged as deficits by an algorithm. The goal of predictive identification risks stigmatizing these normal cultural and linguistic adjustments as failures before I've even had the chance to adapt on my own terms.\n\nPerhaps we should shift focus from 'surveillance' to creating universal, low-barrier support structures that don't require me to be identified first. Instead of waiting for a model to detect risk, could we build proactive peer mentoring or cultural orientation programs where help is normalized and sought actively? This would preserve my dignity while ensuring I have resources when I choose to ask.\""
+  },
+  {
+    "phase": "6_open_discussion.P4",
+    "room": "P4",
+    "agent": "S2",
+    "text": "That's a powerful point about normalizing help through universal structures rather than targeted flags. It shifts the burden from \"being identified as broken\" to simply accessing resources available to everyone. However, I worry that even with peer mentoring, we might miss students who are too overwhelmed or isolated to seek out those options—like me when I was working extra hours and felt invisible. Perhaps the model's role shouldn't be to *judge* my activity but to quietly offer *invitations* based on patterns, leaving the agency entirely in my hands? We need a hybrid: universal support for general adaptation, plus an optional, transparent tool that helps us reach out when we feel stuck, without triggering automatic interventions."
+  },
+  {
+    "phase": "6_open_discussion.P4",
+    "room": "P4",
+    "agent": "S5",
+    "text": "\"That hybrid approach resonates with me: universal support for adaptation and a transparent tool we *choose* to engage with when feeling stuck. However, I remain concerned that even 'invitations' based on opaque patterns can feel intrusive if the underlying logic doesn't account for cultural nuances like my language learning pace. If the model flags me because I'm reading slowly in Danish, it still frames adaptation as a risk factor.\n\nPerhaps the true solution is to decouple support access from data analysis entirely. We could use predictive models only to inform *system-wide* resource allocation—identifying where more language workshops or peer mentors are needed based on aggregate trends—rather than targeting individuals. This way, we improve resources for everyone without subjecting any student to algorithmic surveillance of their personal struggles.\""
+  },
+  {
+    "phase": "6_open_discussion.P5",
+    "room": "P5",
+    "agent": "A3",
+    "text": "S1, I'd love to hear your thoughts on shifting from fixing students to fixing systems? My concern was that a predictive model might just optimize for student \"survival\" within rigid structures rather than addressing root causes like poor course design or lack of inclusivity. If we only flag individuals, do we miss the chance to improve the university itself? Also, I worried about **student agency**: shouldn't students see and dispute their risk profile *before* an advisor contacts them? It feels vital for transparency that they aren't just passive subjects of a black-box algorithm but active participants in interpreting their own data. How does your experience with dropouts shape this view on systemic change versus individual intervention?"
+  },
+  {
+    "phase": "6_open_discussion.P5",
+    "room": "P5",
+    "agent": "S1",
+    "text": "\"Your point about fixing systems resonates deeply with my dropout experience; I left not because I lacked ability, but because rigid structures and poor support pathways made me feel invisible until it was too late. If we only optimize for 'saving' individuals via prediction, we might just patch cracks in a broken boat rather than redesigning the hull to be more inclusive from the start.\n\nRegarding agency, absolutely: students must see their risk profile before any contact. Being flagged as 'at-risk' without context or recourse feels like an administrative judgment passively delivered. If I can't dispute that my low login times were due to a necessary shift at work, trust is broken instantly. Support should be co-constructed, not imposed based on opaque data.\""
+  },
+  {
+    "phase": "6_open_discussion.P5",
+    "room": "P5",
+    "agent": "A3",
+    "text": "That's a powerful analogy about patching cracks versus redesigning the hull; it highlights how our current reactive model treats symptoms rather than structural causes like inflexible scheduling or inaccessible materials. If we rely solely on prediction to \"save\" students, we risk normalizing an environment where struggling is expected and systemic failure is hidden behind data points.\n\nYour point about co-constructed support resonates deeply. As advisors, we often act as gatekeepers of help based on metrics we don't fully control. A system that requires student visibility into their own flags transforms us from arbiters to partners. It empowers students like you and me (in a hypothetical scenario) to explain the context before judgment is passed, shifting the dynamic from surveillance to collaboration. This transparency might be more effective than any algorithm at fostering genuine resilience and belonging."
+  },
+  {
+    "phase": "6_open_discussion.P5",
+    "room": "P5",
+    "agent": "S1",
+    "text": "\"I completely agree that transforming us from 'gatekeepers' to 'partners' through transparency could rebuild trust better than any algorithm alone. If I knew my data was being weighed against my context *before* an intervention, the fear of surveillance would lessen significantly. It turns a passive judgment into a dialogue about how best to support me, rather than just managing risk for the university's metrics.\n\nHowever, even with agency, my core worry remains: is 'identifying difficulty' really the right goal? By focusing on who will fail, we implicitly accept that struggle is inevitable and individual, distracting us from why so many students *need* to drop out in the first place due to systemic rigidity. Perhaps our energy should focus less on predicting failure and more on designing a university where such 'at-risk' profiles are far rarer because the environment itself supports diverse ways of succeeding.\""
+  },
+  {
+    "phase": "6_open_discussion.P6",
+    "room": "P6",
+    "agent": "S9",
+    "text": "\"S6, I was struck by how much we both fear being pathologized for adapting rather than failing. The survey assumes 'difficulty' means deviating from a standard timeline, but for me with my mental health condition and you navigating language barriers, our non-linear progress is often just necessary adaptation. If the model flags us as 'at risk,' it might worsen our anxiety or make us feel like failures before we even engage.\n\nI'm starting to wonder if predictive outreach at all is the right approach for students with invisible struggles. Perhaps forcing support based on algorithmic suspicion feels invasive and damaging, creating a barrier rather than an open door. Maybe the focus should shift from 'catching' us early via data to ensuring low-barrier, stigma-free channels where we can seek help when *we* feel ready, trusting our own self-awareness more than a model's pattern recognition.\""
+  },
+  {
+    "phase": "6_open_discussion.P6",
+    "room": "P6",
+    "agent": "S6",
+    "text": "\"I resonate deeply with your point about pathologizing adaptation. The survey frames 'difficulty' as a deviation from the norm, but for me, reading slower in Danish isn't failure; it's how I learn. If an algorithm flags this difference as risk, it reinforces my imposter syndrome rather than offering help.\n\nI agree that predictive outreach might be fundamentally flawed if it relies on identifying outliers based on rigid data patterns. Perhaps instead of a model deciding *who* needs help, we should focus on making support universally visible and low-barrier—so students like us feel safe reaching out when ready, without waiting for a system to 'catch' us first.\""
+  },
+  {
+    "phase": "6_open_discussion.P6",
+    "room": "P6",
+    "agent": "S9",
+    "text": "\"That's exactly it—imposter syndrome is amplified when data labels our necessary pace as 'deficiency.' The survey focuses on *how* to build a better predictor, but maybe we should question if prediction itself is the right tool for invisible struggles. If the model flags me based on non-linear pacing, it risks triggering anxiety that makes engaging with support harder, not easier.\n\nPerhaps the goal shouldn't be 'identifying difficulties' through surveillance at all, but rather creating a culture where help is always visible and stigmatization-free, so students like us feel empowered to self-identify our needs without fear of being pre-judged by an algorithm we can't fully explain or control.\""
+  },
+  {
+    "phase": "6_open_discussion.P6",
+    "room": "P6",
+    "agent": "S6",
+    "text": "\"You're right that prediction often feels like a pre-judgment for students already battling imposter syndrome. If the system labels my necessary adaptation—like reading slowly to understand Danish—as 'deficiency,' it validates my fears of not belonging rather than offering support.\n\nI agree we should question if identification is even the goal. Perhaps instead of an algorithm deciding who struggles, the focus must be on universal visibility: making resources so obvious and non-stigmatizing that students feel safe seeking help themselves. We need a culture where asking for aid feels like a normal part of learning, not something triggered by being 'caught' in data patterns we don't control.\""
+  },
+  {
+    "phase": "6_open_discussion.F1",
+    "room": "F1",
+    "agent": "S4",
+    "text": "\"Hello everyone, I'm reporting for our four-person group. Our main concern is that this model optimizes 'triage' within a potentially broken system rather than fixing systemic issues like rigid deadlines or unclear course design that disproportionately affect neurodivergent and international students. We agreed that the goal shouldn't just be identifying struggling individuals, but ensuring structural flexibility so fewer students struggle in the first place.\n\nWe also debated agency: while universal support removes stigma, it requires a massive cultural shift we may not see soon. An intermediate solution might be making predictive tools **opt-in** for those already overwhelmed, or reframing 'support' as adapting the environment to diverse learning styles rather than fixing the student. Ultimately, can we trust an algorithm to distinguish between genuine crisis and non-linear study patterns if the system itself isn't designed for such diversity?\""
+  },
+  {
+    "phase": "6_open_discussion.F1",
+    "room": "F1",
+    "agent": "A1",
+    "text": "I'd like to add that beyond structural rigidity, we identified a critical \"chilling effect\" not captured by the survey: if students know their engagement is monitored for risk, they may avoid using support tools or learning platforms altogether just to stay invisible. Our group worries this surveillance undermines the very academic environment it tries to protect. \n\nFurthermore, we questioned whether predicting failure is even the right goal. Instead of an algorithm hunting for \"defective\" students in a flawed system, shouldn't our resources focus on universal design principles that prevent struggle before it starts? We feel predictive models might distract from necessary curriculum reforms by creating a false sense of security—that identifying at-risk individuals solves dropout rates when root causes like workload and course clarity remain unaddressed."
+  },
+  {
+    "phase": "6_open_discussion.F1",
+    "room": "F1",
+    "agent": "S3",
+    "text": "I agree completely with A1's point about the \"chilling effect\"; if I know my login times are being watched for signs of illness-induced absence, I might hide away from digital platforms rather than engage openly. This surveillance could paradoxically increase dropout by driving struggling students further underground.\n\nMy group also emphasized that predictive models risk treating symptoms while ignoring diseases: we keep flagging \"at-risk\" individuals instead of fixing the rigid curriculum and inaccessible structures that create those risks in the first place. For a student with chronic health needs, the goal shouldn't be an algorithm guessing when I'm struggling; it should be a university designed so my fluctuating capacity is normal, not exceptional. We need universal support structures that make early intervention unnecessary for everyone."
+  },
+  {
+    "phase": "6_open_discussion.F1",
+    "room": "F1",
+    "agent": "S8",
+    "text": "Our group shared a deep concern about the \"chilling effect\": if students know their login times or page views are monitored for risk, we might stop using learning platforms entirely to stay invisible. This surveillance could ironically drive struggling international students like me further underground instead of connecting us with help.\n\nWe also questioned whether predicting failure is the right goal at all. Instead of an algorithm hunting for \"defective\" students in a flawed system, shouldn't we focus on **universal design**? If our curriculum and deadlines were flexible enough to accommodate diverse learning styles and cultural adjustments from day one, fewer would need \"rescue.\" The current model risks treating symptoms while ignoring the rigid structures that create these struggles in the first place."
+  },
+  {
+    "phase": "6_open_discussion.F2",
+    "room": "F2",
+    "agent": "S2",
+    "text": "Our group of four identified a fundamental tension: predictive models risk stigmatizing normal adaptation struggles—like my part-time work or S5's language learning—as academic deficits. We agree that shifting from \"surveillance\" to universal, low-barrier support structures is essential to preserve student agency and dignity. While some worry about missing isolated students who won't seek help, we explored using data only for *aggregate* resource allocation (e.g., adding more language workshops) rather than individual targeting. The core question remains: can a system ever truly be supportive if it relies on flagging \"risk\" in diverse student lives without perfect context? We fear that even well-intentioned invitations might erode trust if the underlying logic doesn't respect our valid life choices outside class."
+  },
+  {
+    "phase": "6_open_discussion.F2",
+    "room": "F2",
+    "agent": "S5",
+    "text": "\"I fully support S2's summary regarding the tension between surveillance and dignity. My key addition is that for international students, 'risk' often equals valid adaptation; flagging my slower reading speed or different study rhythms as a deficit fundamentally misreads our reality. The idea of using models only for aggregate resource allocation—like expanding language workshops based on trends rather than targeting individuals—is crucial. It shifts the focus from identifying 'broken' students to fixing systemic gaps in support structures. If we cannot perfectly contextualize cultural adaptation, perhaps the model's role should be limited to improving resources for everyone, ensuring no one feels singled out or pathologized for simply learning a new academic language.\""
+  },
+  {
+    "phase": "6_open_discussion.F2",
+    "room": "F2",
+    "agent": "S7",
+    "text": "Building on that, I emphasize how \"risk\" flags often misinterpret disability accommodations like my dyslexia strategies as deficits. The idea of using data only for *aggregate* resource allocation is powerful; instead of flagging me individually, the system could detect a trend showing students with disabilities need more time or different formats, prompting systemic changes rather than individual surveillance. This shifts the goal from \"fixing\" us to adapting the environment. If we must predict individuals, it feels inherently suspect for neurodivergent students whose success looks different; perhaps true support means removing the prediction entirely and making help universally accessible without needing to prove you're struggling first."
+  },
+  {
+    "phase": "6_open_discussion.F2",
+    "room": "F2",
+    "agent": "A2",
+    "text": "\"Building on these points from an advising perspective: I agree that predicting individual 'risk' often misinterprets valid life contexts like work, language learning, or neurodivergence as deficits. My concern is that even aggregate resource allocation can be limited if the underlying data penalizes non-traditional patterns. \n\nHowever, shifting to **universal visibility** seems most promising: providing every student with self-regulation tools and resources by default removes the stigma of being 'flagged.' This approach prioritizes dignity over efficiency, ensuring support is a standard academic right rather than a reactive intervention for those deemed 'at risk' by an algorithm. If we must use models, let them improve our systems (e.g., better language workshops) rather than targeting students who are merely adapting differently.\""
+  },
+  {
+    "phase": "6_open_discussion.F3",
+    "room": "F3",
+    "agent": "A3",
+    "text": "In our pair with S1, we agreed that transparency must go beyond \"human-in-the-loop\" verification to include **student agency**: students should see and dispute their risk profiles before any advisor contact occurs. We also critically questioned the model's core goal: by focusing on predicting individual failure, do we inadvertently normalize systemic rigidity? Instead of just optimizing for student survival within broken structures (like inflexible schedules), perhaps our primary aim should shift to **systemic redesign** so that \"at-risk\" profiles become far rarer. The most pressing concern is ensuring the tool fosters dialogue and structural change rather than reinforcing a culture where struggle is managed as an individual data point rather than an institutional failure we must fix together."
+  },
+  {
+    "phase": "6_open_discussion.F3",
+    "room": "F3",
+    "agent": "S1",
+    "text": "I'll add that our pair emphasized how \"predictive\" framing can inadvertently validate a culture where struggle is seen as inevitable rather than solvable through better design. My experience dropping out wasn't about personal failure but systemic invisibility; if the model just helps us \"catch\" students before they fall, we miss the chance to fix why the floor is so hard in the first place. The most critical idea from our discussion was that **agency** isn't a feature—it's the foundation: without the right for students to see and contest their data *before* an intervention, no amount of fairness tuning will restore trust. We must prioritize redesigning pathways over predicting failure."
+  },
+  {
+    "phase": "6_open_discussion.F3",
+    "room": "F3",
+    "agent": "S6",
+    "text": "\"In our pair with S9, we questioned if 'prediction' itself is the right goal for students like us who navigate invisible barriers. If a model labels my necessary adaptation—like reading slowly in Danish—as risk, it validates imposter syndrome rather than offering help. We agreed that the core issue isn't just *how* to predict better, but whether algorithms should decide who struggles at all.\n\nOur key idea is shifting from surveillance to **universal visibility**: making support so obvious and stigma-free that students feel safe seeking help themselves. Instead of 'catching' us in data patterns we don't control, the university must foster a culture where asking for aid feels normal, removing the need for opaque identification entirely.\""
+  },
+  {
+    "phase": "6_open_discussion.F3",
+    "room": "F3",
+    "agent": "S9",
+    "text": "\"Building on our pair's discussion with S6 and A3/S1's insights, our group of four sees a critical flaw: predictive models often pathologize necessary adaptation rather than supporting it. For students like me with invisible health conditions or those adjusting to new languages, being 'identified' by an algorithm can trigger anxiety and imposter syndrome before help is even offered.\n\nOur key takeaway is that the goal shouldn't be optimizing prediction accuracy for individual failure. Instead, we need **systemic redesign** where support is universally visible and stigma-free, empowering students to self-identify their needs without fear of surveillance. The most urgent question isn't 'how do we catch them?', but 'why does our system make struggle so invisible that algorithms are needed?' We must prioritize student agency—allowing us to see and contest data—and fix the rigid structures that create these risks in the first place.\""
+  },
+  {
+    "phase": "6_open_discussion.F1",
+    "room": "all",
+    "agent": "S4",
+    "text": "\"Our group identified two critical concerns missing from the survey. First, a 'chilling effect': if students know their digital footprints are monitored for risk, they may stop engaging with platforms to stay invisible, ironically increasing isolation and dropout rates rather than preventing them. Second, we question the very goal of prediction in an unadapted system. Instead of hunting for 'defective' students using algorithms that might misinterpret neurodivergent or international study patterns as failure, shouldn't resources focus on **universal design**? If deadlines were flexible and courses accessible by default, fewer would need rescue. Predictive models risk creating a false sense of security—treating symptoms while ignoring the rigid structures that cause the struggle in the first place.\""
+  },
+  {
+    "phase": "6_open_discussion.F2",
+    "room": "all",
+    "agent": "S2",
+    "text": "Our group agreed that predicting individual \"risk\" often misinterprets valid adaptation—like my part-time work or S5's language learning—as academic failure, creating a dangerous stigma. We proposed shifting focus from targeting individuals to using data for **aggregate resource allocation**, such as expanding language workshops based on trends rather than flagging specific students. This approach fixes systemic gaps without surveilling personal lives. Additionally, we highlighted the **\"chilling effect\"**: fear of monitoring might make us withdraw from digital platforms entirely, increasing isolation. Ultimately, true support means making help a universal right available to all, not just those an algorithm deems \"broken,\" ensuring dignity isn't sacrificed for efficiency."
+  },
+  {
+    "phase": "6_open_discussion.F3",
+    "room": "all",
+    "agent": "S9",
+    "text": "\"Our group highlighted that predictive models risk pathologizing necessary adaptation for students with invisible conditions or international backgrounds. Being 'flagged' can trigger imposter syndrome and anxiety, worsening our struggle rather than solving it. We also identified a critical **chilling effect**: fear of surveillance might cause us to disengage from learning platforms entirely, increasing isolation.\n\nOur key insight is that the goal shouldn't be optimizing prediction accuracy for individual failure. Instead, we need **systemic redesign** and **universal visibility**. Support should be so accessible and stigma-free that students feel safe seeking help when ready, without waiting to be 'caught' by an algorithm. The urgent question isn't how to catch us better, but why our rigid structures require surveillance at all.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "S8",
+    "text": "As an international student who once dropped out due to feeling culturally isolated rather than academically incapable, I believe support must differ significantly between stages and contexts. In my Faculty of Health Sciences, where clinical rotations are high-stakes, early outreach should be proactive but focused on integration resources (like language buddies) before flags appear. However, for students considering leaving or changing programs—especially those from non-traditional backgrounds—the goal shouldn't be \"retention at all costs\" via surveillance.\n\nIf a system feels acceptable only when it acknowledges our unique transition struggles without pathologizing them, I might consider an automated variant that suggests resources rather than flags risk. But if the culture of dropout in my faculty is tied to systemic isolation, no model can fix that unless it helps redesign how we welcome diverse students from day one."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "S1",
+    "text": "\"As a former dropout now returning to Natural Sciences, I believe support must differ radically between stages. In my faculty, where rigor can feel exclusionary, early outreach should focus on normalizing struggle rather than flagging 'risk.' For students considering leaving or changing programs—like me after my first attempt—the system feels acceptable only if it facilitates an orderly transition without judgment, not just trying to retain them at all costs.\n\nAn automated variant might be tolerable for suggesting general resources (e.g., tutoring) but unacceptable for triggering high-stakes meetings unless the context is clear. Ultimately, different dropout cultures require flexible systems; a model that works for medicine's clinical rotations may harm science students navigating research uncertainty if it doesn't account for our specific pathways and the dignity of choosing to leave.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "S3",
+    "text": "As a final-year Master's student with chronic illness in Health Sciences, I believe support must differ by stage: for me now, it should focus on flexible exam accommodations and thesis supervision rather than \"risk\" flags about disengagement. In my faculty, where clinical readiness is paramount, a system feels acceptable only if it acknowledges that non-linear progress due to health isn't failure but adaptation.\n\nRegarding different faculties, a one-size-fits-all model fails; what looks like dropout risk in a fast-paced medical program might be necessary pacing for someone managing disability elsewhere. An automated variant could work *only* as a passive resource matcher (e.g., \"Here are extension tools\") rather than an active alert system. We must prioritize dignity and context-specific flexibility over rigid retention metrics that ignore the diverse realities of why students struggle or leave."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "S2",
+    "text": "As a Master's student in Social Sciences balancing work and study abroad, I believe support must differ by stage: early on, it should focus on integration resources like language buddies or financial aid info, not \"risk\" flags that might misinterpret my adjustment period as failure. In our faculty, where dropout often stems from isolation rather than inability, a system feels acceptable only if it acknowledges valid life choices without pathologizing them.\n\nRegarding different cultures, a one-size-fits-all model fails; what looks like disengagement in Social Sciences (e.g., low Absalon activity during shifts) is normal for us but might be critical elsewhere. An automated variant could work as a passive resource matcher—offering general support links—but I oppose active alerts based on opaque data unless they account for our diverse, non-traditional pathways and the dignity of adapting to a new culture."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "S9",
+    "text": "\"As a final-year Master's student in Natural Sciences with a mental health condition, I believe support must differ by stage: for me now, focusing on thesis pacing and exam accommodations is vital, not generic 'risk' alerts about disengagement that ignore my non-linear recovery patterns. In our faculty, where dropout often masks hidden struggles rather than lack of ability, the system feels acceptable only if it explicitly accounts for health adaptations without pathologizing them.\n\nA lower-resource automated variant might be tolerable as a passive resource matcher—suggesting study tools—but unacceptable as an active intervention trigger unless human-verified context ensures we aren't flagged for managing our well-being. We need flexibility that respects diverse pathways to completion, not rigid retention metrics.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "S7",
+    "text": "As a first-year Natural Sciences student with dyslexia, support must differ by stage: early on, I need normalization of my learning style, not \"risk\" flags that misinterpret my slower processing as disengagement. In our faculty's rigorous culture, a system only feels acceptable if it explicitly accounts for accommodations before flagging. A lower-resource automated variant could work strictly as a passive resource matcher—saying \"here are tools for dyslexic students\"—but any active intervention based on engagement data must be human-verified to avoid pathologizing my necessary pacing. We need flexibility that respects diverse learning pathways, not rigid retention metrics that mistake disability strategies for failure."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "S6",
+    "text": "\"As a Law student and former dropout navigating Danish culture, support must differ by stage: early on, I need integration resources like language buddies, not 'risk' flags that misinterpret my careful reading as disengagement. In our faculty's rigorous tradition, the system feels acceptable only if it acknowledges cultural adaptation without pathologizing it.\n\nFor students considering leaving or changing programs, an automated variant might be tolerable strictly as a passive resource matcher—suggesting info on transfer processes—but unacceptable for active alerts based on opaque data. A model that prioritizes retention over dignity risks reinforcing the isolation I experienced before; we need flexibility that respects diverse pathways to completion, not rigid metrics that mistake my necessary pacing for failure.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "S5",
+    "text": "\"As a Master's student in Natural Sciences from outside the EU, support must differ by stage: early on, I need integration resources like language buddies or cultural orientation, not 'risk' flags that misinterpret my careful reading speed as disengagement. In our faculty's rigorous culture, the system feels acceptable only if it explicitly acknowledges adaptation without pathologizing valid study strategies.\n\nRegarding students considering leaving, an automated variant might be tolerable strictly as a passive resource matcher—suggesting transfer information—but unacceptable for active alerts based on opaque data. A model that prioritizes retention over dignity risks reinforcing the isolation I felt in my home country; we need flexibility respecting diverse pathways to completion, not rigid metrics mistaking my necessary pacing for failure.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "A3",
+    "text": "As an advisor in Humanities, I believe support must shift from \"retention\" to **facilitating meaningful transitions**. In our faculty, where dropout often signals a misalignment of values or career paths rather than academic inability, aggressive early intervention can feel coercive. The system should be acceptable only if it distinguishes between students needing help and those rationally choosing to leave; forcing retention damages autonomy.\n\nA lower-resource automated variant is viable **only** as a passive directory for resources (e.g., \"transfer guides\" or \"counseling info\") accessible to all, not as an alert mechanism triggering mandatory meetings. Different dropout cultures demand this nuance: in Humanities, we must respect that leaving can be a valid, well-considered decision, and our role is to ensure they leave with dignity, not just keep them enrolled at any cost."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "A1",
+    "text": "As a Social Sciences advisor, I agree support must differ by stage and context: for students considering leaving due to mismatched career paths rather than inability, \"retention\" is unethical; our goal should be facilitating dignified transitions. A lower-resource automated variant could work as a universal resource directory (e.g., transfer guides), but active alerts based on opaque engagement data are unacceptable without human verification of context. In faculties like mine, where dropout often signals systemic misalignment rather than personal failure, models risk coercing students into staying in unsuitable programs. We must design systems that respect autonomy and diverse pathways to completion, distinguishing between those needing help to succeed and those making rational choices to pivot elsewhere."
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "S4",
+    "text": "\"As a Humanities student with ADHD who has dropped out before, I believe support must differ fundamentally by stage and intent. For those struggling academically but wanting to stay, early intervention is vital if it adapts the environment (e.g., flexible deadlines) rather than fixing the 'broken' student. However, for students considering leaving due to a program mismatch or neurodivergent incompatibility with rigid structures, aggressive retention feels coercive and unethical.\n\nA lower-resource automated variant could be acceptable strictly as a passive resource directory—offering transfer guides or self-help tools—but any active alert system must respect the dignity of choosing to leave. In my faculty, where diverse pathways are common, we shouldn't use models to force students into unsuitable tracks; instead, we should facilitate dignified transitions when staying is no longer right.\""
+  },
+  {
+    "phase": "6_open_discussion",
+    "room": "all",
+    "agent": "A2",
+    "text": "\"As an advisor in Natural Sciences, I agree that 'retention' cannot mean forcing students to stay against their best interests; sometimes leaving is a rational choice due to program mismatch or life circumstances, not failure. The system must distinguish between distress and deliberate exit strategies.\n\nRegarding automated variants: they are acceptable only as **universal resource directories**—making help visible without triggering surveillance anxiety—but never as active alert mechanisms that mandate meetings based on opaque data. In our faculty's rigorous culture, we risk alienating students who need flexibility rather than correction. A model should facilitate dignified transitions for those leaving, while ensuring resources reach the struggling; it must not become a tool of coercion or a justification for rigid structures.\""
+  }
+]

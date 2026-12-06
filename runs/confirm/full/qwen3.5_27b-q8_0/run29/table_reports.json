@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "\"Hello, I'm S1 reporting for Table 1. We found Q3's abstract improvement percentages hard to visualize without concrete examples, making it difficult to weigh privacy against accuracy precisely. The distinction between 'Admissions' and course history also felt blurry given non-linear student paths.\n\nOur top design priorities were **Q3.4 (Absalon data)** and **Q7 (selectivity for personalized outreach)**. We agreed that tracking digital activity feels like surveillance unless disability context is included to explain low engagement. Crucially, we determined that while generic emails can cast a wide net, human intervention must be highly precise; contacting students based on opaque click-data without high certainty creates stigma rather than support.\n\nInterestingly, opinions split heavily on how much accuracy gain justifies Absalon tracking: some prioritized catching every student, while others like me required near-perfect proof to accept the privacy invasion.\""
+    },
+    {
+      "agent": "A1",
+      "text": "As A1 adding for Table 1: We found **Q3's distinction between data for prediction versus fairness auditing** technically nuanced but critical; it highlighted that some sensitive data (like disability) is essential to prevent false positives even if it doesn't boost overall accuracy.\n\nBeyond the survey, we emphasized a vital design constraint missing from Q6/Q7: **transparency about the tool itself**. Students must know *why* they are contacted and how their data was used before accepting support; otherwise, early outreach feels punitive rather than caring. Finally, our consensus is that high-precision thresholds for personalized human intervention (Q7) are non-negotiable to maintain trust in the advisor-student relationship."
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "For Table 2 on explainability and interventions: We found distinguishing \"Moderate\" from \"Low\" explainability vague; without clear examples, it was hard to gauge where transparency becomes actionable versus merely descriptive. Our consensus is that **intervention type must be strictly gated by explainability**: generic emails can use moderate signals, but personalized meetings *must* require high-explainability data to build trust and avoid triggering anxiety, especially for neurodivergent or international students who fear being profiled as \"lazy\" based on opaque activity patterns.\n\nWe noted a split on selectivity: while I initially preferred fewer generic emails due to ADHD-related inbox overwhelm, the group agreed that erring slightly toward \"more\" is acceptable *only* if strictly limited to single alerts, ensuring we don't miss isolated students without nagging them into avoidance."
+    },
+    {
+      "agent": "A2",
+      "text": "I'll add that while \"Very Low\" explainability was unanimously rejected, the practical challenge lies in defining actionable thresholds for advisors. Our key design insight is a **tiered intervention protocol**: low-stakes generic outreach can rely on moderate signals to catch silent crises, but any personalized human contact requires high-explainability evidence like specific credit failures. We also highlighted that \"safety over comfort\" justifies slightly more broad initial email netting, provided strict rate-limiting prevents students from feeling nagged or surveilled. Finally, we recommend the model include a rule for student discretion: advisors must be able to override system alerts if contextual nuance suggests the data misinterprets behavior due to disability or cultural differences."
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "For Table 3, Q5 was challenging because accepting fewer total helps to ensure fairness felt counter-intuitive. However, we found **Q5** and **Q6/Q7** critical: we must prioritize equal recall for all groups but couple it with high-explainability interventions to avoid stigma. We noticed strong divergence on selectivity (Q7); while some preferred broad outreach (\"many\"), many of us hesitated due to anxiety over false positives feeling like surveillance or accusation. This split likely reflects different lived experiences: those fearing being missed versus those fearing unjustified scrutiny. Beyond the survey, we believe \"fairness\" isn't just a metric; it requires ensuring that when students *are* flagged, they receive clear reasons so support feels empowering rather than punitive."
+    },
+    {
+      "agent": "A3",
+      "text": "Adding to S7's excellent summary: I want to emphasize that while Q5 defines our moral baseline for equal recall, the survey didn't fully capture how *cultural context* affects data interpretation. As an advisor seeing international students like S8 struggle with opaque metrics, we must ensure \"fairness\" doesn't just mean statistical equality but also contextual understanding. Furthermore, the tension in Q7 wasn't merely about efficiency; it was a trade-off between preventing dropouts and avoiding stigma. Our final recommendation is that high fairness *must* be paired with strict explainability rules: if we can't clearly tell a student why they were flagged based on academic facts rather than behavioral patterns, personalized outreach should not happen at all. Trust is the currency of support; without it, even the fairest model fails."
+    }
+  ]
+}

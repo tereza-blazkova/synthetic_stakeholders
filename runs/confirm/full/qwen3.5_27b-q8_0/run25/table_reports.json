@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "For Table 1, Q3.4 on Absalon data was challenging because activity logs lack context; tracking login times risks misinterpreting work shifts or health breaks as disengagement. We identified **temporal relevance** and **explainability** as the most critical design principles: historical dropouts shouldn't permanently flag students if current grades are fine, and any intervention must be explainable by recent academic signals, not opaque digital footprints.\n\nAnswers differed on Q7.2; while some preferred \"balance,\" we argued for high precision (\"slightly fewer\") in personalized outreach to avoid stigmatizing capable students with false alarms. Finally, the survey missed a crucial mechanism: allowing students to proactively declare contexts like medical breaks or work schedules before automated flags are triggered, ensuring support remains empathetic rather than surveillance-based."
+    },
+    {
+      "agent": "A1",
+      "text": "I'd add two points from our discussion on Q3 and Q6/Q7. First, we found it hard to separate \"accuracy gains\" from ethical risks; a small statistical improvement isn't worth high privacy intrusion if the model's logic remains opaque to us as advisors. Second, regarding interventions, we emphasized that **transparency must drive data usage**: if we can't clearly explain *why* a student was flagged using current performance metrics, no personalized outreach should occur. The survey didn't explicitly capture this feedback loop: our ability to trust and use the model depends entirely on its explainability in real-time conversations with students. We need design constraints that force clarity before action, ensuring we aren't just reacting to \"black box\" alerts but responding to understood academic needs."
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "\"Table 2 found Q6.2's 'continuously' option tricky; while we agreed on immediate outreach, defining its practical frequency without causing alarm was hard. Most critically, we identified **Q4 (Explainability)** as the non-negotiable design foundation: High Explainability is required for any personalized intervention to build trust and avoid stigma.\n\nWe noted a divergence in Q7 regarding false positives: while some prioritized catching every student ('slightly_many'), students with neurodivergent or international backgrounds argued that 'balance' protects engagement by preventing alert fatigue. We also raised an idea outside the survey: models must explicitly account for how ADHD and cultural adaptation patterns (like irregular logins) differ from academic failure, ensuring these aren't flagged as risks without clear context.\""
+    },
+    {
+      "agent": "A2",
+      "text": "\"To add to S4's points: We found Q7.2’s trade-offs particularly challenging when balancing advisor workload with student well-being; it was hard to quantify exactly how many false alarms we can tolerate before personalized contact becomes counterproductive.\n\nCrucially, our table emphasized that **Explainability (Q4) must act as a strict gatekeeper for Intervention intensity**. We cannot accept partial or opaque explanations for high-touch outreach like phone calls. Regarding the divergence in Q7.1: while 'slightly_many' ensures coverage, we argued that 'balance' is safer to preserve trust. Finally, an idea missing from the survey is the need for a 'human-in-the-loop' verification step before any personalized contact occurs, ensuring no student is flagged solely by ambiguous algorithmic patterns without advisor review.\""
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "For Table 3, Q5's fairness trade-offs were conceptually challenging but vital; we agreed that maximizing accuracy shouldn't come at the cost of systematically missing students with disabilities or from marginalized groups—equal recall is non-negotiable. Regarding interventions (Q6/Q7), timing caused debate: while some prioritize continuous detection for crisis prevention, others fear constant contact feels like surveillance and stigma.\n\nCrucially, we found that \"continuous\" monitoring can coexist with infrequent human outreach if decoupled. The most important design element is ensuring personalized contact remains voluntary, highly accurate, and framed as an invitation to safety rather than a judgment of failure. Without this trust, the model risks alienating those who need it most."
+    },
+    {
+      "agent": "A3",
+      "text": "Building on that, I want to highlight an idea not fully captured by the survey: **the distinction between detection frequency and intervention intensity**. We agreed \"continuous\" data monitoring is vital for catching early warning signs before a crisis spirals, but this does *not* mean students should be contacted continuously. The design must separate these functions—allowing real-time risk assessment while reserving personalized human contact only for high-confidence cases to prevent stigma and alert fatigue.\n\nAdditionally, we emphasized that **framing** is as critical as accuracy; outreach must always feel like a voluntary invitation to support, never an administrative flag of failure. Finally, Q5's trade-off confirmed that prioritizing equal recall over total efficiency is ethically necessary, even if it means missing some students overall, to avoid systematically excluding vulnerable groups."
+    }
+  ]
+}

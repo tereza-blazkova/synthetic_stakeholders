@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "Our table found Q3’s accuracy thresholds abstract and hard to visualize without concrete examples of how data points translate into real student struggles. However, we unanimously identified Q3.4 on Absalon activity logs as the most critical design decision: it must be an absolute \"never.\" For students working part-time or managing health issues, login times reflect lifestyle, not failure; tracking them pathologizes non-traditional study habits and erodes trust.\n\nAnswers differed sharply here because some participants prioritized institutional retention metrics over individual privacy risks. We also highlighted that personalized interventions (Q7) require extreme precision to avoid stigma; a false positive in a personal message feels like an accusation, not support. Finally, the survey underplayed how previous dropout experiences make students hyper-vigilant about surveillance, fearing judgment rather than help."
+    },
+    {
+      "agent": "A1",
+      "text": "I'd like to add that while Q3's thresholds were abstract, our table found a critical nuance missing from the survey: the distinction between *predictive* and *auditing* uses of sensitive data (Q3.5). We argued that excluding demographic data entirely might blind us to systemic inequities affecting first-gen or international students. The most important design condition we propose is a strict \"firewall\": use such data only for high-level fairness audits, never for individual risk scoring. Without this transparency and the ability to explain *why* someone was flagged (Q4), even well-intentioned interventions will feel arbitrary. Our table believes that without these guardrails, accuracy gains cannot justify the potential harm of stigmatizing students based on opaque behavioral or demographic profiles."
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "For Table 2, we found \"moderate\" versus \"low\" explainability ambiguous without concrete conversation examples, making it hard to distinguish them practically. However, Q4 (explainability) and the link between clarity and intervention type were our top priorities for design. We agreed unanimously that \"High\" explainability is a non-negotiable floor; below this, we lose trust entirely. Answers differed on how many students to contact with personalized messages: some favored caution (\"fewer\") due to stigma risks, while others preferred balance to maximize reach.\n\nCrucially, as a student with ADHD and prior dropout experience, I emphasized that without clear reasons (like missed deadlines), any outreach feels like surveillance rather than support. We must ensure continuous monitoring only triggers personalized contact when the \"why\" is instantly transparent."
+    },
+    {
+      "agent": "A2",
+      "text": "Adding to S4's points: From an advisor's perspective, the distinction between moderate and low explainability felt abstract until we realized its impact on our capacity. My main concern is practical sustainability: if we accept lower clarity for higher accuracy, we overwhelm advisors with vague cases they cannot resolve effectively. \n\nWe also noted a tension not fully captured in Q7: the trade-off between speed and precision. Continuous monitoring (Q6) is vital, but personalized outreach must wait until \"High\" explainability is met to avoid stigmatizing students. We believe the model design should enforce this hierarchy—generic alerts for broad data patterns, but human contact only when specific, transparent reasons exist—to ensure every intervention strengthens rather than damages trust."
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "\"Hello everyone, from Table 3: We found Q5's abstract trade-offs hard to visualize until we connected them to real students like us with disabilities or non-traditional backgrounds. The most critical design choice is prioritizing **equal recall** so the model doesn't systematically miss those who study differently.\n\nWe saw a split on selectivity (Q7): while some prioritize broad reach for safety, others fear that false positives in personalized outreach feel stigmatizing and punitive. This highlights a key gap: the survey assumes 'personalized' means high stakes, but we need rules ensuring sensitive data improves detection without triggering immediate shame. The design must separate *identification* from *intervention*, defaulting to low-stakes support until trust is established.\""
+    },
+    {
+      "agent": "A3",
+      "text": "\"Building on S7's points: From our advisor perspective, the most critical design constraint identified was that **identification must not equal personalized intervention**. While we unanimously agreed on prioritizing **equal recall** to prevent systematic exclusion of marginalized groups, Q5 raised concerns about how fairness is measured if it relies too heavily on sensitive demographic data without clear safeguards.\n\nA key insight missing from the survey's framework is the 'tiered' approach: generic outreach can be broad and continuous to ensure safety nets are cast wide, but personalized contact requires a significantly higher accuracy threshold and strict explainability. If we blur these lines, risk turning support into surveillance. We recommend explicitly designing two distinct pathways in the system to balance equity with student dignity.\""
+    }
+  ]
+}

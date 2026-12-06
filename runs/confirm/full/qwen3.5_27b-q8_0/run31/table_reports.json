@@ -1,0 +1,32 @@
+{
+  "T1": [
+    {
+      "agent": "S1",
+      "text": "For Table 1, we found Q3.4 on Absalon data particularly challenging; balancing surveillance fears with potential early support was difficult without clear context definitions regarding work or health constraints. The most critical design requirement emerged: a strict \"context filter\" to exclude approved accommodations and legitimate life patterns from triggering alerts before human review. We noted significant disagreement on whether personalized emails are acceptable (Q6.1); while some see them as efficient, many, including myself, fear stigmatization if the algorithm misunderstands non-traditional student profiles like returning or working students. Crucially, we propose that behavioral data should never drive interventions unless it passes this automated context filter first to ensure trust is maintained over raw accuracy."
+    },
+    {
+      "agent": "A1",
+      "text": "Building on S1's report, I want to emphasize that our disagreement on Q6.1 wasn't just about fear of surveillance, but a consensus on *conditions* for personalization. We agreed personalized outreach is only acceptable if backed by high-confidence signals or manual verification; otherwise, generic emails are safer. Additionally, we identified a key survey gap: the lack of provisions for \"opt-out\" mechanisms and immediate student agency in interventions. Our table argues that design must prioritize psychological safety—ensuring students feel supported, not monitored—even if it means accepting slightly lower identification rates initially until these trust-building safeguards are fully implemented."
+    }
+  ],
+  "T2": [
+    {
+      "agent": "S4",
+      "text": "For Q4, distinguishing \"Moderate\" from \"Low\" explainability was abstract; we need clearer examples of how vague flags feel to students. We found **contextual explainability** vital: the system must distinguish between \"lack of effort\" and specific barriers like ADHD or language adaptation to avoid stigmatizing neurodivergent behaviors as failure.\n\nAnswers on Q7 differed based on intervention type: while generic emails could be broader, personalized contact demanded high precision (\"balance\"). We worry that false positives in personal outreach trigger shame rather than support, causing students to disengage. Finally, the survey missed **actionable framing**: explanations should translate raw data into solution-oriented language (e.g., \"planning support\" vs. \"late submissions\") to build trust without revealing sensitive status details."
+    },
+    {
+      "agent": "A2",
+      "text": "Adding to S4's points: We also struggled with Q3 and Q6 regarding **advisor capacity**. The survey assumes infinite resources for outreach, but if a model flags too many false positives—even with \"high\" explainability—it risks burning out our advisory team and overwhelming students. \n\nFurthermore, the critical missing piece is **training**. For \"actionable framing\" to work without breaching privacy (e.g., using disability data internally), advisors must be trained to interpret nuanced signals correctly without exposing hidden assumptions in conversation. Finally, we emphasize that for personalized interventions, a drop in overall accuracy is acceptable if it ensures marginalized groups aren't mislabeled as \"lazy,\" prioritizing **trust and relevance** over raw identification numbers."
+    }
+  ],
+  "T3": [
+    {
+      "agent": "S7",
+      "text": "I'd like to start our table's report on Fairness and Interventions. We found Q5 challenging because quantifying exact accuracy losses felt abstract without knowing which specific groups are currently missed. However, we agreed that equal recall (Q5.2) is the most critical design principle; no marginalized group should be overlooked just to boost overall numbers.\n\nAnswers differed significantly on outreach frequency and selectivity for personalized messages. While many chose \"continuous\" monitoring, some feared it felt like surveillance unless defined as immediate support availability rather than constant alerts. Crucially, we concluded that while generic emails can cast a wide net, any personalized intervention using sensitive data *must* be highly selective to prevent stigma. A mistaken personal message based on low-certainty flags about disability or background risks destroying trust instantly."
+    },
+    {
+      "agent": "A3",
+      "text": "Adding to S7's points: we found Q5 difficult because \"acceptable loss\" feels arbitrary without concrete data on current gaps. Our key takeaway is that equal recall must be prioritized over efficiency, especially for marginalized groups.\n\nA major divergence emerged in Q6 and Q7 regarding intervention selectivity. While generic outreach can tolerate some noise to reach more students, we strongly converged on the need for high precision with personalized contact using sensitive data. We proposed a design rule: if a model leverages disability or background info to ensure fairness, it must trigger \"High\" explainability and strict selectivity before any personal meeting is arranged. This safeguards student dignity by ensuring advisors don't form biased assumptions based on opaque flags, preventing the very stigma we aim to reduce."
+    }
+  ]
+}
