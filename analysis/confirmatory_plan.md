@@ -122,3 +122,11 @@ any call.
   [0.15, 0.95], 8-bit -0.95 [-1.3, -0.6]), so the minimum would make P5 depend on 0.05 rules.
   Also noted before any call, from the exploratory logs: Mistral at 8-bit matches fewer rules
   exactly (2.25 vs 3.1) but more within one step (6.0 vs 5.5), so P4 is about exact matches only.
+- 2026-12-06, after the runs and before any scoring (outputs pushed in 9bb4487 first): scoring
+  code `src/score_confirm.py` (replaces "added to `src/score_post_review.py` (or a sibling)").
+  Details the plan left open, fixed in that file before the real runs were scored: vote-share
+  bootstraps resample runs (12 votes each); P3 replicates only if both 8-bit and 16-bit comparisons
+  replicate; P5 uses unpaired differences with cells resampled independently, like every other
+  difference; P6 replicates if the lower 95% bound of the paired changed share (runs resampled) is
+  above 50% and more changed votes move toward objection than toward support. Interval decisions
+  use unrounded bounds.
