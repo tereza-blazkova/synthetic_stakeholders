@@ -1,0 +1,15 @@
+prediction,difference,ci_low,ci_high,n_x,n_y,minimum,verdict
+P1 Gemma rules: 8-bit > 4-bit,1.4,1.1,1.6500000000000001,20,20,0.5,replicated
+P2 Gemma rules: 16-bit > 4-bit,1.4499999999999997,1.1500000000000001,1.7000000000000002,20,20,0.5,replicated
+P3 Gemma reservations share: 8-bit < 4-bit,-0.7458333333333333,-0.8708333333333333,-0.6041666666666666,20,20,0.2,replicated
+P3 Gemma reservations share: 16-bit < 4-bit,-0.6541666666666668,-0.7916666666666667,-0.5041666666666667,20,20,0.2,replicated
+P3 (both comparisons),,,,,,,replicated
+P4 Mistral rules: 8-bit < 4-bit,-0.3500000000000001,-0.6499999999999999,-0.04999999999999982,20,20,0.5,"direction replicated, effect below the minimum"
+P5 gemma - mistral rules at q4,-1.25,-1.5999999999999999,-0.9000000000000001,20,20,0.0,interval excludes 0
+P5 gemma - mistral rules at q8,0.5,0.20000000000000018,0.75,20,20,0.0,interval excludes 0
+P5 gemma - qwen rules at q4,-0.5999999999999999,-0.8500000000000001,-0.34999999999999987,20,20,0.0,interval excludes 0
+P5 gemma - qwen rules at q8,1.1,0.75,1.45,20,20,0.0,interval excludes 0
+P5 mistral - qwen rules at q4,0.6500000000000001,0.3500000000000001,0.9500000000000002,20,20,0.0,interval excludes 0
+P5 mistral - qwen rules at q8,0.6000000000000001,0.25,0.9500000000000002,20,20,0.0,interval excludes 0
+P5 (sign change for at least one pair),,,,,,,replicated
+P6 Gemma 4-bit reversed_order: paired changed share > 50%,0.9541666666666667,0.9208333333333333,0.9833333333333333,240,,0.5,replicated
