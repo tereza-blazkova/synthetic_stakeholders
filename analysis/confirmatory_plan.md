@@ -130,3 +130,10 @@ any call.
   difference; P6 replicates if the lower 95% bound of the paired changed share (runs resampled) is
   above 50% and more changed votes move toward objection than toward support. Interval decisions
   use unrounded bounds.
+- 2026-12-19, after scoring (Tereza): CatBoost removed from the candidate models (`src/rule_applier.py`,
+  low explainability tier now XGBoost only), to match the human workshop paper, which dropped it so
+  that each explainability level has one model. Re-scoring all 200 confirmatory workshops and the
+  2,000 random panels without CatBoost gave identical results (every `scores_by_run.csv` value,
+  `cells.csv`, `predictions.csv`, `e3_card.csv`; random floor 1.66 rules, human model 13.9%), because
+  no panel had selected CatBoost. The rows stay in `inputs/metrics_2021.csv` as copied source data.
+

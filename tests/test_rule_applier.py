@@ -65,4 +65,4 @@ def test_every_verdict_in_the_paper_table_is_reproduced():
 def test_baseline_rules_run():
     """Human baseline rules: LMS is not blocked, so the sensitive step gets a price."""
     result = select(load_metrics(), ruleset_from_medians(human_medians("baseline")))
-    assert result["model"] in {"fasterrisk", "logistic_regression", "xgboost", "catboost"}
+    assert result["model"] in {"fasterrisk", "logistic_regression", "xgboost"}

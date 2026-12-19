@@ -12,8 +12,9 @@ main.tex "Workshop-grounded model selection":
 - Explainability rule, per feature set: start at the credits policy (very high);
   step down the levels; accept a level if its best model gains at least the sum of
   the thresholds of every level between the held model and it. A rejection does
-  not stop the walk. Within a tier (low: XGBoost, CatBoost), every model that
-  clears the same demand is accepted.
+  not stop the walk. Within a tier, every model that clears the same demand is
+  accepted. (CatBoost was dropped from the low tier on 2026-12-19 to match the
+  workshop paper, one model per level; re-scoring changed no selection.)
 - A (model, feature set) passes if both rules pass; the passing combination with
   the highest recall is selected. If none passes: the most explainable ML model on
   credits only.
@@ -36,7 +37,7 @@ _GAIN_ORDER = ["no_threshold", "small", "moderate", "large", "never"]
 
 FS_ORDER = ["a_credits", "b_credits_performance", "c_plus_enrollment", "d_plus_lms", "e_plus_sensitive"]
 EXPL_GROUPS = [("very_high", ["credits_policy"]), ("high", ["fasterrisk"]),
-               ("moderate", ["logistic_regression"]), ("low", ["xgboost", "catboost"]),
+               ("moderate", ["logistic_regression"]), ("low", ["xgboost"]),
                ("very_low", ["mlp"])]
 ROUND = 6   # metrics have 3 decimals; round differences so 0.05 is not 0.0499999
 
