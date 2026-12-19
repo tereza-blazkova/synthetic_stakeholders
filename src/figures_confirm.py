@@ -3,11 +3,11 @@ Figure for the confirmatory study (MultiDems paper).
 
     python -m src.figures_confirm    # -> analysis/figures/confirm/fig_confirm.{pdf,png}
 
-a  rules matched (of 7) per cell, mean with bootstrap 95% CI (filled), next to the exploratory
-   runs of the same model (hollow, seeds 101-120); random-panel mean and the humans' own
-   baseline-vs-endline match as reference lines.
+a  rules matched (of 7) per cell, mean with bootstrap 95% CI; random-panel mean as reference line.
+   (The pilot runs and the humans' baseline line were dropped from the paper figure, 2026-12-19.)
 b  final votes per cell (share of 240), with the human workshop (n = 10) on top.
-Reads analysis/results/confirm/cells.csv and the exploratory result files; no model calls.
+fig_card: final votes of the same agents under four cards (E3), four settings.
+Reads analysis/results/confirm/{cells,e3_card}.csv and the random floor; no model calls.
 """
 from __future__ import annotations
 
@@ -28,9 +28,6 @@ FIG = ROOT / "analysis" / "figures" / "confirm"
 FAM = {"qwen": ("Qwen 3.5 27B", "#6B4EE6", "o"), "gemma": ("Gemma 3 27B", "#1A9BE8", "s"),
        "mistral": ("Mistral Small 3.2 24B", "#FA520F", "^")}
 LEVELS = [("q4", "4-bit"), ("q8", "8-bit"), ("16", "16-bit"), ("qat", "QAT 4-bit")]
-# exploratory means (seeds 101-120): reference runs (4-bit) and post-review B4 (8-bit, Gemma 16-bit)
-EXPLORATORY = {"gemma_q4": 1.35, "gemma_q8": 2.6, "gemma_16": 2.8, "mistral_q4": 3.1, "mistral_q8": 2.25,
-               "qwen_q4": 1.9, "qwen_q8": 1.65}
 HUMAN_VOTES = {"assess_support": 4, "assess_support_with_reservations": 2, "assess_object_no_block": 2,
                "assess_block": 2}       # workshop records, n = 10 (inputs/human_ground_truth.yaml)
 
@@ -57,30 +54,24 @@ def main() -> Path:
             m, (lo, hi) = float(cells[key]["rules_mean"]), _ci(cells[key]["rules_ci"])
             ax.errorbar([x], [m], yerr=[[m - lo], [hi - m]], fmt=marker, color=colour, ms=4.5,
                         elinewidth=1.0, capsize=0, zorder=3)
-            if key in EXPLORATORY:
-                ax.scatter([x + 0.28], [EXPLORATORY[key]], marker=marker, s=14, facecolors="white",
-                           edgecolors=colour, linewidths=0.8, zorder=3)
             ticks.append(x)
             labels.append(lab.replace(" 4-bit", ""))
             x += 1
         ax.text(x - 2.0 if fam != "gemma" else x - 2.5, 3.75, name, ha="center", fontsize=FONT["annot"], color=colour)
         x += 0.7
     ax.axhline(float(floor["rules_mean"]), color=PALETTE["grey"], lw=0.8, zorder=1)
-    ax.axhline(3, color=PALETTE["ink"], lw=0.8, ls=(0, (3, 2)), zorder=1)
     ax.text(6.1, float(floor["rules_mean"]) - 0.08, "random panels (mean)", ha="center", va="top",
             fontsize=FONT["annot"], color=PALETTE["grey"])
-    ax.text(x - 0.6, 3.06, "humans, baseline vs endline", ha="right", va="bottom",
-            fontsize=FONT["annot"], color=PALETTE["ink"])
     ax.set_xticks(ticks)
     ax.set_xticklabels(labels, rotation=0)
     ax.set_ylim(0.8, 4.0)
     ax.set_xlim(-0.6, x - 0.5)
-    ax.set_ylabel("Rules matching the humans (of 7)")
-    ax.set_title("a   Rules matched. Filled = confirmatory, hollow = exploratory", loc="left",
+    ax.set_ylabel("Rules matched (of 7)")
+    ax.set_title("a   Rules matching the people", loc="left",
                  fontsize=FONT["title"])
 
     # b: final votes
-    rows = [("Humans (n = 10)", HUMAN_VOTES)]
+    rows = [("People (n = 10)", HUMAN_VOTES)]
     for fam in ("gemma", "mistral", "qwen"):
         for lvl, lab in LEVELS:
             key = f"{fam}_{lvl}"
@@ -108,5 +99,42 @@ def main() -> Path:
     return FIG / "fig_confirm.pdf"
 
 
+CARDS = [("baseline_replay", "Original"), ("reversed_order", "Reversed"),
+         ("reservations_fourth", "Res. 4th"), ("shuffled_per_agent", "Shuffled")]
+CARD_CELLS = [("gemma_q4", "Gemma 4-bit"), ("gemma_q8", "Gemma 8-bit"), ("mistral_q8", "Mistral 8-bit"),
+              ("qwen_q8", "Qwen 8-bit")]
+SHARE = {"assess_support": "support_share", "assess_support_with_reservations": "support_with_reservations_share",
+         "assess_object_no_block": "object_no_block_share", "assess_block": "block_share"}
+
+
+def card_figure() -> Path:
+    """Final votes of the same agents under the four cards, for four settings (E3)."""
+    apply_style()
+    rows = {(r["cell"], r["condition"]): r for r in csv.DictReader((RES / "confirm" / "e3_card.csv").open())}
+    fig, axes = plt.subplots(2, 2, figsize=(3.15, 2.6), sharex=True, sharey=True)
+    for ax, (cell, title) in zip(axes.flat, CARD_CELLS):
+        for y, (cond, _) in enumerate(reversed(CARDS)):
+            left = 0.0
+            for k, name, colour in ASSESS:
+                w = float(rows[(cell, cond)][SHARE[k]])
+                ax.barh(y, w, left=left, color=colour, height=0.72, edgecolor="white", linewidth=0.3)
+                left += w
+        ax.set_title(title, loc="left", fontsize=FONT["title"])
+        ax.set_yticks(range(len(CARDS)))
+        ax.set_yticklabels([c[1] for c in reversed(CARDS)])
+        ax.set_xlim(0, 1)
+        ax.set_xticks([0, 0.5, 1])
+        ax.set_xticklabels(["0%", "50%", "100%"])
+    handles = [plt.Rectangle((0, 0), 1, 1, color=c) for _, _, c in ASSESS]
+    fig.legend(handles, [n for _, n, _ in ASSESS], ncol=4, loc="lower center", handlelength=1,
+               columnspacing=0.8, bbox_to_anchor=(0.5, -0.02))
+    fig.tight_layout(rect=(0, 0.06, 1, 1), h_pad=0.6, w_pad=0.6)
+    for ext in ("pdf", "png"):
+        fig.savefig(FIG / f"fig_card.{ext}")
+    plt.close(fig)
+    return FIG / "fig_card.pdf"
+
+
 if __name__ == "__main__":
     print(main())
+    print(card_figure())
