@@ -1,7 +1,7 @@
 """
 LaTeX table bodies for the MultiDems paper (appendix). No model calls.
 
-    python -m src.tables_confirm   # -> analysis/tables/confirm_e3.tex, confirm_rules.tex
+    python -m src.tables_confirm   # -> analysis/tables/confirm_e3.tex, confirm_rules.tex, confirm_shift.tex
 """
 from __future__ import annotations
 
@@ -63,10 +63,35 @@ def rules() -> str:
                       "\\bottomrule", "\\end{tabular}"]) + "\n"
 
 
+# The people's own baseline -> endline change (src/score.py on the human ground truth;
+# analysis/tables/numbers.tex: humanChangedRules, humanShiftItems).
+HUMAN_RULES_CHANGED, HUMAN_ITEMS_CHANGED = 4, 10
+
+
+def shift() -> str:
+    """What deliberation changed: panel medians, first survey vs final survey (descriptive,
+    not a pre-registered prediction). Means over the 20 workshops of each setting."""
+    rows = list(csv.DictReader((ROOT / "analysis" / "results" / "confirm" / "scores_by_run.csv").open()))
+    mean = lambda rs, k: sum(float(r[k]) for r in rs) / len(rs)
+    lines = ["\\begin{tabular}{@{}lrrr@{}}", "\\toprule",
+             " & Rules & Items & Same as \\\\", " & (of 7) & (of 23) & people \\% \\\\", "\\midrule",
+             f"People & {HUMAN_RULES_CHANGED} & {HUMAN_ITEMS_CHANGED} & \\\\", "\\addlinespace[2pt]"]
+    for fam in CELL:
+        for lvl in list(LEVEL) + (["qat"] if fam == "gemma" else []):
+            rs = [r for r in rows if r["cell"] == f"{fam}_{lvl}"]
+            name = f"{CELL[fam]} {LEVEL.get(lvl, 'QAT 4-bit')}"
+            lines.append(f"{name} & {mean(rs, 'rules_shifted'):.2f} & {mean(rs, 'items_shifted'):.1f} & "
+                         f"{round(mean(rs, 'shift_same_as_humans') * 100)} \\\\")
+    lines += ["\\bottomrule", "\\end{tabular}"]
+    return "\n".join(lines) + "\n"
+
+
 def main() -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "confirm_e3.tex").write_text(e3())
     (OUT / "confirm_rules.tex").write_text(rules())
+    (OUT / "confirm_shift.tex").write_text(shift())
+    print((OUT / "confirm_shift.tex").read_text())
     print((OUT / "confirm_rules.tex").read_text())
 
 
