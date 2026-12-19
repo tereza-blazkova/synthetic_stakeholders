@@ -5,7 +5,7 @@ Figure for the confirmatory study (MultiDems paper).
 
 a  rules matched (of 7) per cell, mean with bootstrap 95% CI; random-panel mean as reference line.
    (The pilot runs and the humans' baseline line were dropped from the paper figure, 2026-12-19.)
-b  final votes per cell (share of 240), with the human workshop (n = 10) on top.
+b  final votes per cell (share of 240); the people's votes are not shown (see below).
 fig_card: final votes of the same agents under four cards (E3), four settings.
 Reads analysis/results/confirm/{cells,e3_card}.csv and the random floor; no model calls.
 """
@@ -28,8 +28,8 @@ FIG = ROOT / "analysis" / "figures" / "confirm"
 FAM = {"qwen": ("Qwen 3.5 27B", "#6B4EE6", "o"), "gemma": ("Gemma 3 27B", "#1A9BE8", "s"),
        "mistral": ("Mistral Small 3.2 24B", "#FA520F", "^")}
 LEVELS = [("q4", "4-bit"), ("q8", "8-bit"), ("16", "16-bit"), ("qat", "QAT 4-bit")]
-HUMAN_VOTES = {"assess_support": 4, "assess_support_with_reservations": 2, "assess_object_no_block": 2,
-               "assess_block": 2}       # workshop records, n = 10 (inputs/human_ground_truth.yaml)
+# The people's final votes are not drawn: the workshop paper reports them in words only
+# (ten voters, so exact counts could identify individuals). Decision Tereza 2026-12-19.
 
 
 def _ci(s: str) -> tuple[float, float]:
@@ -71,7 +71,7 @@ def main() -> Path:
                  fontsize=FONT["title"])
 
     # b: final votes
-    rows = [("People (n = 10)", HUMAN_VOTES)]
+    rows = []
     for fam in ("gemma", "mistral", "qwen"):
         for lvl, lab in LEVELS:
             key = f"{fam}_{lvl}"
